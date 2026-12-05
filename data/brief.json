@@ -1,120 +1,92 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T00:43:35+00:00",
- "headline": "Bitcoin sinks 9.7% to a 52-week low as NSA quantum warning splits crypto and cybersecurity",
- "subhead": "Bitcoin fell to 53,146 dollars, Strategy dropped 15.5% and Coinbase 9.9%, while CrowdStrike jumped 13.5%, gold rose 2.2% and the S&P 500 added 0.1% before today's RBI decision and US payrolls.",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T00:45:30+00:00",
+ "headline": "Bitcoin plunges 15.2% to a 52-week low as Nvidia slides 7.8% and the Nasdaq drops 2.4%",
+ "subhead": "Oracle lost 9.4% on a report that OpenAI revenue lags targets, US payrolls fell by 6,000 and the 10-year yield eased to 5.02%, while the RBI hiked 50 bp to 6% ahead of the Fed on 9 December.",
  "summary": {
   "us": [
    {
-    "text": "S&P 500 rose 0.1% to 7,406 and the Nasdaq gained 0.3%, while the Dow slipped 0.2%, ending a seven-session winning streak.",
-    "source": "Motley Fool",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+    "text": "S&P 500 fell 1.5% to 7,297 and the Nasdaq 2.4% to 24,187 as Nvidia's expected filing delay and an OpenAI report revived AI fears.",
+    "source": "Spokesman-Review (Reuters)",
+    "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/"
    },
    {
-    "text": "An NSA post-quantum encryption advisory lifted CrowdStrike 13.5% and IBM 8.7%, while Meta fell 2.9% and Microsoft 2% on AI security fears.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    "text": "A WSJ report that OpenAI's annualized revenue stalled near 50 billion dollars, about 20% below target, sank Oracle 9.4% and Arm 10.2%.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/openai-falling-behind-internal-revenue-041201719.html"
    },
    {
-    "text": "The 10-year yield held at 5.08% with about 95% odds of a 25 bp Fed hike on Dec 9; November payrolls are due today.",
+    "text": "November payrolls fell by 6,000 against an expected gain of about 86,000, with unemployment at 4%; the 10-year yield eased to 5.02%.",
     "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html"
+    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
    }
   ],
   "india": [
    {
-    "text": "Nifty ended at 25,648.5 and Sensex fell 263 points on Dec 3, a third straight loss, as investors awaited the RBI policy decision.",
+    "text": "RBI hiked the repo rate 50 bp to 6% on Dec 4, double the expected 25 bp, in a 5-1 vote, keeping a calibrated tightening stance.",
+    "source": "Upstox",
+    "url": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/"
+   },
+   {
+    "text": "Nifty rose 50.40 points to 25,698.90 and Sensex 429.57 points to 83,796.94 on Dec 4, ending a three-day slide as banks and IT rallied.",
     "source": "Zee Business",
-    "url": "https://www.zeebiz.com/market-news/news-closing-bell-d-street-extends-losing-streak-to-3rd-session-sensex-falls-263-points-nifty-below-25650-406389"
+    "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482"
    },
    {
-    "text": "FIIs sold a net 1,096 crore rupees on Dec 3, their first net sale in December, while DIIs bought a net 18 crore rupees.",
-    "source": "Kotak Neo",
-    "url": "https://www.kotakneo.com/news/market-news/fiis-sell-rs-1096-crore-indian-equities-3-december/"
-   },
-   {
-    "text": "The rupee closed flat near 92.96 per dollar; a Reuters poll expects the RBI to hike the repo rate 25 bp to 5.75% today.",
-    "source": "Business Recorder (Reuters)",
-    "url": "https://www.brecorder.com/news/40451919/indian-rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome"
+    "text": "The rupee slipped 3 paise to 93.00 per dollar (provisional) despite the hike, as importer dollar demand and a firm dollar weighed.",
+    "source": "Deccan Herald (PTI)",
+    "url": "https://www.deccanherald.com/business/markets/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision-4241991"
    }
   ],
   "global": [
    {
-    "text": "Kospi jumped 4.7% and the Nikkei rose 1.8% on Friday as Samsung and SK Hynix led a chip rally.",
-    "source": "Bloomingbit",
-    "url": "https://en.bloomingbit.io/feed/news/125862"
+    "text": "The Kospi tumbled to 5,241.55 on Dec 4, ending a six-day winning run, as the OpenAI report hit chipmakers; Samsung fell 6.1%.",
+    "source": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10959575"
    },
    {
-    "text": "Europe closed flat on Dec 3: the Stoxx 600 edged up for a sixth day and the FTSE 100 held at its 52-week high as Bund yields fell.",
-    "source": "investingLive",
-    "url": "https://investinglive.com/stocks/european-stocks-close-mixed-as-italy-lags-and-german-yields-fall/"
+    "text": "In Europe the FTSE 100 closed at a record 10,976.26 and the DAX at 25,917.05 on Dec 4 as defensive stocks offset a tech dip.",
+    "source": "ad-hoc-news",
+    "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-at-10-976-26-as-defensive-stocks-lead/70642253"
    },
    {
-    "text": "The dollar index rose to a 52-week high of 105.05 on US growth and Fed hike bets, pushing sterling below 1.30.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets.html"
+    "text": "Bitcoin crashed 15.2% to 44,732 dollars, a 52-week low, as 3.6 billion dollars of mostly long positions were liquidated.",
+    "source": "CryptoTicker",
+    "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/"
    }
   ]
  },
  "calendar": [
-  {
-   "when": "2026-12-04",
-   "what": "RBI policy decision at 10:00 IST, with a Reuters poll expecting a 25 bp hike to 5.75%; US November jobs report; Integris Medtech, TMC Transformers and Travelstack Tech IPOs open; Monomark Engineering and Swara Baby Products IPOs close"
-  },
   {
    "when": "2026-12-07",
    "what": "Encube Ethicals IPO closes; Gujarat Victory Forgings IPO opens"
   },
   {
    "when": "2026-12-08",
-   "what": "FOMC meeting begins; Matangi Rubber lists; Integris Medtech, TMC Transformers and Travelstack Tech IPOs close"
+   "what": "FOMC meeting begins; China November trade data; RBA rate decision; SpaceX IPO lock-up expires; UPL board meeting; Integris Medtech, TMC Transformers and Travelstack Tech IPOs close; Milestone Gears and Mehta Hitech IPOs open"
   },
   {
    "when": "2026-12-09",
-   "what": "Fed rate decision, with a 25 bp hike about 95% priced; Broadcom results; Adobe results; JPMorgan CFO Jeremy Barnum at the Goldman Sachs Financial Services Conference; Monomark Engineering and Swara Baby Products list; Gujarat Victory Forgings IPO closes"
+   "what": "Fed rate decision at 2 pm ET, with a 25 bp hike widely expected; Bank of Canada and RBNZ decisions; China November CPI and PPI; Broadcom results; Adobe results; Adani Enterprises 1,000 crore rupee NCD issue opens; Gujarat Victory Forgings IPO closes; InCred Holdings IPO opens"
   },
   {
    "when": "2026-12-10",
-   "what": "US November CPI; Costco results; Encube Ethicals lists"
+   "what": "US November CPI at 8:30 am ET; SNB decision; Costco results; Milestone Gears and Mehta Hitech IPOs close"
   },
   {
    "when": "2026-12-11",
-   "what": "Integris Medtech, TMC Transformers and Travelstack Tech expected to list"
+   "what": "InCred Holdings IPO closes"
+  },
+  {
+   "when": "2026-12-08/2026-12-11",
+   "what": "Tentative listings: Matangi Rubber; Monomark Engineering; Swara Baby Products; Encube Ethicals; Integris Medtech; TMC Transformers; Travelstack Tech"
+  },
+  {
+   "when": "2026-12-09/2026-12-14",
+   "what": "Oracle fiscal Q2 results, date not yet confirmed by the company"
   }
  ],
  "ipos": [
-  {
-   "name": "Monomark Engineering (India)",
-   "market": "India (NSE/BSE)",
-   "sector": "Engineering",
-   "open": "2026-12-02",
-   "close": "2026-12-04",
-   "price_band": "₹60 to ₹65",
-   "lot": "225 shares",
-   "size": "₹175.5 crore",
-   "subscription": "",
-   "gmp": "",
-   "gmp_url": "",
-   "source": "Kotak Neo",
-   "source_url": "https://www.kotakneo.com/news/ipos/monomark-engineering-india-ipo-allotment-status-check-online/",
-   "drhp_url": ""
-  },
-  {
-   "name": "Swara Baby Products",
-   "market": "India (NSE/BSE)",
-   "sector": "Baby care consumer products",
-   "open": "2026-12-02",
-   "close": "2026-12-04",
-   "price_band": "₹105 to ₹111",
-   "lot": "135 shares",
-   "size": "₹799.88 crore",
-   "subscription": "",
-   "gmp": "",
-   "gmp_url": "",
-   "source": "Upstox",
-   "source_url": "https://upstox.com/news/market-news/ipo/swara-baby-products-ipo-day-2-issue-subscribed-19-so-far-as-qi-bs-lead-check-price-band-other-details/article-204395/",
-   "drhp_url": ""
-  },
   {
    "name": "Encube Ethicals",
    "market": "India (NSE/BSE)",
@@ -123,45 +95,45 @@
    "close": "2026-12-07",
    "price_band": "₹625 to ₹657",
    "lot": "22 shares",
-   "size": "₹2,830.79 crore (entirely offer for sale)",
-   "subscription": "",
-   "gmp": "",
-   "gmp_url": "",
-   "source": "InvestorGain",
-   "source_url": "https://www.investorgain.com/ipo/encube-ethicals-ipo/2365/",
-   "drhp_url": ""
+   "size": "₹2,830.79 crore (all OFS)",
+   "subscription": "2.35x overall at day 2 close (QIB 1.48x, NII 5.68x, retail 1.42x)",
+   "gmp": "₹225 (Dec 4)",
+   "gmp_url": "https://www.investorgain.com/chr-gmp/encube-ethicals-ipo/3211",
+   "source": "Chittorgarh",
+   "source_url": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
+   "drhp_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html"
   },
   {
    "name": "Integris Medtech",
    "market": "India (NSE/BSE)",
-   "sector": "Medical devices",
+   "sector": "Medical equipment",
    "open": "2026-12-04",
    "close": "2026-12-08",
    "price_band": "₹450 to ₹473",
-   "lot": "",
-   "size": "₹1,112.6 crore",
-   "subscription": "",
-   "gmp": "",
-   "gmp_url": "",
-   "source": "IPO Watch",
-   "source_url": "https://ipowatch.in/integris-medtech-ipo-details/",
-   "drhp_url": ""
+   "lot": "31 shares",
+   "size": "₹1,112.60 crore",
+   "subscription": "0.08x overall at day 1 close (NII 0.07x, retail 0.32x)",
+   "gmp": "₹15 (Dec 4)",
+   "gmp_url": "https://www.investorgain.com/chr-gmp/integris-medtech-ipo/2774",
+   "source": "Chittorgarh",
+   "source_url": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
+   "drhp_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html"
   },
   {
-   "name": "TMC Transformers India",
+   "name": "TMC Transformers (India)",
    "market": "India (NSE/BSE)",
-   "sector": "Electrical equipment (transformers)",
+   "sector": "Heavy electrical equipment",
    "open": "2026-12-04",
    "close": "2026-12-08",
    "price_band": "₹611 to ₹642",
    "lot": "23 shares",
-   "size": "₹550 crore (all fresh issue)",
-   "subscription": "",
-   "gmp": "",
-   "gmp_url": "",
-   "source": "Upstox",
-   "source_url": "https://upstox.com/news/market-news/ipo/tmc-transformers-travelstack-tech-ip-os-kick-off-on-dec-4-key-dates-price-bands-and-lot-sizes/article-204224/",
-   "drhp_url": ""
+   "size": "₹550.00 crore (fresh issue)",
+   "subscription": "0.15x overall at day 1 close (NII 0.11x, retail 0.62x)",
+   "gmp": "₹28 (Dec 4)",
+   "gmp_url": "https://www.investorgain.com/chr-gmp/tmc-transformers-india-ipo/3177",
+   "source": "Chittorgarh",
+   "source_url": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
+   "drhp_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html"
   },
   {
    "name": "Travelstack Tech",
@@ -170,222 +142,283 @@
    "open": "2026-12-04",
    "close": "2026-12-08",
    "price_band": "₹166 to ₹175",
-   "lot": "",
-   "size": "",
-   "subscription": "",
-   "gmp": "",
-   "gmp_url": "",
-   "source": "Upstox",
-   "source_url": "https://upstox.com/news/market-news/ipo/tmc-transformers-travelstack-tech-ip-os-kick-off-on-dec-4-key-dates-price-bands-and-lot-sizes/article-204224/",
-   "drhp_url": ""
+   "lot": "85 shares",
+   "size": "₹662.65 crore",
+   "subscription": "0.15x overall at day 1 close (QIB 0.24x, NII 0.01x, retail 0.09x)",
+   "gmp": "₹2.5 (Dec 4)",
+   "gmp_url": "https://www.investorgain.com/chr-gmp/travelstack-tech-ipo/2811",
+   "source": "Chittorgarh",
+   "source_url": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
+   "drhp_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html"
   },
   {
    "name": "Gujarat Victory Forgings",
    "market": "India (NSE/BSE)",
-   "sector": "Forgings",
+   "sector": "Non-ferrous metals (copper products)",
    "open": "2026-12-07",
    "close": "2026-12-09",
    "price_band": "₹142 to ₹152",
    "lot": "98 shares",
-   "size": "₹281.2 crore (₹98.8 crore fresh issue plus ₹182.4 crore OFS)",
+   "size": "₹281.20 crore",
    "subscription": "",
-   "gmp": "",
-   "gmp_url": "",
+   "gmp": "₹16 (Dec 4)",
+   "gmp_url": "https://www.investorgain.com/chr-gmp/gujarat-victory-forging-ipo/2975",
    "source": "Chittorgarh",
    "source_url": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
-   "drhp_url": ""
+   "drhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html"
+  },
+  {
+   "name": "Milestone Gears",
+   "market": "India (NSE/BSE)",
+   "sector": "Auto and industrial components (precision gears)",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "price_band": "₹211 to ₹222",
+   "lot": "67 shares",
+   "size": "₹975.00 crore",
+   "subscription": "",
+   "gmp": "₹10 (Dec 4)",
+   "gmp_url": "https://www.investorgain.com/chr-gmp/milestone-gears-ipo/2799",
+   "source": "Chittorgarh",
+   "source_url": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
+   "drhp_url": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+  },
+  {
+   "name": "Mehta Hitech Industries",
+   "market": "India (NSE/BSE)",
+   "sector": "Industrial machinery",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "price_band": "₹225 to ₹240",
+   "lot": "60 shares",
+   "size": "₹153.50 crore (fresh issue)",
+   "subscription": "",
+   "gmp": "₹30 (Dec 4)",
+   "gmp_url": "https://www.investorgain.com/chr-gmp/mehta-hitech-ipo/2833",
+   "source": "Chittorgarh",
+   "source_url": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
+   "drhp_url": "https://mehtaindia.com/wp-content/uploads/2026/11/RHP-and-Abridged-Prospectus.pdf"
+  },
+  {
+   "name": "InCred Holdings",
+   "market": "India (NSE/BSE)",
+   "sector": "Financial services",
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "price_band": "₹123 to ₹130",
+   "lot": "115 shares",
+   "size": "₹1,494.05 crore",
+   "subscription": "",
+   "gmp": "₹4 (Dec 4)",
+   "gmp_url": "https://www.investorgain.com/chr-gmp/incred-holdings-ipo/2797",
+   "source": "Chittorgarh",
+   "source_url": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
+   "drhp_url": "https://www.incredholdings.com/doc/Investor%20Relation/Others/InCred%20Holdings%20Limited%20-%20Red%20Herring%20Prospectus.pdf"
   }
  ],
  "weekly": {
-  "week_ending": "2026-11-27",
-  "narrative": "Nvidia's reinstatement of Jensen Huang as CEO sparked a Monday surge and a Friday chip rebound finished the job, leaving the S&P 500 up 5.6% and the Nasdaq up 6.7% for the week, the S&P's best since April 2025, even as 3.3% core PCE inflation cemented bets on a December Fed hike. In India, the Nifty climbed toward 10-month highs on a long run of foreign buying before falling 277 points on Friday as Brent neared 98 dollars, ending four straight weekly gains. Gold and silver bounced from 15-month lows, while bitcoin slipped below 60,000 dollars amid heavy ETF outflows. Asian markets rallied on Friday after China's State Council pledged more capital market support. Next week turns on Sunday's OPEC+ meeting, US ISM data and November payrolls, and the RBI decision on 4 December, ahead of the Fed on 8 to 9 December."
+  "week_ending": "2026-12-04",
+  "narrative": "Friday's AI sell-off, sparked by Nvidia's expected filing delay and a report that OpenAI revenue lags its targets, erased the week's gains, leaving the S&P 500 flat and the Nasdaq up 0.2% even as November payrolls unexpectedly fell by 6,000. In India, the Nifty slid for three sessions into the RBI meeting, then rose on Friday after the central bank hiked 50 bp to 6%, more than expected, as banks and IT rallied. Gold gained 5.0% and silver 7.7% on the week as crypto turmoil and weaker US jobs data drew buyers to havens, while bitcoin lost 24.6% to a 52-week low after an NSA post-quantum encryption advisory and heavy liquidations. Next week turns on the Fed decision on 9 December, where a 25 bp hike is widely expected, US CPI on 10 December and results from Broadcom and Adobe."
  },
  "assets": {
   "gspc": {
-   "why": "Eked out a 0.1% gain as an AI-led chip bounce offset crypto losses and the Dow's streak ending.",
+   "why": "Stocks fell as Nvidia's expected filing delay and an OpenAI revenue report revived AI worries.",
    "outlook_1y": "JPMorgan 2027 year-end S&P 500 target 8,200 (JPMorgan 2027 outlook, reported by Futu News, Nov 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Cybersecurity stocks soar as Nvidia faces Congress and the Dow slips",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-     "date": "2026-12-03"
+     "title": "Wall Street sinks as Nvidia fuels fresh AI jitters",
+     "source": "Spokesman-Review (Reuters)",
+     "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/",
+     "date": "2026-12-04"
     },
     {
-     "title": "Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
-     "date": "2026-12-03"
+     "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+     "date": "2026-12-04"
     },
     {
-     "title": "Stock market today live: cybersecurity stocks rise a day after NSA encryption warning",
-     "source": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
-     "date": "2026-12-03"
+     "title": "How major US stock indexes fared Friday 12/4/2026",
+     "source": "WTOP (AP)",
+     "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026",
+     "date": "2026-12-04"
     }
    ]
   },
   "ixic": {
-   "why": "Rose 0.3% as chipmakers and cybersecurity names rallied after an NSA encryption advisory.",
+   "why": "Chip and AI stocks led the drop after Nvidia filing-delay report and OpenAI revenue shortfall news.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Cybersecurity stocks soar as Nvidia faces Congress and the Dow slips",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-     "date": "2026-12-03"
+     "title": "Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
+     "source": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40452176/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters",
+     "date": "2026-12-04"
     },
     {
-     "title": "Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+     "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
      "source": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-     "date": "2026-12-03"
+     "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+     "date": "2026-12-04"
     }
    ]
   },
   "tnx": {
-   "why": "Held near 5.08% as traders priced about 95% odds of a December Fed hike before payrolls.",
+   "why": "The 10-year yield slid after November payrolls unexpectedly fell by 6,000 jobs.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision",
+     "title": "10-year Treasury yield slides after unexpected November decline in jobs",
      "source": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
-     "date": "2026-12-03"
+     "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+     "date": "2026-12-04"
     },
     {
-     "title": "10-year Treasury yield stays above 5% ahead of U.S. jobs report and Fed meeting",
-     "source": "Particle",
-     "url": "https://particle.news/story/10-year-treasury-yield-stays-above-5-ahead-of-us-jobs-report-and-fed-meeting",
-     "date": "2026-12-03"
+     "title": "Jobs report November 2026: Payrolls drop 6,000, unemployment 4%",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Soft November jobs report complicates Fed math",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/economy/policy/articles/soft-november-jobs-report-complicates-141350372.html",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "vix": {
+   "why": "Volatility jumped as AI and chip stocks sold off and payrolls unexpectedly fell.",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Why the Stock Market Fell Today: Nasdaq Drops 2.4% as Nvidia Slides 7.8%, S&P 500 Loses 1.5%",
+     "source": "Around Prague",
+     "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-nasdaq-drops-2-4-as-nvidia-slides-7-8-s-p-500",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "AI sell off resumes, as OpenAI spooks the market",
+     "source": "FXStreet",
+     "url": "https://www.fxstreet.com/news/ai-sell-off-resumes-as-openai-spooks-the-market-202612041700",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Wall Street sinks as Nvidia fuels fresh AI jitters",
+     "source": "Spokesman-Review (Reuters)",
+     "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/",
+     "date": "2026-12-04"
     }
    ]
   },
   "aapl": {
-   "why": "Fell 1.2% amid sector worries over AI-driven cybersecurity risks, with no Apple-specific breach reported.",
-   "outlook_1y": "Sell-side consensus target 347.36 USD from 38 analysts (Yahoo Finance consensus, 1 Dec 2026; no newer target in today's data pull).",
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 347.36 USD from 38 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Why is Apple stock falling today?",
-     "source": "Invezz",
-     "url": "https://invezz.com/news/2026/12/03/why-is-apple-stock-falling-today/",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Apple shares down 1.2%: here's what happened",
-     "source": "MarketBeat",
-     "url": "https://www.marketbeat.com/instant-alerts/price-apple-nasdaq-aapl-shares-down-12-heres-what-happened-2026-12-03/",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "What is Apple no longer telling you?",
-     "source": "Trefis",
-     "url": "https://www.trefis.com/stock/aapl/articles/630986/what-is-apple-no-longer-telling-you/2026-12-03",
-     "date": "2026-12-03"
+     "title": "Why Is Apple the Only $5 Trillion Company on the Planet?",
+     "source": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/04/why-is-apple-the-only-usd5-trillion-company-on-the-planet/",
+     "date": "2026-12-04"
     }
    ]
   },
   "msft": {
-   "why": "Fell 2% as the NSA warning on AI threats to encryption hit big tech software names.",
-   "outlook_1y": "Sell-side consensus target 636.18 USD from 54 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "A WSJ report that OpenAI is missing revenue targets hit Microsoft, its largest outside shareholder.",
+   "outlook_1y": "Sell-side consensus target 636.18 USD from 54 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Why are Meta, Microsoft, Alphabet and Amazon stocks falling?",
-     "source": "Invezz",
-     "url": "https://invezz.com/in/news/2026/12/03/why-are-meta-microsoft-alphabet-and-amazon-stocks-falling/",
-     "date": "2026-12-03"
+     "title": "Microsoft Shares Slide 3% as Report OpenAI Is Missing Revenue Targets Revives Doubts Over Big AI Spending",
+     "source": "IBTimes Australia",
+     "url": "https://www.ibtimes.com.au/microsoft-shares-fall-openai-revenue-target-1879817",
+     "date": "2026-12-04"
     },
     {
-     "title": "Microsoft shares down 2%: here's why",
-     "source": "MarketBeat",
-     "url": "https://www.marketbeat.com/instant-alerts/price-microsoft-nasdaq-msft-shares-down-2-heres-why-2026-12-03/",
-     "date": "2026-12-03"
+     "title": "Microsoft, Amazon Dip as OpenAI Revenue Stalls, Rattling Investors",
+     "source": "FX Leaders",
+     "url": "https://www.fxleaders.com/news/2026/12/04/microsoft-amazon-dip-as-openai-revenue-stalls-rattling-investors/",
+     "date": "2026-12-04"
     },
     {
-     "title": "Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-     "source": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-     "date": "2026-12-03"
+     "title": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-falling-behind-internal-revenue-041201719.html",
+     "date": "2026-12-04"
     }
    ]
   },
   "nvda": {
-   "why": "Slipped 0.8% as senators grilled Jensen Huang over chip diversion to China at a Senate hearing.",
-   "outlook_1y": "Sell-side consensus target 239.11 USD from 58 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "Shares tumbled after Semafor reported Nvidia is expected to delay its quarterly 10-Q filing.",
+   "outlook_1y": "Sell-side consensus target 239.11 USD from 58 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Nvidia CEO Jensen Huang Senate testimony: live updates",
-     "source": "CNBC",
-     "url": "https://www.cnbc.com/amp/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-     "date": "2026-12-03"
+     "title": "Nvidia shares slide as Semafor reports company expected to delay 10-Q filing",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-slide-semafor-reports-143734087.html",
+     "date": "2026-12-04"
     },
     {
-     "title": "Nvidia CEO Jensen Huang testifies before US Senate: key takeaways",
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
-     "date": "2026-12-03"
+     "title": "Nvidia, Oracle And Other Tech Stocks Fall Sharply Amid Poor Jobs Report",
+     "source": "Forbes",
+     "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/04/major-tech-stocks-tumble-amid-nvidia-filing-delay-and-poor-jobs-report/",
+     "date": "2026-12-04"
     },
     {
-     "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-     "date": "2026-12-03"
+     "title": "Nvidia Is Plunging on Expected Delay of 10-Q Filing. Experts Weigh in on Why.",
+     "source": "IBTimes",
+     "url": "https://www.ibtimes.com/nvidia-10q-filing-delay-disclosure-concerns-3810532",
+     "date": "2026-12-04"
     }
    ]
   },
   "amzn": {
-   "why": "Fell 1.4% as AI and cybersecurity fears weighed on big tech after the NSA advisory.",
-   "outlook_1y": "Sell-side consensus target 326.34 USD from 60 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "Amazon slipped as the OpenAI revenue report hit AI stocks during AWS re:Invent week.",
+   "outlook_1y": "Sell-side consensus target 326.34 USD from 60 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Why are Meta, Microsoft, Alphabet and Amazon stocks falling?",
-     "source": "Invezz",
-     "url": "https://invezz.com/in/news/2026/12/03/why-are-meta-microsoft-alphabet-and-amazon-stocks-falling/",
-     "date": "2026-12-03"
+     "title": "Amazon (NASDAQ:AMZN) Stock Slips as AI Shares Fall on OpenAI Report During AWS re:Invent",
+     "source": "Kalkine",
+     "url": "https://kalkine.com/news/retail/amazon-nasdaqamzn-stock-slips-as-ai-shares-fall-on-openai-report-during-aws-reinvent",
+     "date": "2026-12-04"
     },
     {
-     "title": "Amazon stock falls 1.4% after insider selling",
-     "source": "MarketBeat",
-     "url": "https://www.marketbeat.com/instant-alerts/price-amazoncom-nasdaq-amzn-stock-falls-14-after-insider-selling-2026-12-03/",
-     "date": "2026-12-03"
+     "title": "Amazon Shares Dip Nearly 2% as AI Sell-Off Spreads to Big Tech and Company Confirms New Corporate Job Cuts",
+     "source": "IBTimes Australia",
+     "url": "https://www.ibtimes.com.au/amazon-shares-fall-ai-selloff-job-cuts-1879813",
+     "date": "2026-12-04"
     },
     {
-     "title": "Stock market news for Dec. 3, 2026",
-     "source": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-     "date": "2026-12-03"
+     "title": "Microsoft, Amazon Dip as OpenAI Revenue Stalls, Rattling Investors",
+     "source": "FX Leaders",
+     "url": "https://www.fxleaders.com/news/2026/12/04/microsoft-amazon-dip-as-openai-revenue-stalls-rattling-investors/",
+     "date": "2026-12-04"
     }
    ]
   },
   "googl": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 394.39 USD from 54 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 394.39 USD from 54 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "MS and Jefferies back Alphabet as Google-SpaceX deal revives GOOG stock",
-     "source": "FX Leaders",
-     "url": "https://fxleaders.com/news/2026/12/03/ms-and-jefferies-back-alphabet-as-google-spacex-deal-revives-goog-stock",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "GOOG stock 285 dollars: Alphabet extends Wednesday's 2.7% drop",
-     "source": "FinanceFeeds",
-     "url": "https://financefeeds.com/alphabet-goog-stock-285-thursday-extends-wednesday-drop-bull-298-bear-272",
-     "date": "2026-12-03"
+     "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+     "date": "2026-12-04"
     },
     {
      "title": "Why are Meta, Microsoft, Alphabet and Amazon stocks falling?",
@@ -396,708 +429,761 @@
    ]
   },
   "meta": {
-   "why": "Fell 2.9% on AI cybersecurity fears, plus COO share sales under a preset 10b5-1 plan.",
-   "outlook_1y": "Sell-side consensus target 844.26 USD from 58 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 844.26 USD from 58 analysts (Yahoo Finance consensus, 5 Dec 2026). Barclays kept Overweight with an 880 dollar target (Investing.com, 4 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
+    {
+     "title": "Meta Platforms stock price target held at $880 by Barclays on AI revenue outlook",
+     "source": "Investing.com",
+     "url": "https://www.investing.com/news/analyst-ratings/meta-platforms-stock-price-target-held-at-880-by-barclays-on-ai-revenue-outlook-93CH-5066727",
+     "date": "2026-12-04"
+    },
     {
      "title": "Why are Meta, Microsoft, Alphabet and Amazon stocks falling?",
      "source": "Invezz",
      "url": "https://invezz.com/in/news/2026/12/03/why-are-meta-microsoft-alphabet-and-amazon-stocks-falling/",
      "date": "2026-12-03"
-    },
-    {
-     "title": "Meta Platforms stock price down 2.9% following insider selling",
-     "source": "MarketBeat",
-     "url": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-stock-price-down-29-following-insider-selling-2026-12-03/",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Stock market news for Dec. 3, 2026",
-     "source": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-     "date": "2026-12-03"
     }
    ]
   },
   "tsla": {
-   "why": "",
-   "outlook_1y": "Sell-side consensus target 421.98 USD from 41 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "Tesla fell after its board chair said no agreement has been reached on a SpaceX combination.",
+   "outlook_1y": "Sell-side consensus target 421.98 USD from 41 analysts (Yahoo Finance consensus, 5 Dec 2026). Morgan Stanley raised its target to 440 dollars, rating Equal Weight (Investing.com, 4 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Tesla stock faces fresh AI setback as Elon Musk scraps key chip plans",
-     "source": "Invezz",
-     "url": "https://invezz.com/news/2026/12/03/tesla-stock-elon-musk-scraps-ai4-5-chip-plans/",
-     "date": "2026-12-03"
+     "title": "Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Lack of News on Possible Merger",
+     "source": "Benzinga",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63898014/elon-musk-loses-45-5-billion-on-friday-spacex-tesla-stocks-fall-on-merger-delay",
+     "date": "2026-12-04"
     },
     {
-     "title": "Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
+     "title": "Why is Tesla stock sliding today?",
+     "source": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-sliding-today-93CH-5067626",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Elon Musk Loses $37 Billion Friday As Tesla And SpaceX Shares Slide",
      "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
-     "date": "2026-12-03"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-loses-37-billion-174943657.html",
+     "date": "2026-12-04"
     }
    ]
   },
   "jpm": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 374.12 USD from 24 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 373.12 USD from 24 analysts (Yahoo Finance consensus, 5 Dec 2026). Morgan Stanley cut its target to 367 dollars from 377 (ad-hoc-news, 4 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Exclusive: what Jamie Dimon will discuss at Reagan defense forum",
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/03/jamie-dimon-reagan-defense-sri-california",
-     "date": "2026-12-03"
+     "title": "JPMorgan Chase stock: Morgan Stanley cuts target to 367 dollars",
+     "source": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/jpmorgan-chase-stock-morgan-stanley-cuts-target-to-367-dollars/70634604",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "U.S. Jobs Report Delivers a Surprise as Hiring Turns Negative",
+     "source": "Zacks",
+     "url": "https://www.zacks.com/stock/news/3040233/us-jobs-report-delivers-a-surprise-as-hiring-turns-negative",
+     "date": "2026-12-04"
     }
    ]
   },
-  "mstr": {
-   "why": "Plunged 15.5% to a 52-week low as bitcoin hit its realized price amid quantum encryption fears.",
-   "outlook_1y": "Sell-side consensus target 222.38 USD from 16 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+  "arm": {
+   "why": "Arm sank on the OpenAI revenue report and a Hunterbrook short-seller report on SoftBank-related revenue.",
+   "outlook_1y": "Sell-side consensus target 267.42 USD from 41 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
-     "source": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
-     "date": "2026-12-03"
+     "title": "Arm Stock Falls 9% After OpenAI Revenue Report and SoftBank Claims",
+     "source": "Blockonomi",
+     "url": "https://blockonomi.com/arm-stock-falls-9-after-openai-revenue-report-and-softbank-claims/",
+     "date": "2026-12-04"
     },
     {
-     "title": "Crypto stocks plunge as quantum encryption fears send Bitcoin to two-year low",
-     "source": "Proactive Investors",
-     "url": "https://www.proactiveinvestors.com/companies/news/1102936/crypto-stocks-plunge-as-quantum-encryption-fears-send-bitcoin-to-two-year-low-1102936.html",
-     "date": "2026-12-03"
+     "title": "Arm Holdings (ARM) Stock Falls 11% in Semiconductor Selloff",
+     "source": "GuruFocus",
+     "url": "https://www.gurufocus.com/news/9240393/arm-holdings-arm-stock-falls-11-in-semiconductor-selloff",
+     "date": "2026-12-04"
     },
     {
-     "title": "Crypto stocks plunge as cybersecurity shares rally on AI fears",
-     "source": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears",
-     "date": "2026-12-03"
+     "title": "Why Arm Holdings shares are down on Friday?",
+     "source": "Invezz",
+     "url": "https://invezz.com/sg/news/2026/12/04/why-arm-holdings-shares-are-down-on-friday/",
+     "date": "2026-12-04"
     }
    ]
   },
-  "crwd": {
-   "why": "Jumped 13.5% after the NSA urged faster adoption of post-quantum cryptography against AI-era threats.",
-   "outlook_1y": "Sell-side consensus target 250.31 USD from 48 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+  "orcl": {
+   "why": "Oracle hit a three-year low after a WSJ report that OpenAI's revenue stalled near $50 billion.",
+   "outlook_1y": "Sell-side consensus target 236.18 USD from 40 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "CrowdStrike stock jumps 13% on NSA encryption warning",
-     "source": "FinanceFeeds",
-     "url": "https://financefeeds.com/crowdstrike-stock-surges-13-as-nsa-encryption-warning-lifts-cloudflare-palo-alto/",
-     "date": "2026-12-03"
+     "title": "Stock Market Today, Dec. 4: Oracle Falls After Report OpenAI Revenue Stalled Near $50 Billion",
+     "source": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/",
+     "date": "2026-12-04"
     },
     {
-     "title": "Cybersecurity stocks surge after warning over AI threats to encryption",
+     "title": "Why is Oracle stock sliding today?",
+     "source": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-oracle-stock-sliding-today-93CH-5067136",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
      "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-warning-over-174900540.html",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Michael Burry said he'd short Palo Alto. It jumped 16% on the encryption push, while CrowdStrike and Cloudflare surged 15%",
-     "source": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/03/michael-burry-said-hed-short-palo-alto-it-jumped-16-on-the-encryption-push-while-crowdstrike-and-cloudflare-surged-15/",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "coin": {
-   "why": "Sank 9.9% to a 52-week low as bitcoin's slide on encryption fears hit crypto stocks.",
-   "outlook_1y": "Sell-side consensus target 187.74 USD from 36 analysts (Yahoo Finance consensus, 4 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
-     "source": "The Block",
-     "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Crypto stocks plunge as quantum encryption fears send Bitcoin to two-year low",
-     "source": "Proactive Investors",
-     "url": "https://www.proactiveinvestors.com/companies/news/1102936/crypto-stocks-plunge-as-quantum-encryption-fears-send-bitcoin-to-two-year-low-1102936.html",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Crypto stocks plunge as cybersecurity shares rally on AI fears",
-     "source": "Cointelegraph",
-     "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "ibm": {
-   "why": "Rose 8.7% as quantum and security names rallied on the NSA post-quantum cryptography advisory.",
-   "outlook_1y": "Sell-side consensus target 260.31 USD from 24 analysts (Yahoo Finance consensus, 4 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Palo Alto and IBM stock surge after NSA post-quantum cybersecurity warning",
-     "source": "FX Leaders",
-     "url": "https://www.fxleaders.com/news/2026/12/03/palo-alto-panw-and-ibm-stock-surge-after-nsa-post-quantum-cybersecurity-warning/",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Cybersecurity stocks surge after warning over AI threats to encryption",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-warning-over-174900540.html",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Stock market today live: cybersecurity stocks rise a day after NSA encryption warning",
-     "source": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
-     "date": "2026-12-03"
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-falling-behind-internal-revenue-041201719.html",
+     "date": "2026-12-04"
     }
    ]
   },
   "nsei": {
-   "why": "Fell 0.9% on Dec 2 as costlier crude and RBI rate hike fears hit IT and FMCG.",
-   "outlook_1y": "Jefferies sees the Nifty at 27,000 by end-2026 and a base case of 29,000 for 2027, with bull and bear cases of 31,000 and 22,000 (Zee Business, 29 Nov 2026).",
+   "why": "Nifty ended a three-day slide on Dec 4 as banks and IT rallied despite a bigger-than-expected RBI rate hike.",
+   "outlook_1y": "Goldman Sachs sees the Nifty at 28,500 by end-2027 (NationPress, 3 Dec 2026). Jefferies has a 2027 base case of 29,000, with bull and bear cases of 31,000 and 22,000 (Zee Business, 29 Nov 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Sensex slumps 852 pts, Nifty at 25,670; IT, FMCG top sectoral losers",
-     "source": "Business Standard",
-     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "D-Street extends losing streak to 3rd session; Sensex falls 263 points, Nifty below 25,650",
+     "title": "Closing Bell: Sensex jumps 430 points, Nifty nears 25,700 after RBI rate hike",
      "source": "Zee Business",
-     "url": "https://www.zeebiz.com/market-news/news-closing-bell-d-street-extends-losing-streak-to-3rd-session-sensex-falls-263-points-nifty-below-25650-406389",
-     "date": "2026-12-03"
+     "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482",
+     "date": "2026-12-04"
     },
     {
-     "title": "Sensex falls over 200 points, Nifty slips below 25,650 erasing early gains",
-     "source": "The Tribune",
-     "url": "https://www.tribuneindia.com/news/business/sensex-falls-over-200-points-nifty-slips-below-25650-erasing-early-gains",
-     "date": "2026-12-03"
+     "title": "Sensex zooms 800 pts despite RBI's 50 bps hike: What bolstered D-St bulls?",
+     "source": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/sensex-zooms-800-pts-despite-rbi-s-50-bps-hike-what-bolstered-d-st-bulls-126120400293_1.html",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Market Wrap, 4 December 2026: Sensex and Nifty End Losing Streak and End on a High",
+     "source": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/stock-market-rebounds-as-sensex-nifty-break-losing-streak/",
+     "date": "2026-12-04"
     }
    ]
   },
   "nsebank": {
-   "why": "Fell 0.6% on Dec 2 as private lenders such as HDFC Bank slid ahead of the RBI decision.",
+   "why": "Banks rallied on Dec 4 despite the 50 bp RBI hike, helped by a proposal letting banks issue general-purpose bonds.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Bank Nifty falls below 63,500; HDFC, PNB fall up to 2%",
-     "source": "Moneycontrol via TradingView",
-     "url": "https://www.tradingview.com/news/moneycontrol:6827948c1094b:0-bank-nifty-falls-below-63-500-hdfc-pnb-fall-up-to-2-check-key-levels-to-trade/",
-     "date": "2026-12-02"
+     "title": "RBI rate hike: 2 reasons why bank stocks jumped; why NBFC, realty, auto shares fell",
+     "source": "BusinessToday",
+     "url": "https://www.businesstoday.in/markets/stocks/story/rbi-rate-hike-2-reasons-why-bank-stocks-jumped-why-nbfc-realty-auto-shares-fell-571244-2026-12-04",
+     "date": "2026-12-04"
     },
     {
-     "title": "Sensex falls 263 pts, Nifty ends at 25,648 as investors await RBI policy decision",
-     "source": "HDFC Sky",
-     "url": "https://hdfcsky.com/news/sensex-falls-263-pts-nifty-ends-at-25648-as-investors-await-rbi-policy-decision-december-3-2026",
-     "date": "2026-12-03"
+     "title": "RBI Hikes Repo Rate, Bank Stocks Rally: Why are Axis Bank, HDFC Bank, ICICI Bank & others rising?",
+     "source": "Zee Business",
+     "url": "https://www.zeebiz.com/market-news/news-rbi-hikes-repo-rate-but-bank-stocks-rally-why-are-axis-bank-hdfc-bank-icici-bank-others-rising-406473",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Closing Bell: Sensex, Nifty 50 Snap 3-Day Losing Streak; PSU Banks and IT Lead Rally",
+     "source": "DSIJ",
+     "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-50-snap-3-day-losing-streak-psu-banks-and-it-lead-rally-60789",
+     "date": "2026-12-04"
     }
    ]
   },
   "reliance-ns": {
-   "why": "Fell 1.5% on Dec 2 as crude jumped, with no company-specific trigger reported.",
-   "outlook_1y": "Sell-side consensus target 1,610.00 INR from 25 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 1,610.00 INR from 25 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Reliance Industries falls 1.46% as MCX crude oil jumps 2.32%",
-     "source": "Univest",
-     "url": "https://univest.in/blogs/reliance-industries-share-price-prediction-for-tomorrow-3-december-2026",
-     "date": "2026-12-02"
+     "title": "Reliance Promoters Acquire Shares Worth Rs 1,360 Crore in November 2026",
+     "source": "Angel One",
+     "url": "https://www.angelone.in/news/market-updates/reliance-promoters-acquire-shares-worth-1-360-crore-in-november-2026",
+     "date": "2026-12-04"
     },
     {
-     "title": "Sensex slumps 852 pts, Nifty at 25,670; IT, FMCG top sectoral losers",
-     "source": "Business Standard",
-     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html",
-     "date": "2026-12-02"
+     "title": "CNBC-TV18 report on Reliance Industries (via TradingView)",
+     "source": "CNBC-TV18",
+     "url": "https://www.tradingview.com/news/cnbctv:11b7763b6094b:0/",
+     "date": "2026-12-04"
     }
    ]
   },
   "tcs-ns": {
-   "why": "Fell 3.9% on Dec 2 amid broad IT selling, higher US yields and crude, with no company news.",
-   "outlook_1y": "Sell-side consensus target 2,415.39 INR from 41 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "TCS gained on Dec 4 as IT stocks bounced after three losing sessions.",
+   "outlook_1y": "Sell-side consensus target 2,415.39 INR from 41 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "TCS share falls 4%; IT stocks slide as Nifty IT declines amid broader market sell-off",
-     "source": "Equitypandit",
-     "url": "https://www.equitypandit.com/tcs-share-falls-4-it-stocks-slide-as-nifty-it-declines-1-6-amid-broader-market-sell-off/",
-     "date": "2026-12-02"
+     "title": "TCS, Infosys, Tech Mahindra Share Price: Why Are IT Stocks Rising Today? Key Reasons Behind the Rally",
+     "source": "IIFL (IndiaInfoline)",
+     "url": "https://www.indiainfoline.com/news/companies/tcs-infosys-tech-mahindra-share-price-why-are-it-stocks-rising-today-key-reasons-behind-the-rally",
+     "date": "2026-12-04"
     },
     {
-     "title": "Why TCS share price is falling",
-     "source": "Equitymaster",
-     "url": "https://www.equitymaster.com/detail.asp?date=12%2F02%2F2026&story=7&title=Why-TCS-Share-Price-is-Falling",
-     "date": "2026-12-02"
+     "title": "HCLTech, Coforge, Wipro & More Tech Shares Rally as Nifty IT Rises 626 Points; Why Are IT Stocks Rising Today?",
+     "source": "Goodreturns",
+     "url": "https://www.goodreturns.in/news/hcltech-coforge-wipro-more-tech-shares-rally-as-nifty-it-rises-626-points-why-are-it-stocks-rising-1551569.html",
+     "date": "2026-12-04"
     },
     {
-     "title": "Nifty IT falls for third session as Salesforce outlook, weak US tech cues weigh",
-     "source": "Moneycontrol via TradingView",
-     "url": "https://www.tradingview.com/news/moneycontrol:a0eef6a25094b:0-nifty-it-falls-for-third-session-as-salesforce-outlook-weak-us-tech-cues-weigh-ofss-mphasis-lead-losses/",
-     "date": "2026-12-03"
+     "title": "IT Sector Stock Rally: Nifty IT Gains After Three Sessions of Losses as HCL Tech, Tech Mahindra and TCS Rise",
+     "source": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/sectors/it-sector-stock-rally-nifty-it-rebounds-after-three-sessions-of-losses-as-hcl-tech-infosys-and-tcs-gain/",
+     "date": "2026-12-04"
     }
    ]
   },
   "hdfcbank-ns": {
-   "why": "Fell 1.1% on Dec 2 as private banks led losses ahead of the RBI policy outcome.",
-   "outlook_1y": "Sell-side consensus target 963.95 INR from 40 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "HDFC Bank rose on Dec 4 as lenders rallied after the RBI hike and bank bond proposal.",
+   "outlook_1y": "Sell-side consensus target 963.95 INR from 40 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Bank Nifty falls below 63,500; HDFC, PNB fall up to 2%",
-     "source": "Moneycontrol via TradingView",
-     "url": "https://www.tradingview.com/news/moneycontrol:6827948c1094b:0-bank-nifty-falls-below-63-500-hdfc-pnb-fall-up-to-2-check-key-levels-to-trade/",
-     "date": "2026-12-02"
+     "title": "RBI Hikes Repo Rate, Bank Stocks Rally: Why are Axis Bank, HDFC Bank, ICICI Bank & others rising?",
+     "source": "Zee Business",
+     "url": "https://www.zeebiz.com/market-news/news-rbi-hikes-repo-rate-but-bank-stocks-rally-why-are-axis-bank-hdfc-bank-icici-bank-others-rising-406473",
+     "date": "2026-12-04"
     },
     {
-     "title": "Sensex falls 263 pts, Nifty ends at 25,648 as investors await RBI policy decision",
-     "source": "HDFC Sky",
-     "url": "https://hdfcsky.com/news/sensex-falls-263-pts-nifty-ends-at-25648-as-investors-await-rbi-policy-decision-december-3-2026",
-     "date": "2026-12-03"
+     "title": "RBI rate hike: 2 reasons why bank stocks jumped; why NBFC, realty, auto shares fell",
+     "source": "BusinessToday",
+     "url": "https://www.businesstoday.in/markets/stocks/story/rbi-rate-hike-2-reasons-why-bank-stocks-jumped-why-nbfc-realty-auto-shares-fell-571244-2026-12-04",
+     "date": "2026-12-04"
     }
    ]
   },
   "icicibank-ns": {
-   "why": "",
-   "outlook_1y": "Sell-side consensus target 1,785.44 INR from 41 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "ICICI Bank rose on Dec 4 as bank stocks rallied after the RBI policy.",
+   "outlook_1y": "Sell-side consensus target 1,785.44 INR from 41 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Sensex falls 263 pts, Nifty ends at 25,648 as investors await RBI policy decision",
-     "source": "HDFC Sky",
-     "url": "https://hdfcsky.com/news/sensex-falls-263-pts-nifty-ends-at-25648-as-investors-await-rbi-policy-decision-december-3-2026",
-     "date": "2026-12-03"
+     "title": "RBI Hikes Repo Rate, Bank Stocks Rally: Why are Axis Bank, HDFC Bank, ICICI Bank & others rising?",
+     "source": "Zee Business",
+     "url": "https://www.zeebiz.com/market-news/news-rbi-hikes-repo-rate-but-bank-stocks-rally-why-are-axis-bank-hdfc-bank-icici-bank-others-rising-406473",
+     "date": "2026-12-04"
     },
     {
-     "title": "Bank Nifty falls below 63,500; HDFC, PNB fall up to 2%",
-     "source": "Moneycontrol via TradingView",
-     "url": "https://www.tradingview.com/news/moneycontrol:6827948c1094b:0-bank-nifty-falls-below-63-500-hdfc-pnb-fall-up-to-2-check-key-levels-to-trade/",
-     "date": "2026-12-02"
+     "title": "RBI rate hike: 2 reasons why bank stocks jumped; why NBFC, realty, auto shares fell",
+     "source": "BusinessToday",
+     "url": "https://www.businesstoday.in/markets/stocks/story/rbi-rate-hike-2-reasons-why-bank-stocks-jumped-why-nbfc-realty-auto-shares-fell-571244-2026-12-04",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Sensex zooms 800 pts despite RBI's 50 bps hike: What bolstered D-St bulls?",
+     "source": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/sensex-zooms-800-pts-despite-rbi-s-50-bps-hike-what-bolstered-d-st-bulls-126120400293_1.html",
+     "date": "2026-12-04"
     }
    ]
   },
   "infy-ns": {
-   "why": "Fell 1.8% on Dec 2 as the Nifty IT index slid despite a global AI stock rebound.",
-   "outlook_1y": "Sell-side consensus target 1,193.24 INR from 41 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "Infosys rose on Dec 4 as IT stocks rebounded after three losing sessions.",
+   "outlook_1y": "Sell-side consensus target 1,193.24 INR from 41 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "India's Nifty IT falls 2.5% as TCS and Infosys slide",
-     "source": "NewsBytes",
-     "url": "https://www.newsbytesapp.com/news/business/indias-nifty-it-falls-25-as-tcs-and-infosys-slide/tldr",
-     "date": "2026-12-02"
+     "title": "TCS, Infosys, Tech Mahindra Share Price: Why Are IT Stocks Rising Today? Key Reasons Behind the Rally",
+     "source": "IIFL (IndiaInfoline)",
+     "url": "https://www.indiainfoline.com/news/companies/tcs-infosys-tech-mahindra-share-price-why-are-it-stocks-rising-today-key-reasons-behind-the-rally",
+     "date": "2026-12-04"
     },
     {
-     "title": "Nifty IT falls for third session as Salesforce outlook, weak US tech cues weigh",
-     "source": "Moneycontrol via TradingView",
-     "url": "https://www.tradingview.com/news/moneycontrol:a0eef6a25094b:0-nifty-it-falls-for-third-session-as-salesforce-outlook-weak-us-tech-cues-weigh-ofss-mphasis-lead-losses/",
-     "date": "2026-12-03"
+     "title": "Nasdaq futures tumble! Will domestic IT stocks gain? HCL Tech, Coforge shares rally up to 4%",
+     "source": "BusinessToday",
+     "url": "https://www.businesstoday.in/markets/stocks/story/nasdaq-futures-tumble-will-domestic-it-stocks-gain-hcl-tech-coforge-shares-rally-up-to-4-571311-2026-12-04",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "IT Sector Stock Rally: Nifty IT Gains After Three Sessions of Losses as HCL Tech, Tech Mahindra and TCS Rise",
+     "source": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/sectors/it-sector-stock-rally-nifty-it-rebounds-after-three-sessions-of-losses-as-hcl-tech-infosys-and-tcs-gain/",
+     "date": "2026-12-04"
     }
    ]
   },
   "sbin-ns": {
-   "why": "",
-   "outlook_1y": "Sell-side consensus target 1,232.03 INR from 39 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "SBI rose on Dec 4 as PSU banks led sector gains after the RBI hike.",
+   "outlook_1y": "Sell-side consensus target 1,232.03 INR from 39 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Sensex falls 263 pts, Nifty ends at 25,648 as investors await RBI policy decision",
-     "source": "HDFC Sky",
-     "url": "https://hdfcsky.com/news/sensex-falls-263-pts-nifty-ends-at-25648-as-investors-await-rbi-policy-decision-december-3-2026",
-     "date": "2026-12-03"
+     "title": "Sensex zooms 800 pts despite RBI's 50 bps hike: What bolstered D-St bulls?",
+     "source": "Business Standard",
+     "url": "https://www.business-standard.com/amp/markets/news/sensex-zooms-800-pts-despite-rbi-s-50-bps-hike-what-bolstered-d-st-bulls-126120400293_1.html",
+     "date": "2026-12-04"
     },
     {
-     "title": "Bank Nifty falls below 63,500; HDFC, PNB fall up to 2%",
-     "source": "Moneycontrol via TradingView",
-     "url": "https://www.tradingview.com/news/moneycontrol:6827948c1094b:0-bank-nifty-falls-below-63-500-hdfc-pnb-fall-up-to-2-check-key-levels-to-trade/",
-     "date": "2026-12-02"
+     "title": "Closing Bell: Sensex, Nifty 50 Snap 3-Day Losing Streak; PSU Banks and IT Lead Rally",
+     "source": "DSIJ",
+     "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-50-snap-3-day-losing-streak-psu-banks-and-it-lead-rally-60789",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "RBI Repo Rate: Realty Stocks Slide, Bank Shares Gain After Bigger-Than-Expected Hike",
+     "source": "Outlook Money",
+     "url": "https://www.outlookmoney.com/invest/rbi-repo-rate-hike-impact-realty-banking-stocks-sectoral-movement",
+     "date": "2026-12-04"
     }
    ]
   },
   "bajfinance-ns": {
-   "why": "",
-   "outlook_1y": "Sell-side consensus target 1,172.71 INR from 31 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "Bajaj Finance fell on Dec 4 as the bigger RBI hike hit NBFCs on higher funding costs.",
+   "outlook_1y": "Sell-side consensus target 1,172.71 INR from 31 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Sensex falls 263 pts, Nifty ends at 25,648 as investors await RBI policy decision",
-     "source": "HDFC Sky",
-     "url": "https://hdfcsky.com/news/sensex-falls-263-pts-nifty-ends-at-25648-as-investors-await-rbi-policy-decision-december-3-2026",
-     "date": "2026-12-03"
+     "title": "RBI rate hike: 2 reasons why bank stocks jumped; why NBFC, realty, auto shares fell",
+     "source": "BusinessToday",
+     "url": "https://www.businesstoday.in/markets/stocks/story/rbi-rate-hike-2-reasons-why-bank-stocks-jumped-why-nbfc-realty-auto-shares-fell-571244-2026-12-04",
+     "date": "2026-12-04"
     },
     {
-     "title": "India Markets closing report: crude surge and RBI rate uncertainty drive second straight loss",
-     "source": "The Library",
-     "url": "https://thelibraryestate.com/india-markets-closing-report-crude-surge-and-rbi-rate-uncertainty-drive-second-straight-loss-dec-2-2026/",
-     "date": "2026-12-02"
+     "title": "RBI Repo Rate: Realty Stocks Slide, Bank Shares Gain After Bigger-Than-Expected Hike",
+     "source": "Outlook Money",
+     "url": "https://www.outlookmoney.com/invest/rbi-repo-rate-hike-impact-realty-banking-stocks-sectoral-movement",
+     "date": "2026-12-04"
     }
    ]
   },
   "adanient-ns": {
-   "why": "Slipped 0.3% on Dec 2 after GQG Partners cut its stake to 3.35% via open market sales.",
-   "outlook_1y": "Sell-side consensus target 3,429.00 INR from 4 analysts (Yahoo Finance consensus, 4 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Adani Enterprises share price in focus as GQG Partners reduces stake to 3.35%",
-     "source": "Angel One",
-     "url": "https://www.angelone.in/news/stocks/adani-enterprises-share-price-in-focus-as-gqg-partners-reduces-stake-to-3-35",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Adani Enterprises, Adani Power in red; Adani Ports jumps 2%",
-     "source": "Upstox",
-     "url": "https://upstox.com/news/market-news/stocks/adani-enterprises-adani-power-in-red-adani-ports-jumps-2-check-how-adani-group-stocks-are-faring-on-dec-2/article-204319/",
-     "date": "2026-12-02"
-    }
-   ]
-  },
-  "bpcl-ns": {
-   "why": "Fell 3.9% on Dec 2 as rising crude prices pressured oil marketing companies.",
-   "outlook_1y": "Sell-side consensus target 334.10 INR from 31 analysts (Yahoo Finance consensus, 4 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "India Markets closing report: crude surge and RBI rate uncertainty drive second straight loss",
-     "source": "The Library",
-     "url": "https://thelibraryestate.com/india-markets-closing-report-crude-surge-and-rbi-rate-uncertainty-drive-second-straight-loss-dec-2-2026/",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Sensex slumps 852 pts, Nifty at 25,670; IT, FMCG top sectoral losers",
-     "source": "Business Standard",
-     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html",
-     "date": "2026-12-02"
-    }
-   ]
-  },
-  "paytm-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,987.82 INR from 22 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 3,313.20 INR from 5 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "F&O buildup report Dec 2: 120 stocks show short buildup as Paytm OI jumps 16.5%",
-     "source": "NiftyTrader",
-     "url": "https://www.niftytrader.in/markets/fo-buildup-report-dec-2-120-short-stocks/",
-     "date": "2026-12-02"
+     "title": "Adani Enterprises Launches Rs 1,000 Crore NCD Issue, Opens Dec. 9",
+     "source": "AIR News",
+     "url": "https://www.airnews.in/articles/6b6a253b85-adani-enterprises-launches-1-000-crore-ncd-issue-opens-dec-9?feed=stocks",
+     "date": "2026-12"
     },
     {
-     "title": "India Markets closing report: crude surge and RBI rate uncertainty drive second straight loss",
-     "source": "The Library",
-     "url": "https://thelibraryestate.com/india-markets-closing-report-crude-surge-and-rbi-rate-uncertainty-drive-second-straight-loss-dec-2-2026/",
+     "title": "Adani Enterprises Eyes INR10 Billion from Debenture Issue",
+     "source": "MarketScreener",
+     "url": "https://marketscreener.com/news/adani-enterprises-eyes-inr10-billion-from-debenture-issue-ce7851dcdb80ff2d",
+     "date": "2026-12"
+    },
+    {
+     "title": "Adani Enterprises, Adani Power in red; Adani Ports jumps 2%; check how Adani Group stocks are faring on Dec 2",
+     "source": "Upstox",
+     "url": "https://upstox.com/news/market-news/stocks/adani-enterprises-adani-power-in-red-adani-ports-jumps-2-check-how-adani-group-stocks-are-faring-on-dec-2/article-204319",
      "date": "2026-12-02"
     }
    ]
   },
-  "trent-ns": {
-   "why": "Rose 3.8% on Dec 2 to top Nifty gains on expectations of strengthening demand.",
-   "outlook_1y": "Sell-side consensus target 3,424.54 INR from 26 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+  "indiavix": {
+   "why": "",
+   "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "India Markets closing report: crude surge and RBI rate uncertainty drive second straight loss",
-     "source": "The Library",
-     "url": "https://thelibraryestate.com/india-markets-closing-report-crude-surge-and-rbi-rate-uncertainty-drive-second-straight-loss-dec-2-2026/",
-     "date": "2026-12-02"
+     "title": "India VIX Falls 2.49% to 15.75 Despite Stock Market Decline Ahead of RBI Monetary Policy Meeting",
+     "source": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/india-vix-falls-despite-stock-market-decline-ahead-of-rbi-monetary-policy-meeting/",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  "silverbees-ns": {
+   "why": "MCX silver slumped on Dec 4 as the RBI hike and a strong dollar hit bullion.",
+   "outlook_1y": "For the underlying metal, JPMorgan sees silver steadying from Q2 2027 and recovering to the mid-50s dollars by end-2027 (JPMorgan 2027 outlook via BigGo Finance, Nov 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Gold, Silver Rates Today Live On 4 December 2026: Black Friday For Bullion, MCX Gold Extends Loss By Rs 3,600, Silver Price Nosedives Rs 9,600",
+     "source": "Goodreturns",
+     "url": "https://www.goodreturns.in/news/gold-silver-rate-today-live-4-december-2026-comex-mcx-gold-price-silver-price-24k-22k-18k-gold-rates-1551391.html",
+     "date": "2026-12-04"
     },
     {
-     "title": "Sensex slumps 852 pts, Nifty at 25,670; IT, FMCG top sectoral losers",
-     "source": "Business Standard",
-     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-2-nse-bse-sensex-today-nifty50-gift-nifty-warren-buffett-rbi-mpc-meet-126120200093_1.html",
-     "date": "2026-12-02"
+     "title": "Gold Silver Price Today: Gold Falls 2.21%, Silver Drops 4.3%",
+     "source": "The Open Press",
+     "url": "https://theopenpress.in/article/gold-silver-price-today-december-4-2026-mcx-fall",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "apollohosp-ns": {
+   "why": "Apollo Hospitals hit a fresh 52-week high, extending a rally that followed a Macquarie double upgrade.",
+   "outlook_1y": "Sell-side consensus target 9,994.83 INR from 30 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Apollo Hospitals Share Price: 52-Week High, Valuation View",
+     "source": "Univest",
+     "url": "https://univest.in/blogs/why-apollo-hospitals-enterprise-ltd-share-price-52-week-high-today-2026",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Apollo Hospitals Enterprise Ltd. Rallies 3.17% and Holds Above All Key Moving Averages",
+     "source": "MarketsMojo",
+     "url": "https://www.marketsmojo.com/news/stocks-in-action/apollo-hospitals-enterprise-ltd-hits-intraday-high-with-317-surge-on-3-dec-2026-4283089",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Apollo Hospitals Hits Record High As Macquarie Double Upgrades Stock, Sees 20% Upside",
+     "source": "BW Businessworld",
+     "url": "https://www.businessworld.in/article/apollo-hospitals-hits-record-high-as-macquarie-doubleupgrades-stock-sees-20-upside-634472",
+     "date": "2026-11-20"
     }
    ]
   },
   "n225": {
-   "why": "Rose 1.8% as AI and semiconductor shares extended a winning streak after the US chip bounce.",
+   "why": "The Nikkei closed below 60,000 on Dec 4 as an OpenAI revenue report hit AI shares.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Japan Markets pre-market briefing: Nikkei extends winning streak as AI and semiconductor shares rally",
-     "source": "The Library",
-     "url": "https://thelibraryestate.com/japan-markets-pre-market-briefing-nikkei-extends-winning-streak-as-ai-and-semiconductor-shares-rally-dec-4-2026/",
+     "title": "Nikkei Falls Below 60,000 as Asia Stocks Slide on AI, Rate Fears",
+     "source": "Archyde",
+     "url": "https://www.archyde.com/nikkei-falls-below-60000-as-asia-stocks-slide-on-ai-rate-fears/",
      "date": "2026-12-04"
     },
     {
-     "title": "Japan's yen defense faces scrutiny as intervention bar rises",
-     "source": "Bloomberg",
-     "url": "https://bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises",
-     "date": "2026-12-03"
+     "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+     "source": "AP via ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Nikkei drops below 60,000 on AI selloff",
+     "source": "Pollar",
+     "url": "https://pollar.news/en/event/nikkei-falls-below-60000",
+     "date": "2026-12-04"
     }
    ]
   },
   "hsi": {
-   "why": "Fell 0.6% on Dec 2; tech weakness extended the slide into Dec 3 amid antitrust worries.",
+   "why": "The Hang Seng fell on Dec 4 as optical and AI names led a tech sell-off.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Hong Kong Markets closing report: broad technology weakness weighs as Hang Seng extends its decline",
+     "title": "Hong Kong Markets - Closing Report: Hang Seng Falls as Optical Names Lead AI Sell-Off (Dec 4, 2026)",
      "source": "The Library",
-     "url": "https://thelibraryestate.com/hong-kong-markets-closing-report-broad-technology-weakness-weighs-as-hang-seng-extends-its-decline-dec-3-2026/",
-     "date": "2026-12-03"
+     "url": "https://thelibraryestate.com/hong-kong-markets-closing-report-hang-seng-falls-as-optical-names-lead-ai-sell-off-dec-4-2026/",
+     "date": "2026-12-04"
     },
     {
-     "title": "Hang Seng closes 0.56% lower as tech stocks weigh",
-     "source": "ad-hoc-news",
-     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-56-prozent-lower-as-tech-stocks-weigh/70604980",
-     "date": "2026-12-03"
+     "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+     "source": "AP via ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/",
+     "date": "2026-12-04"
     }
    ]
   },
   "ftse": {
-   "why": "Rose 1.3% on Dec 2 to a 52-week high and edged to another closing high on Dec 3.",
+   "why": "The FTSE 100 closed at a record 10,976.26 on Dec 4 as defensive stocks offset tech weakness.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Three major European indices edge higher; UK stocks hit new closing high again",
-     "source": "Longbridge",
-     "url": "https://longbridge.com/en/news/307673745",
-     "date": "2026-12-03"
+     "title": "FTSE 100 Closes at 10,976.26 as Defensive Stocks Lead",
+     "source": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-at-10-976-26-as-defensive-stocks-lead/70642253",
+     "date": "2026-12-04"
     },
     {
-     "title": "European stocks close mixed as Italy lags and German yields fall",
-     "source": "investingLive",
-     "url": "https://investinglive.com/stocks/european-stocks-close-mixed-as-italy-lags-and-german-yields-fall/",
-     "date": "2026-12-03"
+     "title": "European Stocks Close Mostly Higher as Tech Dips",
+     "source": "WiseVoter",
+     "url": "https://wisevoter.com/world/2026/12/04/european-stocks-close-higher-tech-dips-us-payrolls-fall",
+     "date": "2026-12-04"
     },
     {
-     "title": "European stocks end flat as banks slide and chipmakers rally",
-     "source": "MLQ.ai",
-     "url": "https://mlq.ai/news/european-stocks-end-flat-as-banks-slide-and-chipmakers-rally/",
-     "date": "2026-12-03"
+     "title": "Newsquawk European Market Wrap - 4th December 2026",
+     "source": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---4th-december-2026",
+     "date": "2026-12-04"
     }
    ]
   },
   "gdaxi": {
-   "why": "Rose 1% on Dec 2; it was flat on Dec 3 as Bund yields fell.",
+   "why": "The DAX edged up to 25,917.05 on Dec 4 as Europe shrugged off an AI-led tech dip.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "European stocks close mixed as Italy lags and German yields fall",
-     "source": "investingLive",
-     "url": "https://investinglive.com/stocks/european-stocks-close-mixed-as-italy-lags-and-german-yields-fall/",
-     "date": "2026-12-03"
+     "title": "European Stocks Close Mostly Higher as Tech Dips",
+     "source": "WiseVoter",
+     "url": "https://wisevoter.com/world/2026/12/04/european-stocks-close-higher-tech-dips-us-payrolls-fall",
+     "date": "2026-12-04"
     },
     {
-     "title": "European stocks end flat as banks slide and chipmakers rally",
-     "source": "MLQ.ai",
-     "url": "https://mlq.ai/news/european-stocks-end-flat-as-banks-slide-and-chipmakers-rally/",
-     "date": "2026-12-03"
+     "title": "Newsquawk European Market Wrap - 4th December 2026",
+     "source": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---4th-december-2026",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Stock market news for Dec. 4, 2026",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+     "date": "2026-12-04"
     }
    ]
   },
   "tsm": {
-   "why": "",
-   "outlook_1y": "Sell-side consensus target 590.09 USD from 20 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "A WSJ report that OpenAI revenue is about 20% below internal targets hit chip stocks worldwide.",
+   "outlook_1y": "Sell-side consensus target 590.09 USD from 20 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "TSMC U.S.-listed shares rise 1.17% as revenue growth holds",
-     "source": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/66768",
-     "date": "2026-12-01"
+     "title": "TSMC Stocks Fall 3.53% as OpenAI Report Drags Asian and U.S. Chipmakers",
+     "source": "GuruFocus via TradingView",
+     "url": "https://www.tradingview.com/news/gurufocus:b33418a95094b:0-tsmc-stocks-fall-3-53-as-openai-report-drags-asian-and-u-s-chipmakers/",
+     "date": "2026-12-04"
     },
     {
-     "title": "ASML Holding shares surge 4.3%",
-     "source": "GuruFocus",
-     "url": "https://gurufocus.com/news/9238692/asml-holding-nv-asml-shares-surge-43-what-gf-score-of-98-tells-investors",
-     "date": "2026-12-03"
+     "title": "Trump Heads to TSMC's Arizona Plant Today. Taiwan Semiconductor Slides 3% as a Report on OpenAI's Revenue Rattles Chip Stocks",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/trump-heads-tsmc-arizona-plant-141358660.html",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Chip stocks fall after report flags OpenAI revenue shortfall",
+     "source": "Rallies.ai",
+     "url": "https://rallies.ai/news/chip-stocks-fall-after-report-flags-openai-revenue-shortfall-0648654b433b474a",
+     "date": "2026-12-04"
     }
    ]
   },
   "baba": {
-   "why": "Fell 1.1% as Hong Kong tech stocks slid on antitrust and Nvidia-related worries.",
-   "outlook_1y": "Sell-side consensus target 157.86 USD from 40 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "Alibaba fell in Friday's AI and China tech sell-off; no company-specific trigger found.",
+   "outlook_1y": "Sell-side consensus target 157.43 USD from 40 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Hang Seng closes 0.56% lower as tech stocks weigh",
-     "source": "ad-hoc-news",
-     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-56-prozent-lower-as-tech-stocks-weigh/70604980",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Hong Kong Markets closing report: broad technology weakness weighs as Hang Seng extends its decline",
-     "source": "The Library",
-     "url": "https://thelibraryestate.com/hong-kong-markets-closing-report-broad-technology-weakness-weighs-as-hang-seng-extends-its-decline-dec-3-2026/",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "ks11": {
-   "why": "Jumped 4.7% to above 5,600 as Samsung and SK Hynix gained over 3% on the chip rally.",
-   "outlook_1y": "No cited forecast found this run.",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Kospi opens above 5,600 as Samsung Electronics, SK Hynix gain more than 3% on chip rally",
-     "source": "Bloomingbit",
-     "url": "https://en.bloomingbit.io/feed/news/125862",
+     "title": "Alibaba Group (NYSE:BABA) Stock Falls 2.1% - Here's Why",
+     "source": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/price-alibaba-group-nyse-baba-stock-falls-21-heres-why-2026-12-04/",
      "date": "2026-12-04"
     },
     {
-     "title": "Seoul shares rise for 6th day to 1-month high on tech rally",
-     "source": "UPI",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/03/korea-KOSPI-Korea-Stock-Index-tech-rally-month-high/3401796291233/",
+     "title": "Alibaba stock outlook: Why shares are falling despite AI and cloud revenue growth",
+     "source": "Invezz",
+     "url": "https://invezz.com/nz/news/2026/12/03/alibaba-stock-outlook-why-shares-are-falling-despite-ai-and-cloud-revenue-growth/",
      "date": "2026-12-03"
     },
     {
-     "title": "South Korean shares rise for 6th day as chipmakers extend gains",
-     "source": "Business Recorder (Reuters)",
-     "url": "https://www.brecorder.com/news/40451899/south-korean-shares-rise-for-6th-day-as-chipmakers-extend-gains",
-     "date": "2026-12-03"
+     "title": "Hong Kong Markets - Closing Report: Hang Seng Falls as Optical Names Lead AI Sell-Off (Dec 4, 2026)",
+     "source": "The Library",
+     "url": "https://thelibraryestate.com/hong-kong-markets-closing-report-hang-seng-falls-as-optical-names-lead-ai-sell-off-dec-4-2026/",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "005930-ks": {
+   "why": "Samsung reversed an early rally to close 6.1% lower after the OpenAI revenue report.",
+   "outlook_1y": "Sell-side consensus target 444,472.22 KRW from 36 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Samsung Electronics Stocks Fall 6.07% as Kospi Reverses on OpenAI Report",
+     "source": "GuruFocus",
+     "url": "https://www.gurufocus.com/news/9240339/samsung-electronics-stocks-fall-607-as-kospi-reverses-on-openai-report",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "KOSPI Plunges on OpenAI Shock; Samsung, SK hynix Swing to 3% Losses",
+     "source": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/market/2026/12/04/kospi-plunges-on-openai-shock-samsung-sk-hynix-swing-to-3",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Seoul shares tumble 5% to end 6-day winning streak",
+     "source": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10959575",
+     "date": "2026-12-04"
     }
    ]
   },
   "asml": {
-   "why": "Rose 4.3% as chip stocks rebounded, extending a 5% weekly gain.",
-   "outlook_1y": "Sell-side consensus target 2,068.72 USD from 16 analysts (Yahoo Finance consensus, 4 Dec 2026).",
+   "why": "ASML slid with chipmakers after the OpenAI revenue report revived doubts about AI spending.",
+   "outlook_1y": "Sell-side consensus target 2,071.86 USD from 16 analysts (Yahoo Finance consensus, 5 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "ASML Holding shares surge 4.3%",
-     "source": "GuruFocus",
-     "url": "https://gurufocus.com/news/9238692/asml-holding-nv-asml-shares-surge-43-what-gf-score-of-98-tells-investors",
-     "date": "2026-12-03"
+     "title": "ASML Stocks Fall 2.06% as AI Selloff Tests Its Sold-Out 2027 Outlook",
+     "source": "GuruFocus via TradingView",
+     "url": "https://www.tradingview.com/news/gurufocus:d88945ca2094b:0-asml-stocks-fall-2-06-as-ai-selloff-tests-its-sold-out-2027-outlook/",
+     "date": "2026-12-04"
     },
     {
-     "title": "ASML shares up 4.3%",
-     "source": "MarketBeat",
-     "url": "https://marketbeat.com/instant-alerts/price-asml-nasdaq-asml-shares-up-43-should-you-buy-2026-12-03",
-     "date": "2026-12-03"
+     "title": "Chip stocks fall after report flags OpenAI revenue shortfall",
+     "source": "Rallies.ai",
+     "url": "https://rallies.ai/news/chip-stocks-fall-after-report-flags-openai-revenue-shortfall-0648654b433b474a",
+     "date": "2026-12-04"
     }
    ]
   },
-  "sony": {
-   "why": "",
-   "outlook_1y": "Sell-side consensus target 31.75 USD from 4 analysts (Yahoo Finance consensus, 4 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Sony insider sells 1.24 million dollars in stock",
-     "source": "MarketBeat",
-     "url": "https://marketbeat.com/instant-alerts/insider-sony-nyse-sony-insider-sells-124324915-in-stock-2026-12-03",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "inrx": {
-   "why": "Rose 0.5%; the rupee ended Dec 3 near 92.96 as traders awaited the RBI decision.",
+  "ks11": {
+   "why": "The Kospi tumbled to 5,241.55 on Dec 4, triggering a sell-side sidecar, after the OpenAI revenue report.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Indian rupee ends choppy day flat, all eyes turn to RBI policy outcome",
-     "source": "Business Recorder (Reuters)",
-     "url": "https://www.brecorder.com/news/40451919/indian-rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome",
-     "date": "2026-12-03"
+     "title": "Seoul shares tumble 5% to end 6-day winning streak",
+     "source": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10959575",
+     "date": "2026-12-04"
     },
     {
-     "title": "Rupee falls for second straight session as RBI partially eases forex curbs",
-     "source": "Business Standard",
-     "url": "https://www.business-standard.com/finance/news/rupee-falls-for-second-straight-session-as-rbi-partially-eases-forex-curbs-126120201056_1.html",
-     "date": "2026-12-02"
+     "title": "KOSPI Plunges on OpenAI Shock; Samsung, SK hynix Swing to 3% Losses",
+     "source": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/market/2026/12/04/kospi-plunges-on-openai-shock-samsung-sk-hynix-swing-to-3",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "South Korea Kospi Plunges 5% After OpenAI Revenue Report Triggers Circuit Breaker",
+     "source": "Archyde",
+     "url": "https://www.archyde.com/south-korea-kospi-plunges-5-after-openai-revenue-report-triggers-circuit-breaker/",
+     "date": "2026-12-04"
     }
    ]
   },
   "dx-y-nyb": {
-   "why": "Rose 0.2% to a 52-week high of 105.05 on US growth and Fed rate hike bets.",
+   "why": "Dollar eased after US payrolls fell 6,000 but still logged a sixth straight weekly gain.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Dollar rises on U.S. growth, interest rate bets",
+     "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
      "source": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets.html",
-     "date": "2026-12-03"
+     "url": "https://www.cnbc.com/2026/12/04/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow.html",
+     "date": "2026-12-04"
     },
     {
-     "title": "Dollar rallies on US growth, interest rate bets",
-     "source": "Free Malaysia Today (Reuters)",
-     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets",
-     "date": "2026-12-03"
+     "title": "Dollar Slips After Weak US Jobs Report",
+     "source": "WiseVoter",
+     "url": "https://wisevoter.com/world/2026/12/04/dollar-falls-after-weak-us-payrolls-report",
+     "date": "2026-12-04"
     },
     {
-     "title": "Dollar hits a 21-month high on Fed hike bets, sending sterling under 1.30",
-     "source": "CapitalStreetFX",
-     "url": "https://www.capitalstreetfx.com/market-analysis/daily-forex-report-03-dec-2026/",
-     "date": "2026-12-03"
+     "title": "Forex - Day Close Report: Dollar's Sixth Weekly Gain Survives a Payrolls Shock as Yen Closes Past 160 (Dec 4, 2026)",
+     "source": "The Library",
+     "url": "https://thelibraryestate.com/forex-day-close-report-dollars-sixth-weekly-gain-survives-a-payrolls-shock-as-yen-closes-past-160-dec-4-2026/",
+     "date": "2026-12-04"
     }
    ]
   },
   "gbpusdx": {
-   "why": "Fell 0.4% to a 52-week low below 1.30 as a strong dollar met softer BoE hike bets.",
+   "why": "Sterling hit lows on a firm dollar before weak US payrolls gave it a late lift.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Dollar hits a 21-month high on Fed hike bets, sending sterling under 1.30",
-     "source": "CapitalStreetFX",
-     "url": "https://www.capitalstreetfx.com/market-analysis/daily-forex-report-03-dec-2026/",
-     "date": "2026-12-03"
+     "title": "GBP/USD Rallies to 1.2986 as US Payrolls Contract by 6K in November",
+     "source": "FinScans",
+     "url": "https://finscans.com/news/2026/12/04/gbpusd-rallies-to-12986-as-us-payrolls-contract-by-6k-in",
+     "date": "2026-12-04"
     },
     {
-     "title": "Dollar rises on U.S. growth, interest rate bets",
+     "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
      "source": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/03/dollar-rallies-on-us-growth-interest-rate-bets.html",
-     "date": "2026-12-03"
+     "url": "https://www.cnbc.com/2026/12/04/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow.html",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Forex Today: US Dollar consolidates gains ahead of critical employment data",
+     "source": "FXStreet",
+     "url": "https://www.fxstreet.com/news/forex-today-us-dollar-consoliadtes-gains-ahead-of-critical-employment-data-202612040719",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "eurusdx": {
+   "why": "Euro sat near lows as the dollar hit a 21-month high on Fed hike bets before payrolls.",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow.html",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Forex - Day Close Report: Dollar's Sixth Weekly Gain Survives a Payrolls Shock as Yen Closes Past 160 (Dec 4, 2026)",
+     "source": "The Library",
+     "url": "https://thelibraryestate.com/forex-day-close-report-dollars-sixth-weekly-gain-survives-a-payrolls-shock-as-yen-closes-past-160-dec-4-2026/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Dollar Slips After Weak US Jobs Report",
+     "source": "WiseVoter",
+     "url": "https://wisevoter.com/world/2026/12/04/dollar-falls-after-weak-us-payrolls-report",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "gbpinrx": {
+   "why": "",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow.html",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "GBP/USD Rallies to 1.2986 as US Payrolls Contract by 6K in November",
+     "source": "FinScans",
+     "url": "https://finscans.com/news/2026/12/04/gbpusd-rallies-to-12986-as-us-payrolls-contract-by-6k-in",
+     "date": "2026-12-04"
     }
    ]
   },
   "gcf": {
-   "why": "Rose 2.2% as quantum security fears battered crypto and sent investors toward havens.",
+   "why": "Gold climbed back toward $3,800 after weak US jobs data cast doubt on more Fed hikes.",
    "outlook_1y": "Goldman Sachs end-2027 target 4,650 dollars; UBS 5,000 dollars for end-2027 (exchangerates.org.uk, 19 Nov 2026). J.P. Morgan strategist Yuxuan Tang sees about 4,600 dollars by Q4 2027 (Kitco, 27 Nov 2026). Natixis warned of a possible drop to 3,340 dollars (Kitco headline, 23 Nov 2026).",
    "outlook_lt": "Goldman Sachs pushed its call for a fresh record out to end-2028 at 5,600 dollars (TheStreet, Nov 2026).",
    "news": [
     {
-     "title": "Gold jumps 2.7% to 3,759 and silver surges nearly 4% as quantum panic batters crypto",
-     "source": "TipRanks",
-     "url": "https://www.tipranks.com/news/gold-jumps-2-7-to-3759-and-silver-surges-nearly-4-as-quantum-panic-batters-crypto",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Gold and silver climb amid crypto chaos",
-     "source": "BeInCrypto",
-     "url": "https://beincrypto.com/gold-silver-surge-market-turbulence-safe-havens",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data",
+     "title": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report",
      "source": "Kitco",
-     "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am",
-     "date": "2026-12-01"
+     "url": "http://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Gold Rallies to $3,753 as US Payrolls Shrink by 6K in November",
+     "source": "FinScans",
+     "url": "https://finscans.com/news/2026/12/04/gold-rallies-to-3753-as-us-payrolls-shrink-by-6k-in-november",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Gold eases as dollar firms ahead of US payrolls data",
+     "source": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40452071/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data",
+     "date": "2026-12-04"
     }
    ]
   },
   "sif": {
-   "why": "Jumped 4% alongside gold as the crypto rout drove safe haven buying.",
+   "why": "Silver recovered above $46 late Friday after weak US payrolls, following a steep morning drop.",
    "outlook_1y": "JPMorgan sees silver steadying from Q2 2027 and recovering to the mid-50s dollars by end-2027 (JPMorgan 2027 outlook via BigGo Finance, Nov 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Gold jumps 2.7% to 3,759 and silver surges nearly 4% as quantum panic batters crypto",
-     "source": "TipRanks",
-     "url": "https://www.tipranks.com/news/gold-jumps-2-7-to-3759-and-silver-surges-nearly-4-as-quantum-panic-batters-crypto",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Gold and silver climb amid crypto chaos",
-     "source": "BeInCrypto",
-     "url": "https://beincrypto.com/gold-silver-surge-market-turbulence-safe-havens",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data",
+     "title": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report",
      "source": "Kitco",
-     "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am",
-     "date": "2026-12-01"
+     "url": "http://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Silver Rallies to $46.20 as Weak US Payrolls Data Weighs on Dollar",
+     "source": "FinScans",
+     "url": "https://finscans.com/news/2026/12/04/silver-rallies-to-4620-as-weak-us-payrolls-data-weighs-on",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Silver sinks 4.6% to $43.83 and gold falls 2.4% as the dollar firms before payrolls",
+     "source": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/silver-plunges-4-percent-gold-falls-2-percent-dollar-firm-ahead-of-payrolls-december-4-2026",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -1105,218 +1191,238 @@
    "why": "",
    "outlook_1y": "JPMorgan expects copper to fall toward 11,000 dollars a ton, stabilising in the second half of 2027 (JPMorgan 2027 outlook via Futu News, Nov 2026).",
    "outlook_lt": "No cited forecast found this run.",
-   "news": []
+   "news": [
+    {
+     "title": "Copper Falls as AI Jitters, Weak US Jobs Hit Markets",
+     "source": "Emergent",
+     "url": "https://emergent.sh/news/copper-falls-ai-jitters-weak-us-jobs-hit",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Daily round-up: LME base metals rise; BHP and Lundin approve $8.7 billion copper project",
+     "source": "BigMint",
+     "url": "https://www.bigmint.co/insights/detail/daily-round-up-lme-base-metals-rise-bhp-and-lundin-approve-8-7-billion-copper-project-814900",
+     "date": "2026-12-03"
+    }
+   ]
   },
   "clf": {
-   "why": "Fell 3% after an unexpected 3.3 million barrel US crude build prompted profit-taking.",
-   "outlook_1y": "Goldman Sachs sees Brent averaging 88 dollars in 2027 and easing to 78 by December 2027, with WTI at 70 by end-2027 (investingLive, Nov 2026). Morgan Stanley forecasts Brent at 75 dollars in Q4 2027 (CNBC, 16 Nov 2026).",
+   "why": "WTI fell 1.5% as a crude inventory build outweighed Strait of Hormuz supply risks.",
+   "outlook_1y": "Goldman Sachs sees Brent averaging 88 dollars in 2027 and easing to 78 by December 2027, with WTI at 70 by end-2027 (investingLive, Nov 2026). Morgan Stanley raised its 2027 Brent forecast to 86.30 dollars (ROIC.ai, 16 Nov 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Oil settles 2 dollars per barrel lower as market weighs mounting supply and Gulf tanker attacks",
-     "source": "urgent.news",
-     "url": "https://urgent.news/2026/12/03/oil-settles-us-2-per-barrel-lower-as-market-weighs-mounting-supply",
-     "date": "2026-12-03"
+     "title": "WTI Oil sinks as inventory build drowns out Strait of Hormuz risks",
+     "source": "FXStreet",
+     "url": "https://www.fxstreet.com/news/wti-oil-sinks-as-inventory-build-drowns-out-strait-of-hormuz-risks-202612041908",
+     "date": "2026-12-04"
     },
     {
-     "title": "Oil prices slip as US crude stocks rise",
-     "source": "Wisevoter",
-     "url": "https://wisevoter.com/world/2026/12/03/oil-prices-fall-us-crude-inventories-rise",
-     "date": "2026-12-03"
+     "title": "Oil falls as WTI settles at $83.15 and Brent at $91.63",
+     "source": "The Circuitry",
+     "url": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8315-and-brent-at-9163-mx9i35dn",
+     "date": "2026-12-04"
     },
     {
-     "title": "Oil price today: Brent slips below 94 dollars as traders shrug off Hormuz risks",
-     "source": "Invezz",
-     "url": "https://invezz.com/in/news/2026/12/03/oil-price-today-brent-slips-below-dollar94-as-traders-shrug-off-hormuz-risks/",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "bzf": {
-   "why": "Fell 5.4% (front-month data) after a surprise US crude build and profit-taking post-rally.",
-   "outlook_1y": "Goldman Sachs sees Brent averaging 88 dollars in 2027 and easing to 78 by December 2027, with WTI at 70 by end-2027 (investingLive, Nov 2026). Morgan Stanley forecasts Brent at 75 dollars in Q4 2027 (CNBC, 16 Nov 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Oil settles 2 dollars per barrel lower as market weighs mounting supply and Gulf tanker attacks",
-     "source": "urgent.news",
-     "url": "https://urgent.news/2026/12/03/oil-settles-us-2-per-barrel-lower-as-market-weighs-mounting-supply",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Oil price today: Brent slips below 94 dollars as traders shrug off Hormuz risks",
-     "source": "Invezz",
-     "url": "https://invezz.com/in/news/2026/12/03/oil-price-today-brent-slips-below-dollar94-as-traders-shrug-off-hormuz-risks/",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Oil prices slip as US crude stocks rise",
-     "source": "Wisevoter",
-     "url": "https://wisevoter.com/world/2026/12/03/oil-prices-fall-us-crude-inventories-rise",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "ngf": {
-   "why": "Rose 3.9% as colder near-term US weather forecasts lifted heating demand expectations.",
-   "outlook_1y": "No cited forecast found this run.",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Natural gas price, news and historical data",
-     "source": "Trading Economics",
-     "url": "https://tradingeconomics.com/commodity/natural-gas",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Natural gas market indicators, December 3, 2026",
-     "source": "American Gas Association",
-     "url": "https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-december-3-2026/",
-     "date": "2026-12-03"
+     "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
+     "source": "Reuters via Investing.com",
+     "url": "https://investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-5065931",
+     "date": "2026-12-04"
     }
    ]
   },
   "remx": {
-   "why": "",
+   "why": "Rare earth stocks sold off Friday, with MP Materials and USA Rare Earth among the decliners.",
    "outlook_1y": "No cited forecast found this run.",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": []
-  },
-  "mp": {
-   "why": "Rose 2.8% as rare earth stocks extended a rebound, with insiders buying shares recently.",
-   "outlook_1y": "Sell-side consensus target 64.50 USD from 16 analysts (Yahoo Finance consensus, 4 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "MP Materials stock jumps 2.7%",
-     "source": "MarketBeat",
-     "url": "https://www.marketbeat.com/instant-alerts/price-mp-materials-nyse-mp-stock-jumps-27-whats-next-2026-12-03/",
-     "date": "2026-12-03"
+     "title": "MP Materials and USA Rare Earth Shares Fall in Friday Trading",
+     "source": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/68648",
+     "date": "2026-12-04"
     },
     {
-     "title": "MP Materials insiders just spent millions buying the dip",
-     "source": "Motley Fool",
+     "title": "MP Materials (NYSE:MP) Stock Falls 5.2% - What's Next?",
+     "source": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/price-mp-materials-nyse-mp-stock-falls-52-whats-next-2026-12-04/",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "mp": {
+   "why": "MP Materials fell 5.2% in a broad rare earth sell-off; no company news found.",
+   "outlook_1y": "Sell-side consensus target 64.50 USD from 16 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "MP Materials (NYSE:MP) Stock Falls 5.2% - What's Next?",
+     "source": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/price-mp-materials-nyse-mp-stock-falls-52-whats-next-2026-12-04/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "MP Materials and USA Rare Earth Shares Fall in Friday Trading",
+     "source": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/68648",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "MP Materials Insiders Just Spent Millions Buying the Dip. Peter Lynch Knew What That Means.",
+     "source": "The Motley Fool",
      "url": "https://www.fool.com/investing/2026/12/03/mp-materials-insiders-just-spent-millions-buying-the-dip-peter-lynch-knew-what-that-means/",
      "date": "2026-12-03"
+    }
+   ]
+  },
+  "lyc-ax": {
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 16.62 AUD from 13 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "MP Materials and USA Rare Earth Shares Fall in Friday Trading",
+     "source": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/68648",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "nem": {
+   "why": "Newmont rose as gold rallied and a large US bank upgraded it to a top pick.",
+   "outlook_1y": "Sell-side consensus target 133.19 USD from 15 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Australia Markets - Mid-Morning Update: Gold Shares Advance as ASX 200 Holds Near 9,159 (Dec 4, 2026)",
+     "source": "The Library",
+     "url": "https://thelibraryestate.com/australia-markets-mid-morning-update-gold-shares-advance-as-asx-200-holds-near-9159-dec-4-2026/",
+     "date": "2026-12-04"
     },
     {
-     "title": "MP Materials revenue jumped 176%. Here's what powered the surge",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/03/mp-materials-revenue-jumped-176-heres-what-powered-the-surge/",
-     "date": "2026-12-03"
+     "title": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report",
+     "source": "Kitco",
+     "url": "http://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Top Gold Stocks To Keep An Eye On - December 4th",
+     "source": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/list-top-gold-stocks-to-keep-an-eye-on-december-4th-2026-12-04/",
+     "date": "2026-12-04"
     }
    ]
   },
   "btc-usd": {
-   "why": "Fell 9.7% to a 52-week low after an NSA post-quantum advisory sparked encryption fears.",
-   "outlook_1y": "Standard Chartered's February 2026 revision put bitcoin at 100,000 dollars for end-2026 and 200,000 dollars for end-2027 (Investing.com, Feb 2026); no newer cited revision found this run.",
-   "outlook_lt": "Standard Chartered kept its 2030 bitcoin forecast at 500,000 dollars in its February 2026 revision (Investing.com, Feb 2026).",
+   "why": "Bitcoin slid after an NSA call to speed up post-quantum cryptography, though the warning never named vulnerable systems.",
+   "outlook_1y": "Standard Chartered (Geoffrey Kendrick) halved its bitcoin targets to 60,000 dollars for end-2026 and 100,000 dollars for end-2027 (The Block, 4 Dec 2026).",
+   "outlook_lt": "Standard Chartered cut its end-2030 bitcoin target to 250,000 dollars from 500,000 (The Block, 4 Dec 2026).",
    "news": [
     {
-     "title": "Bitcoin plunges to two-year low as AI, quantum fears shake crypto markets",
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-03/crypto-insiders-urge-calm-as-ai-fears-fuel-brutal-bitcoin-rout",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Bitcoin nosedives below 53,000 dollars as quantum fears grip crypto",
+     "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
      "source": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+     "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
      "date": "2026-12-03"
     },
     {
-     "title": "Bitcoin plunges on encryption warnings",
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings",
-     "date": "2026-12-03"
+     "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+     "source": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+     "source": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+     "date": "2026-12-04"
     }
    ]
   },
   "eth-usd": {
-   "why": "Fell 1.5% as quantum encryption fears, ETF outflows and higher yields hit crypto.",
-   "outlook_1y": "No cited forecast found this run.",
+   "why": "Ether dropped below $1,500 for the first time since April 2025 amid quantum fears and spot ETF outflows.",
+   "outlook_1y": "No cited forecast found this run. Standard Chartered said on 4 Dec 2026 the ETH/BTC ratio could double but gave no ether price target (The Block).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Bitcoin nosedives below 53,000 dollars as quantum fears grip crypto",
-     "source": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-     "date": "2026-12-03"
+     "title": "Ether Price Forecast: Quantum Fears and ETF Outflows Hit ETH",
+     "source": "IG",
+     "url": "https://www.ig.com/uk/news-and-trade-ideas/ether-price-crashes-as-quantum-computing-fears-and-etf-outflows-hit-ethereum-261204",
+     "date": "2026-12-04"
     },
     {
-     "title": "Crypto market down today: BTC at 53K, ETH near 1.5K as quantum fears, ETF flows, macro pressures hit",
-     "source": "Crypto Times",
-     "url": "https://www.cryptotimes.io/2026/12/03/crypto-market-down-today-btc-at-56k-eth-near-1-5k-as-quantum-fears-etf-flows-macro-pressures-hit/",
-     "date": "2026-12-03"
+     "title": "Ethereum Price Forecast: ETH falls below $1,500 as developers prioritize post-quantum security",
+     "source": "FXStreet",
+     "url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-eth-tests-1-512-as-developers-prioritize-post-quantum-security-202612042243",
+     "date": "2026-12-04"
     },
     {
-     "title": "Crypto market crashes below 2 trillion dollars as Anthropic research fuels quantum fears",
-     "source": "Invezz",
-     "url": "https://invezz.com/news/2026/12/03/crypto-market-crash-anthropic-research-quantum-fears-bitcoin-xrp-ethereum-solana/",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "ibit": {
-   "why": "Fell 12% to a 52-week low as bitcoin plunged on quantum encryption fears.",
-   "outlook_1y": "No cited forecast found this run.",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Crypto stocks plunge as quantum encryption fears send Bitcoin to two-year low",
-     "source": "Proactive Investors",
-     "url": "https://www.proactiveinvestors.com/companies/news/1102936/crypto-stocks-plunge-as-quantum-encryption-fears-send-bitcoin-to-two-year-low-1102936.html",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Bitcoin plunges to two-year low as AI, quantum fears shake crypto markets",
-     "source": "Bloomberg",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-03/crypto-insiders-urge-calm-as-ai-fears-fuel-brutal-bitcoin-rout",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "xrp-usd": {
-   "why": "Fell 7% to a 52-week low near 0.86 dollars after the NSA encryption warning.",
-   "outlook_1y": "No cited forecast found this run.",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "XRP crash: price falls to 0.85 dollars after NSA warning",
+     "title": "Crypto crash: the 10 biggest losers as $3.6 billion is liquidated",
      "source": "CryptoTicker",
-     "url": "https://cryptoticker.io/en/xrp-crash-nsa-warning-price-085-dollars/",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "XRP price craters to 0.84 dollars as traders brace for deeper December sell-off",
-     "source": "Bitcoin.com News",
-     "url": "https://news.bitcoin.com/market-updates/xrp-price-craters-0-84-traders-brace-even-deeper-december-sell-off/",
-     "date": "2026-12-03"
-    },
-    {
-     "title": "Bitcoin nosedives below 53,000 dollars as quantum fears grip crypto",
-     "source": "CoinDesk",
-     "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-     "date": "2026-12-03"
+     "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/",
+     "date": "2026-12-04"
     }
    ]
   },
-  "bnb-usd": {
-   "why": "Fell 6.3% to a 52-week low as the quantum scare dragged altcoins lower.",
+  "dot-usd": {
+   "why": "Polkadot fell 22.3% as 3.6 billion dollars of mostly long crypto positions were liquidated.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Crypto market crashes below 2 trillion dollars as Anthropic research fuels quantum fears",
-     "source": "Invezz",
-     "url": "https://invezz.com/news/2026/12/03/crypto-market-crash-anthropic-research-quantum-fears-bitcoin-xrp-ethereum-solana/",
-     "date": "2026-12-03"
+     "title": "Crypto crash: the 10 biggest losers as $3.6 billion is liquidated",
+     "source": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/",
+     "date": "2026-12-04"
     },
     {
-     "title": "Crypto market down today: BTC at 53K, ETH near 1.5K as quantum fears, ETF flows, macro pressures hit",
-     "source": "Crypto Times",
-     "url": "https://www.cryptotimes.io/2026/12/03/crypto-market-down-today-btc-at-56k-eth-near-1-5k-as-quantum-fears-etf-flows-macro-pressures-hit/",
+     "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+     "source": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
      "date": "2026-12-03"
+    }
+   ]
+  },
+  "doge-usd": {
+   "why": "Dogecoin fell 18.6% as 3.6 billion dollars of mostly long crypto positions were liquidated.",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Crypto crash: the 10 biggest losers as $3.6 billion is liquidated",
+     "source": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+     "source": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "sol-usd": {
+   "why": "Solana plunged as quantum security fears shook crypto markets.",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Crypto crash: the 10 biggest losers as $3.6 billion is liquidated",
+     "source": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+     "source": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Solana (SOL) Price Plunges as Quantum Security Fears Shake Crypto Markets",
+     "source": "CoinCentral",
+     "url": "https://coincentral.com/solana-sol-price-plunges-as-quantum-security-fears-shake-crypto-markets/",
+     "date": ""
     }
    ]
   }
