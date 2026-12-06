@@ -1,8 +1,8 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-05T00:45:30+00:00",
- "headline": "Bitcoin plunges 15.2% to a 52-week low as Nvidia slides 7.8% and the Nasdaq drops 2.4%",
- "subhead": "Oracle lost 9.4% on a report that OpenAI revenue lags targets, US payrolls fell by 6,000 and the 10-year yield eased to 5.02%, while the RBI hiked 50 bp to 6% ahead of the Fed on 9 December.",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T01:20:00+00:00",
+ "headline": "Bitcoin slides another 4.7% to 43,208, a fresh 52-week low, as Fed week approaches",
+ "subhead": "Ether fell 5.3% to 1,338, also a 52-week low, extending a crypto rout after Friday's AI-led sell-off cut the Nasdaq 2.4% and Nvidia 7.8%; the Fed decides on 9 December.",
  "summary": {
   "us": [
    {
@@ -23,14 +23,14 @@
   ],
   "india": [
    {
-    "text": "RBI hiked the repo rate 50 bp to 6% on Dec 4, double the expected 25 bp, in a 5-1 vote, keeping a calibrated tightening stance.",
-    "source": "Upstox",
-    "url": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/"
+    "text": "Nifty rose 50.40 points to 25,698.90 and Sensex 429.57 points to 83,796.94 on Dec 4, ending a losing streak as banks rallied after the RBI's 50 bp hike to 6%.",
+    "source": "KC Securities",
+    "url": "https://kcsecurities.com/news-detail/stock-market-today-4-december-2026/"
    },
    {
-    "text": "Nifty rose 50.40 points to 25,698.90 and Sensex 429.57 points to 83,796.94 on Dec 4, ending a three-day slide as banks and IT rallied.",
-    "source": "Zee Business",
-    "url": "https://www.zeebiz.com/market-news/news-sensex-rises-430-points-nifty-closes-above-25650-it-banking-stocks-lead-gains-auto-and-realty-stocks-lag-406482"
+    "text": "FIIs were net sellers of 456 crore rupees in cash on Dec 4 while DIIs bought 743 crore rupees, a combined net inflow of about 287 crore.",
+    "source": "Quantsapp",
+    "url": "https://www.quantsapp.com/fii-dii"
    },
    {
     "text": "The rupee slipped 3 paise to 93.00 per dollar (provisional) despite the hike, as importer dollar demand and a firm dollar weighed.",
@@ -50,9 +50,9 @@
     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ftse-100-closes-at-10-976-26-as-defensive-stocks-lead/70642253"
    },
    {
-    "text": "Bitcoin crashed 15.2% to 44,732 dollars, a 52-week low, as 3.6 billion dollars of mostly long positions were liquidated.",
-    "source": "CryptoTicker",
-    "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/"
+    "text": "Bitcoin dipped to about 41,400 dollars on Saturday before recovering to near 44,600 as OpenAI and Anthropic downplayed a quantum encryption threat.",
+    "source": "CoinDesk",
+    "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
    }
   ]
  },
@@ -97,8 +97,8 @@
    "lot": "22 shares",
    "size": "₹2,830.79 crore (all OFS)",
    "subscription": "2.35x overall at day 2 close (QIB 1.48x, NII 5.68x, retail 1.42x)",
-   "gmp": "₹225 (Dec 4)",
-   "gmp_url": "https://www.investorgain.com/chr-gmp/encube-ethicals-ipo/3211",
+   "gmp": "₹226 (34.4%)",
+   "gmp_url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
    "source": "Chittorgarh",
    "source_url": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
    "drhp_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html"
@@ -218,7 +218,7 @@
  ],
  "weekly": {
   "week_ending": "2026-12-04",
-  "narrative": "Friday's AI sell-off, sparked by Nvidia's expected filing delay and a report that OpenAI revenue lags its targets, erased the week's gains, leaving the S&P 500 flat and the Nasdaq up 0.2% even as November payrolls unexpectedly fell by 6,000. In India, the Nifty slid for three sessions into the RBI meeting, then rose on Friday after the central bank hiked 50 bp to 6%, more than expected, as banks and IT rallied. Gold gained 5.0% and silver 7.7% on the week as crypto turmoil and weaker US jobs data drew buyers to havens, while bitcoin lost 24.6% to a 52-week low after an NSA post-quantum encryption advisory and heavy liquidations. Next week turns on the Fed decision on 9 December, where a 25 bp hike is widely expected, US CPI on 10 December and results from Broadcom and Adobe."
+  "narrative": "Friday's AI sell-off, sparked by Nvidia's expected filing delay and a report that OpenAI revenue lags its targets, erased the week's gains, leaving the S&P 500 flat and the Nasdaq up 0.2% even as November payrolls unexpectedly fell by 6,000. In India, the Nifty slid for three sessions into the RBI meeting, then rose on Friday after the central bank hiked 50 bp to 6%, more than expected, as banks and IT rallied. Gold gained 4.0% and silver 5.8% on the week as crypto turmoil and weaker US jobs data drew buyers to havens, while bitcoin lost 27.9% to a 52-week low after an NSA post-quantum encryption advisory and heavy liquidations. Next week turns on the Fed decision on 9 December, where a 25 bp hike is widely expected, US CPI on 10 December and results from Broadcom and Adobe."
  },
  "assets": {
   "gspc": {
@@ -296,6 +296,164 @@
     }
    ]
   },
+  "aapl": {
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 347.36 USD from 38 analysts (Yahoo Finance consensus, 6 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Why Is Apple the Only $5 Trillion Company on the Planet?",
+     "source": "The Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/04/why-is-apple-the-only-usd5-trillion-company-on-the-planet/",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "msft": {
+   "why": "A WSJ report that OpenAI is missing revenue targets hit Microsoft, its largest outside shareholder.",
+   "outlook_1y": "Sell-side consensus target 636.18 USD from 54 analysts (Yahoo Finance consensus, 6 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Microsoft Shares Slide 3% as Report OpenAI Is Missing Revenue Targets Revives Doubts Over Big AI Spending",
+     "source": "IBTimes Australia",
+     "url": "https://www.ibtimes.com.au/microsoft-shares-fall-openai-revenue-target-1879817",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Microsoft, Amazon Dip as OpenAI Revenue Stalls, Rattling Investors",
+     "source": "FX Leaders",
+     "url": "https://www.fxleaders.com/news/2026/12/04/microsoft-amazon-dip-as-openai-revenue-stalls-rattling-investors/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-falling-behind-internal-revenue-041201719.html",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "nvda": {
+   "why": "Shares tumbled after Semafor reported Nvidia is expected to delay its quarterly 10-Q filing.",
+   "outlook_1y": "Sell-side consensus target 239.11 USD from 58 analysts (Yahoo Finance consensus, 6 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Nvidia shares slide as Semafor reports company expected to delay 10-Q filing",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-slide-semafor-reports-143734087.html",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Nvidia, Oracle And Other Tech Stocks Fall Sharply Amid Poor Jobs Report",
+     "source": "Forbes",
+     "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/04/major-tech-stocks-tumble-amid-nvidia-filing-delay-and-poor-jobs-report/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Nvidia Is Plunging on Expected Delay of 10-Q Filing. Experts Weigh in on Why.",
+     "source": "IBTimes",
+     "url": "https://www.ibtimes.com/nvidia-10q-filing-delay-disclosure-concerns-3810532",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "amzn": {
+   "why": "Amazon slipped as the OpenAI revenue report hit AI stocks during AWS re:Invent week.",
+   "outlook_1y": "Sell-side consensus target 326.34 USD from 60 analysts (Yahoo Finance consensus, 6 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Amazon (NASDAQ:AMZN) Stock Slips as AI Shares Fall on OpenAI Report During AWS re:Invent",
+     "source": "Kalkine",
+     "url": "https://kalkine.com/news/retail/amazon-nasdaqamzn-stock-slips-as-ai-shares-fall-on-openai-report-during-aws-reinvent",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Amazon Shares Dip Nearly 2% as AI Sell-Off Spreads to Big Tech and Company Confirms New Corporate Job Cuts",
+     "source": "IBTimes Australia",
+     "url": "https://www.ibtimes.com.au/amazon-shares-fall-ai-selloff-job-cuts-1879813",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Microsoft, Amazon Dip as OpenAI Revenue Stalls, Rattling Investors",
+     "source": "FX Leaders",
+     "url": "https://www.fxleaders.com/news/2026/12/04/microsoft-amazon-dip-as-openai-revenue-stalls-rattling-investors/",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "googl": {
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 394.39 USD from 54 analysts (Yahoo Finance consensus, 6 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "meta": {
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 844.26 USD from 58 analysts (Yahoo Finance consensus, 6 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Meta Platforms stock price target held at $880 by Barclays on AI revenue outlook",
+     "source": "Investing.com",
+     "url": "https://www.investing.com/news/analyst-ratings/meta-platforms-stock-price-target-held-at-880-by-barclays-on-ai-revenue-outlook-93CH-5066727",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "tsla": {
+   "why": "Tesla fell after its board chair said no agreement has been reached on a SpaceX combination.",
+   "outlook_1y": "Sell-side consensus target 422.71 USD from 41 analysts (Yahoo Finance consensus, 6 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Lack of News on Possible Merger",
+     "source": "Benzinga",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63898014/elon-musk-loses-45-5-billion-on-friday-spacex-tesla-stocks-fall-on-merger-delay",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Why is Tesla stock sliding today?",
+     "source": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-sliding-today-93CH-5067626",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Elon Musk Loses $37 Billion Friday As Tesla And SpaceX Shares Slide",
+     "source": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-loses-37-billion-174943657.html",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "jpm": {
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 373.12 USD from 24 analysts (Yahoo Finance consensus, 6 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "JPMorgan Chase stock: Morgan Stanley cuts target to 367 dollars",
+     "source": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/jpmorgan-chase-stock-morgan-stanley-cuts-target-to-367-dollars/70634604",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "U.S. Jobs Report Delivers a Surprise as Hiring Turns Negative",
+     "source": "Zacks",
+     "url": "https://www.zacks.com/stock/news/3040233/us-jobs-report-delivers-a-surprise-as-hiring-turns-negative",
+     "date": "2026-12-04"
+    }
+   ]
+  },
   "vix": {
    "why": "Volatility jumped as AI and chip stocks sold off and payrolls unexpectedly fell.",
    "outlook_1y": "No cited forecast found this run.",
@@ -321,179 +479,9 @@
     }
    ]
   },
-  "aapl": {
-   "why": "",
-   "outlook_1y": "Sell-side consensus target 347.36 USD from 38 analysts (Yahoo Finance consensus, 5 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Why Is Apple the Only $5 Trillion Company on the Planet?",
-     "source": "The Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/04/why-is-apple-the-only-usd5-trillion-company-on-the-planet/",
-     "date": "2026-12-04"
-    }
-   ]
-  },
-  "msft": {
-   "why": "A WSJ report that OpenAI is missing revenue targets hit Microsoft, its largest outside shareholder.",
-   "outlook_1y": "Sell-side consensus target 636.18 USD from 54 analysts (Yahoo Finance consensus, 5 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Microsoft Shares Slide 3% as Report OpenAI Is Missing Revenue Targets Revives Doubts Over Big AI Spending",
-     "source": "IBTimes Australia",
-     "url": "https://www.ibtimes.com.au/microsoft-shares-fall-openai-revenue-target-1879817",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Microsoft, Amazon Dip as OpenAI Revenue Stalls, Rattling Investors",
-     "source": "FX Leaders",
-     "url": "https://www.fxleaders.com/news/2026/12/04/microsoft-amazon-dip-as-openai-revenue-stalls-rattling-investors/",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/ai/articles/openai-falling-behind-internal-revenue-041201719.html",
-     "date": "2026-12-04"
-    }
-   ]
-  },
-  "nvda": {
-   "why": "Shares tumbled after Semafor reported Nvidia is expected to delay its quarterly 10-Q filing.",
-   "outlook_1y": "Sell-side consensus target 239.11 USD from 58 analysts (Yahoo Finance consensus, 5 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Nvidia shares slide as Semafor reports company expected to delay 10-Q filing",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-slide-semafor-reports-143734087.html",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Nvidia, Oracle And Other Tech Stocks Fall Sharply Amid Poor Jobs Report",
-     "source": "Forbes",
-     "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/04/major-tech-stocks-tumble-amid-nvidia-filing-delay-and-poor-jobs-report/",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Nvidia Is Plunging on Expected Delay of 10-Q Filing. Experts Weigh in on Why.",
-     "source": "IBTimes",
-     "url": "https://www.ibtimes.com/nvidia-10q-filing-delay-disclosure-concerns-3810532",
-     "date": "2026-12-04"
-    }
-   ]
-  },
-  "amzn": {
-   "why": "Amazon slipped as the OpenAI revenue report hit AI stocks during AWS re:Invent week.",
-   "outlook_1y": "Sell-side consensus target 326.34 USD from 60 analysts (Yahoo Finance consensus, 5 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Amazon (NASDAQ:AMZN) Stock Slips as AI Shares Fall on OpenAI Report During AWS re:Invent",
-     "source": "Kalkine",
-     "url": "https://kalkine.com/news/retail/amazon-nasdaqamzn-stock-slips-as-ai-shares-fall-on-openai-report-during-aws-reinvent",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Amazon Shares Dip Nearly 2% as AI Sell-Off Spreads to Big Tech and Company Confirms New Corporate Job Cuts",
-     "source": "IBTimes Australia",
-     "url": "https://www.ibtimes.com.au/amazon-shares-fall-ai-selloff-job-cuts-1879813",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Microsoft, Amazon Dip as OpenAI Revenue Stalls, Rattling Investors",
-     "source": "FX Leaders",
-     "url": "https://www.fxleaders.com/news/2026/12/04/microsoft-amazon-dip-as-openai-revenue-stalls-rattling-investors/",
-     "date": "2026-12-04"
-    }
-   ]
-  },
-  "googl": {
-   "why": "",
-   "outlook_1y": "Sell-side consensus target 394.39 USD from 54 analysts (Yahoo Finance consensus, 5 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Why are Meta, Microsoft, Alphabet and Amazon stocks falling?",
-     "source": "Invezz",
-     "url": "https://invezz.com/in/news/2026/12/03/why-are-meta-microsoft-alphabet-and-amazon-stocks-falling/",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "meta": {
-   "why": "",
-   "outlook_1y": "Sell-side consensus target 844.26 USD from 58 analysts (Yahoo Finance consensus, 5 Dec 2026). Barclays kept Overweight with an 880 dollar target (Investing.com, 4 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Meta Platforms stock price target held at $880 by Barclays on AI revenue outlook",
-     "source": "Investing.com",
-     "url": "https://www.investing.com/news/analyst-ratings/meta-platforms-stock-price-target-held-at-880-by-barclays-on-ai-revenue-outlook-93CH-5066727",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Why are Meta, Microsoft, Alphabet and Amazon stocks falling?",
-     "source": "Invezz",
-     "url": "https://invezz.com/in/news/2026/12/03/why-are-meta-microsoft-alphabet-and-amazon-stocks-falling/",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "tsla": {
-   "why": "Tesla fell after its board chair said no agreement has been reached on a SpaceX combination.",
-   "outlook_1y": "Sell-side consensus target 421.98 USD from 41 analysts (Yahoo Finance consensus, 5 Dec 2026). Morgan Stanley raised its target to 440 dollars, rating Equal Weight (Investing.com, 4 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Lack of News on Possible Merger",
-     "source": "Benzinga",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63898014/elon-musk-loses-45-5-billion-on-friday-spacex-tesla-stocks-fall-on-merger-delay",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Why is Tesla stock sliding today?",
-     "source": "Investing.com",
-     "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-sliding-today-93CH-5067626",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Elon Musk Loses $37 Billion Friday As Tesla And SpaceX Shares Slide",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-loses-37-billion-174943657.html",
-     "date": "2026-12-04"
-    }
-   ]
-  },
-  "jpm": {
-   "why": "",
-   "outlook_1y": "Sell-side consensus target 373.12 USD from 24 analysts (Yahoo Finance consensus, 5 Dec 2026). Morgan Stanley cut its target to 367 dollars from 377 (ad-hoc-news, 4 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "JPMorgan Chase stock: Morgan Stanley cuts target to 367 dollars",
-     "source": "ad-hoc-news",
-     "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/jpmorgan-chase-stock-morgan-stanley-cuts-target-to-367-dollars/70634604",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "U.S. Jobs Report Delivers a Surprise as Hiring Turns Negative",
-     "source": "Zacks",
-     "url": "https://www.zacks.com/stock/news/3040233/us-jobs-report-delivers-a-surprise-as-hiring-turns-negative",
-     "date": "2026-12-04"
-    }
-   ]
-  },
   "arm": {
    "why": "Arm sank on the OpenAI revenue report and a Hunterbrook short-seller report on SoftBank-related revenue.",
-   "outlook_1y": "Sell-side consensus target 267.42 USD from 41 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 267.42 USD from 41 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -518,7 +506,7 @@
   },
   "orcl": {
    "why": "Oracle hit a three-year low after a WSJ report that OpenAI's revenue stalled near $50 billion.",
-   "outlook_1y": "Sell-side consensus target 236.18 USD from 40 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 236.18 USD from 40 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -593,7 +581,7 @@
   },
   "reliance-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,610.00 INR from 25 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1610.00 INR from 25 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -612,7 +600,7 @@
   },
   "tcs-ns": {
    "why": "TCS gained on Dec 4 as IT stocks bounced after three losing sessions.",
-   "outlook_1y": "Sell-side consensus target 2,415.39 INR from 41 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 2415.39 INR from 41 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -637,7 +625,7 @@
   },
   "hdfcbank-ns": {
    "why": "HDFC Bank rose on Dec 4 as lenders rallied after the RBI hike and bank bond proposal.",
-   "outlook_1y": "Sell-side consensus target 963.95 INR from 40 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 966.08 INR from 40 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -656,7 +644,7 @@
   },
   "icicibank-ns": {
    "why": "ICICI Bank rose on Dec 4 as bank stocks rallied after the RBI policy.",
-   "outlook_1y": "Sell-side consensus target 1,785.44 INR from 41 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1790.20 INR from 41 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -681,7 +669,7 @@
   },
   "infy-ns": {
    "why": "Infosys rose on Dec 4 as IT stocks rebounded after three losing sessions.",
-   "outlook_1y": "Sell-side consensus target 1,193.24 INR from 41 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1193.24 INR from 41 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -706,7 +694,7 @@
   },
   "sbin-ns": {
    "why": "SBI rose on Dec 4 as PSU banks led sector gains after the RBI hike.",
-   "outlook_1y": "Sell-side consensus target 1,232.03 INR from 39 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1232.03 INR from 39 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -731,7 +719,7 @@
   },
   "bajfinance-ns": {
    "why": "Bajaj Finance fell on Dec 4 as the bigger RBI hike hit NBFCs on higher funding costs.",
-   "outlook_1y": "Sell-side consensus target 1,172.71 INR from 31 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1172.71 INR from 31 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -750,83 +738,58 @@
   },
   "adanient-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 3,313.20 INR from 5 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 3313.20 INR from 5 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Adani Enterprises Launches Rs 1,000 Crore NCD Issue, Opens Dec. 9",
-     "source": "AIR News",
-     "url": "https://www.airnews.in/articles/6b6a253b85-adani-enterprises-launches-1-000-crore-ncd-issue-opens-dec-9?feed=stocks",
-     "date": "2026-12"
-    },
-    {
-     "title": "Adani Enterprises Eyes INR10 Billion from Debenture Issue",
-     "source": "MarketScreener",
-     "url": "https://marketscreener.com/news/adani-enterprises-eyes-inr10-billion-from-debenture-issue-ce7851dcdb80ff2d",
-     "date": "2026-12"
-    },
-    {
-     "title": "Adani Enterprises, Adani Power in red; Adani Ports jumps 2%; check how Adani Group stocks are faring on Dec 2",
-     "source": "Upstox",
-     "url": "https://upstox.com/news/market-news/stocks/adani-enterprises-adani-power-in-red-adani-ports-jumps-2-check-how-adani-group-stocks-are-faring-on-dec-2/article-204319",
-     "date": "2026-12-02"
-    }
-   ]
+   "news": []
   },
-  "indiavix": {
+  "tmcv-ns": {
    "why": "",
-   "outlook_1y": "No cited forecast found this run.",
+   "outlook_1y": "Sell-side consensus target 509.71 INR from 21 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "India VIX Falls 2.49% to 15.75 Despite Stock Market Decline Ahead of RBI Monetary Policy Meeting",
-     "source": "Kotak Neo",
-     "url": "https://www.kotakneo.com/news/market-news/india-vix-falls-despite-stock-market-decline-ahead-of-rbi-monetary-policy-meeting/",
-     "date": "2026-12-03"
-    }
-   ]
-  },
-  "silverbees-ns": {
-   "why": "MCX silver slumped on Dec 4 as the RBI hike and a strong dollar hit bullion.",
-   "outlook_1y": "For the underlying metal, JPMorgan sees silver steadying from Q2 2027 and recovering to the mid-50s dollars by end-2027 (JPMorgan 2027 outlook via BigGo Finance, Nov 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Gold, Silver Rates Today Live On 4 December 2026: Black Friday For Bullion, MCX Gold Extends Loss By Rs 3,600, Silver Price Nosedives Rs 9,600",
-     "source": "Goodreturns",
-     "url": "https://www.goodreturns.in/news/gold-silver-rate-today-live-4-december-2026-comex-mcx-gold-price-silver-price-24k-22k-18k-gold-rates-1551391.html",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Gold Silver Price Today: Gold Falls 2.21%, Silver Drops 4.3%",
-     "source": "The Open Press",
-     "url": "https://theopenpress.in/article/gold-silver-price-today-december-4-2026-mcx-fall",
+     "title": "India Markets Closing Report: Sensex Rebounds as Banks Rally After RBI's Larger Rate Hike (Dec 4, 2026)",
+     "source": "The Library",
+     "url": "https://thelibraryestate.com/india-markets-closing-report-sensex-rebounds-as-banks-rally-after-rbis-larger-rate-hike-dec-4-2026/",
      "date": "2026-12-04"
     }
    ]
   },
-  "apollohosp-ns": {
-   "why": "Apollo Hospitals hit a fresh 52-week high, extending a rally that followed a Macquarie double upgrade.",
-   "outlook_1y": "Sell-side consensus target 9,994.83 INR from 30 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+  "bankbaroda-ns": {
+   "why": "Bank of Baroda rose with lenders as banks rallied after the RBI's larger 50 bp rate hike.",
+   "outlook_1y": "Sell-side consensus target 291.76 INR from 34 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Apollo Hospitals Share Price: 52-Week High, Valuation View",
-     "source": "Univest",
-     "url": "https://univest.in/blogs/why-apollo-hospitals-enterprise-ltd-share-price-52-week-high-today-2026",
+     "title": "India Markets Closing Report: Sensex Rebounds as Banks Rally After RBI's Larger Rate Hike (Dec 4, 2026)",
+     "source": "The Library",
+     "url": "https://thelibraryestate.com/india-markets-closing-report-sensex-rebounds-as-banks-rally-after-rbis-larger-rate-hike-dec-4-2026/",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "hcltech-ns": {
+   "why": "HCLTech led Nifty gainers as IT stocks rebounded while the broader index stayed nearly flat.",
+   "outlook_1y": "Sell-side consensus target 1302.79 INR from 39 analysts (Yahoo Finance consensus, 6 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "HCLTech Shares Jump 4% as IT Stocks Defy Flat Nifty",
+     "source": "Equitypandit",
+     "url": "https://www.equitypandit.com/hcltech-shares-jump-4-as-it-stocks-defy-flat-nifty/",
      "date": "2026-12-04"
     },
     {
-     "title": "Apollo Hospitals Enterprise Ltd. Rallies 3.17% and Holds Above All Key Moving Averages",
-     "source": "MarketsMojo",
-     "url": "https://www.marketsmojo.com/news/stocks-in-action/apollo-hospitals-enterprise-ltd-hits-intraday-high-with-317-surge-on-3-dec-2026-4283089",
-     "date": "2026-12-03"
+     "title": "IT sector stocks surge today, December 4: HCL Technologies jumps 3.45%, Tata Elxsi up 3.13%, Tech Mahindra gains 2.85%",
+     "source": "Business Upturn",
+     "url": "https://businessupturn.com/finance/stock-market/it-sector-stocks-surge-today-december-4-hcl-technologies-jumps-3-45-tata-elxsi-up-3-13-tech-mahindra-gains-2-85/",
+     "date": "2026-12-04"
     },
     {
-     "title": "Apollo Hospitals Hits Record High As Macquarie Double Upgrades Stock, Sees 20% Upside",
-     "source": "BW Businessworld",
-     "url": "https://www.businessworld.in/article/apollo-hospitals-hits-record-high-as-macquarie-doubleupgrades-stock-sees-20-upside-634472",
-     "date": "2026-11-20"
+     "title": "India Markets Closing Report: Sensex Rebounds as Banks Rally After RBI's Larger Rate Hike (Dec 4, 2026)",
+     "source": "The Library",
+     "url": "https://thelibraryestate.com/india-markets-closing-report-sensex-rebounds-as-banks-rally-after-rbis-larger-rate-hike-dec-4-2026/",
+     "date": "2026-12-04"
     }
    ]
   },
@@ -926,7 +889,7 @@
   },
   "tsm": {
    "why": "A WSJ report that OpenAI revenue is about 20% below internal targets hit chip stocks worldwide.",
-   "outlook_1y": "Sell-side consensus target 590.09 USD from 20 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 590.09 USD from 20 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -951,7 +914,7 @@
   },
   "baba": {
    "why": "Alibaba fell in Friday's AI and China tech sell-off; no company-specific trigger found.",
-   "outlook_1y": "Sell-side consensus target 157.43 USD from 40 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 157.78 USD from 40 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -959,12 +922,6 @@
      "source": "MarketBeat",
      "url": "https://www.marketbeat.com/instant-alerts/price-alibaba-group-nyse-baba-stock-falls-21-heres-why-2026-12-04/",
      "date": "2026-12-04"
-    },
-    {
-     "title": "Alibaba stock outlook: Why shares are falling despite AI and cloud revenue growth",
-     "source": "Invezz",
-     "url": "https://invezz.com/nz/news/2026/12/03/alibaba-stock-outlook-why-shares-are-falling-despite-ai-and-cloud-revenue-growth/",
-     "date": "2026-12-03"
     },
     {
      "title": "Hong Kong Markets - Closing Report: Hang Seng Falls as Optical Names Lead AI Sell-Off (Dec 4, 2026)",
@@ -976,7 +933,7 @@
   },
   "005930-ks": {
    "why": "Samsung reversed an early rally to close 6.1% lower after the OpenAI revenue report.",
-   "outlook_1y": "Sell-side consensus target 444,472.22 KRW from 36 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 444472.22 KRW from 36 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -995,25 +952,6 @@
      "title": "Seoul shares tumble 5% to end 6-day winning streak",
      "source": "The Korea Herald",
      "url": "https://www.koreaherald.com/article/10959575",
-     "date": "2026-12-04"
-    }
-   ]
-  },
-  "asml": {
-   "why": "ASML slid with chipmakers after the OpenAI revenue report revived doubts about AI spending.",
-   "outlook_1y": "Sell-side consensus target 2,071.86 USD from 16 analysts (Yahoo Finance consensus, 5 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "ASML Stocks Fall 2.06% as AI Selloff Tests Its Sold-Out 2027 Outlook",
-     "source": "GuruFocus via TradingView",
-     "url": "https://www.tradingview.com/news/gurufocus:d88945ca2094b:0-asml-stocks-fall-2-06-as-ai-selloff-tests-its-sold-out-2027-outlook/",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Chip stocks fall after report flags OpenAI revenue shortfall",
-     "source": "Rallies.ai",
-     "url": "https://rallies.ai/news/chip-stocks-fall-after-report-flags-openai-revenue-shortfall-0648654b433b474a",
      "date": "2026-12-04"
     }
    ]
@@ -1043,6 +981,38 @@
     }
    ]
   },
+  "asml": {
+   "why": "ASML slid with chipmakers after the OpenAI revenue report revived doubts about AI spending.",
+   "outlook_1y": "Sell-side consensus target 2071.86 USD from 16 analysts (Yahoo Finance consensus, 6 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "ASML Stocks Fall 2.06% as AI Selloff Tests Its Sold-Out 2027 Outlook",
+     "source": "GuruFocus via TradingView",
+     "url": "https://www.tradingview.com/news/gurufocus:d88945ca2094b:0-asml-stocks-fall-2-06-as-ai-selloff-tests-its-sold-out-2027-outlook/",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Chip stocks fall after report flags OpenAI revenue shortfall",
+     "source": "Rallies.ai",
+     "url": "https://rallies.ai/news/chip-stocks-fall-after-report-flags-openai-revenue-shortfall-0648654b433b474a",
+     "date": "2026-12-04"
+    }
+   ]
+  },
+  "inrx": {
+   "why": "The rupee slipped despite the RBI hike as importer dollar demand and a firm dollar weighed.",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
+     "source": "Deccan Herald",
+     "url": "https://www.deccanherald.com/business/markets/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision-4241991",
+     "date": "2026-12-04"
+    }
+   ]
+  },
   "dx-y-nyb": {
    "why": "Dollar eased after US payrolls fell 6,000 but still logged a sixth straight weekly gain.",
    "outlook_1y": "No cited forecast found this run.",
@@ -1068,17 +1038,11 @@
     }
    ]
   },
-  "gbpusdx": {
-   "why": "Sterling hit lows on a firm dollar before weak US payrolls gave it a late lift.",
+  "gbpinrx": {
+   "why": "",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
-    {
-     "title": "GBP/USD Rallies to 1.2986 as US Payrolls Contract by 6K in November",
-     "source": "FinScans",
-     "url": "https://finscans.com/news/2026/12/04/gbpusd-rallies-to-12986-as-us-payrolls-contract-by-6k-in",
-     "date": "2026-12-04"
-    },
     {
      "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
      "source": "CNBC",
@@ -1086,9 +1050,9 @@
      "date": "2026-12-04"
     },
     {
-     "title": "Forex Today: US Dollar consolidates gains ahead of critical employment data",
-     "source": "FXStreet",
-     "url": "https://www.fxstreet.com/news/forex-today-us-dollar-consoliadtes-gains-ahead-of-critical-employment-data-202612040719",
+     "title": "GBP/USD Rallies to 1.2986 as US Payrolls Contract by 6K in November",
+     "source": "FinScans",
+     "url": "https://finscans.com/news/2026/12/04/gbpusd-rallies-to-12986-as-us-payrolls-contract-by-6k-in",
      "date": "2026-12-04"
     }
    ]
@@ -1118,24 +1082,11 @@
     }
    ]
   },
-  "gbpinrx": {
+  "eurinrx": {
    "why": "",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
-     "source": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/04/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow.html",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "GBP/USD Rallies to 1.2986 as US Payrolls Contract by 6K in November",
-     "source": "FinScans",
-     "url": "https://finscans.com/news/2026/12/04/gbpusd-rallies-to-12986-as-us-payrolls-contract-by-6k-in",
-     "date": "2026-12-04"
-    }
-   ]
+   "news": []
   },
   "gcf": {
    "why": "Gold climbed back toward $3,800 after weak US jobs data cast doubt on more Fed hikes.",
@@ -1163,7 +1114,7 @@
    ]
   },
   "sif": {
-   "why": "Silver recovered above $46 late Friday after weak US payrolls, following a steep morning drop.",
+   "why": "Silver pared a steep morning drop late Friday after weak US payrolls lifted metals.",
    "outlook_1y": "JPMorgan sees silver steadying from Q2 2027 and recovering to the mid-50s dollars by end-2027 (JPMorgan 2027 outlook via BigGo Finance, Nov 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
@@ -1197,12 +1148,6 @@
      "source": "Emergent",
      "url": "https://emergent.sh/news/copper-falls-ai-jitters-weak-us-jobs-hit",
      "date": "2026-12-04"
-    },
-    {
-     "title": "Daily round-up: LME base metals rise; BHP and Lundin approve $8.7 billion copper project",
-     "source": "BigMint",
-     "url": "https://www.bigmint.co/insights/detail/daily-round-up-lme-base-metals-rise-bhp-and-lundin-approve-8-7-billion-copper-project-814900",
-     "date": "2026-12-03"
     }
    ]
   },
@@ -1252,7 +1197,7 @@
   },
   "mp": {
    "why": "MP Materials fell 5.2% in a broad rare earth sell-off; no company news found.",
-   "outlook_1y": "Sell-side consensus target 64.50 USD from 16 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 64.50 USD from 16 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -1266,18 +1211,12 @@
      "source": "TokenPost",
      "url": "https://www.tokenpost.com/news/investing/68648",
      "date": "2026-12-04"
-    },
-    {
-     "title": "MP Materials Insiders Just Spent Millions Buying the Dip. Peter Lynch Knew What That Means.",
-     "source": "The Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/03/mp-materials-insiders-just-spent-millions-buying-the-dip-peter-lynch-knew-what-that-means/",
-     "date": "2026-12-03"
     }
    ]
   },
   "lyc-ax": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 16.62 AUD from 13 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 16.62 AUD from 13 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -1288,9 +1227,15 @@
     }
    ]
   },
+  "ura": {
+   "why": "",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": []
+  },
   "nem": {
    "why": "Newmont rose as gold rallied and a large US bank upgraded it to a top pick.",
-   "outlook_1y": "Sell-side consensus target 133.19 USD from 15 analysts (Yahoo Finance consensus, 5 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 133.19 USD from 15 analysts (Yahoo Finance consensus, 6 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -1314,21 +1259,21 @@
    ]
   },
   "btc-usd": {
-   "why": "Bitcoin slid after an NSA call to speed up post-quantum cryptography, though the warning never named vulnerable systems.",
+   "why": "Bitcoin broke below 41,000 dollars on liquidations, ETF outflows and AI and quantum encryption worries.",
    "outlook_1y": "Standard Chartered (Geoffrey Kendrick) halved its bitcoin targets to 60,000 dollars for end-2026 and 100,000 dollars for end-2027 (The Block, 4 Dec 2026).",
    "outlook_lt": "Standard Chartered cut its end-2030 bitcoin target to 250,000 dollars from 500,000 (The Block, 4 Dec 2026).",
    "news": [
     {
-     "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-     "source": "CoinDesk",
-     "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-     "date": "2026-12-03"
+     "title": "Bitcoin falls below $41,000 for the first time since January 2024",
+     "source": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
+     "date": "2026-12-05"
     },
     {
-     "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+     "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
      "source": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-     "date": "2026-12-04"
+     "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+     "date": "2026-12-05"
     },
     {
      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
@@ -1339,90 +1284,78 @@
    ]
   },
   "eth-usd": {
-   "why": "Ether dropped below $1,500 for the first time since April 2025 amid quantum fears and spot ETF outflows.",
+   "why": "Ether fell below 1,300 dollars for the first time since January 2023 as the crypto rout deepened.",
    "outlook_1y": "No cited forecast found this run. Standard Chartered said on 4 Dec 2026 the ETH/BTC ratio could double but gave no ether price target (The Block).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
+    {
+     "title": "Bitcoin sinks toward $43,000 as ETH breaks $1,300 and fear index hits record low",
+     "source": "GlobalEye24",
+     "url": "https://globaleye24.com/news/bitcoin-sinks-toward-43-000-as-eth-breaks-1-300-and-fear-index-hits-record-low-4320",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "Bitcoin falls below $41,000 for the first time since January 2024",
+     "source": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
+     "date": "2026-12-05"
+    },
     {
      "title": "Ether Price Forecast: Quantum Fears and ETF Outflows Hit ETH",
      "source": "IG",
      "url": "https://www.ig.com/uk/news-and-trade-ideas/ether-price-crashes-as-quantum-computing-fears-and-etf-outflows-hit-ethereum-261204",
      "date": "2026-12-04"
-    },
-    {
-     "title": "Ethereum Price Forecast: ETH falls below $1,500 as developers prioritize post-quantum security",
-     "source": "FXStreet",
-     "url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-eth-tests-1-512-as-developers-prioritize-post-quantum-security-202612042243",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Crypto crash: the 10 biggest losers as $3.6 billion is liquidated",
-     "source": "CryptoTicker",
-     "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/",
-     "date": "2026-12-04"
     }
    ]
   },
-  "dot-usd": {
-   "why": "Polkadot fell 22.3% as 3.6 billion dollars of mostly long crypto positions were liquidated.",
+  "ibit": {
+   "why": "Spot bitcoin ETFs saw heavy outflows as bitcoin crashed below 54,000 dollars on Friday.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Crypto crash: the 10 biggest losers as $3.6 billion is liquidated",
-     "source": "CryptoTicker",
-     "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/",
+     "title": "Bitcoin and Ethereum ETFs Shed $870.9M as BTC Crashes Below $54K",
+     "source": "Coin Alert News",
+     "url": "https://coinalertnews.com/news/2026/12/04/bitcoin-ethereum-etf-outflows",
      "date": "2026-12-04"
     },
     {
-     "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-     "source": "CoinDesk",
-     "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-     "date": "2026-12-03"
+     "title": "Bitcoin falls below $41,000 for the first time since January 2024",
+     "source": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  "etha": {
+   "why": "Spot ether ETFs extended outflows as ether and bitcoin slid on Friday.",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Bitcoin and Ethereum ETFs Shed $870.9M as BTC Crashes Below $54K",
+     "source": "Coin Alert News",
+     "url": "https://coinalertnews.com/news/2026/12/04/bitcoin-ethereum-etf-outflows",
+     "date": "2026-12-04"
     }
    ]
   },
   "doge-usd": {
-   "why": "Dogecoin fell 18.6% as 3.6 billion dollars of mostly long crypto positions were liquidated.",
+   "why": "",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
+    {
+     "title": "Bitcoin falls to about $43,000 after 31% drop in 57 hours",
+     "source": "GlobalEye24",
+     "url": "https://globaleye24.com/news/bitcoin-falls-to-about-43-000-after-31-pct-drop-in-57-hours-4320",
+     "date": "2026-12-05"
+    },
     {
      "title": "Crypto crash: the 10 biggest losers as $3.6 billion is liquidated",
      "source": "CryptoTicker",
      "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/",
      "date": "2026-12-04"
-    },
-    {
-     "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-     "source": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-     "date": "2026-12-04"
-    }
-   ]
-  },
-  "sol-usd": {
-   "why": "Solana plunged as quantum security fears shook crypto markets.",
-   "outlook_1y": "No cited forecast found this run.",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Crypto crash: the 10 biggest losers as $3.6 billion is liquidated",
-     "source": "CryptoTicker",
-     "url": "https://cryptoticker.io/en/crypto-crash-biggest-losers-liquidations/",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
-     "source": "CoinDesk",
-     "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Solana (SOL) Price Plunges as Quantum Security Fears Shake Crypto Markets",
-     "source": "CoinCentral",
-     "url": "https://coincentral.com/solana-sol-price-plunges-as-quantum-security-fears-shake-crypto-markets/",
-     "date": ""
     }
    ]
   }
