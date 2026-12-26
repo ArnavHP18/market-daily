@@ -1,8 +1,8 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T00:40:01+00:00",
- "headline": "Trump says he will sign the China chip export bill a day after extending the US-China trade truce",
- "subhead": "The S&P 500 rose 0.7% to 7,430.93 in a shortened Christmas Eve session; the Nifty fell 245.60 points to 25,280.40, bitcoin rose 4.6% and natural gas fell 11.8%.",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T01:15:00+00:00",
+ "headline": "Wall Street gained 3.3% this week while the Nifty fell 1.5% as Fed hike fears hit Indian IT",
+ "subhead": "The S&P 500 ended Thursday at 7,430.93; the Nifty IT index fell 2.4% that day with Coforge down 4.7%, and bitcoin is up 1.3% at 49,844.52 after the Christmas Day options expiry.",
  "summary": {
   "us": [
    {
@@ -23,9 +23,9 @@
   ],
   "india": [
    {
-    "text": "On Thursday the Nifty fell 245.60 points to 25,280.40 and the Sensex 786.13 to 82,179.20 as IT and FMCG led on Fed hike fears; dashboard India prices still show Wednesday.",
-    "source": "Kotak Neo",
-    "url": "https://www.kotakneo.com/news/market-news/closing-bell-24-december-2026-sensex-and-nifty-50-tumble-ahead-of-christmas-close-in-negative-territory/"
+    "text": "The Nifty fell 1.0% to 25,280.40 and the Sensex closed at 82,179.20 on Thursday, their weakest week since late October on US rate worries.",
+    "source": "BT India",
+    "url": "https://www.btin.co.in/sensex-nifty-market-close-december-24-2026-christmas-125003"
    },
    {
     "text": "Provisional NSE data show FIIs net sold 1,855.15 crore rupees and DIIs net bought 2,211.20 crore rupees in cash on Thursday.",
@@ -33,16 +33,16 @@
     "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
    },
    {
-    "text": "The rupee fell 21 paise to a provisional 93.00 per dollar as domestic equities weakened; Indian markets are shut on Friday for Christmas.",
+    "text": "The rupee fell 21 paise to a provisional 93.00 per dollar on Thursday, its sharpest weekly fall since September; Indian markets reopen on Monday 28 December.",
     "source": "Free Press Kashmir",
     "url": "https://freepresskashmir.news/2026/12/24/indian-rupee-closes-at-93-against-dollar-as-markets-weaken/"
    }
   ],
   "global": [
    {
-    "text": "Japan's Nikkei rose 418.76 points to 60,615.39 on Thursday as tech tracked US peers and lower oil helped; the Hang Seng added 103 points in a half day.",
-    "source": "Business Recorder",
-    "url": "https://brecorder.com/news/40455152/japans-nikkei-rises-as-tech-stocks-track-us-peers-lower-oil-boosts-sentiment"
+    "text": "On Friday the Nikkei fell 370.35 points to 60,245.04, led by Advantest and Tokyo Electron, and the Shanghai Composite ended at 3,557.74 as most of Asia closed.",
+    "source": "AP via WSB-TV",
+    "url": "https://www.wsbtv.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/"
    },
    {
     "text": "The FTSE 100 rose 38.90 points to 10,946.32 for a sixth straight gain, led by Imperial Brands on a 30.2 billion pound takeover proposal.",
@@ -50,20 +50,16 @@
     "url": "https://britbrief.co.uk/business/markets/ftse-100-extends-santa-rally-on-takeover-activity.html"
    },
    {
-    "text": "The yuan firmed to about 6.681 per dollar on the truce extension, while the dollar index is on track for its best year since 2022.",
-    "source": "Reuters via US News",
-    "url": "https://money.usnews.com/investing/news/articles/2026-12-24/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce"
+    "text": "Bitcoin traded near 50,300 dollars on Friday after about 10.8 billion dollars of Deribit bitcoin and ether options expired at 08:00 UTC.",
+    "source": "TokenPost",
+    "url": "https://tokenpost.com/news/investing/82276"
    }
   ]
  },
  "calendar": [
   {
-   "when": "2026-12-25",
-   "what": "US, UK, European and Indian markets closed for Christmas"
-  },
-  {
    "when": "2026-12-28",
-   "what": "Transline Technologies, Oswal Cables and Shriram Food Industry IPOs open; Anjali Labtech listing on NSE and BSE; US advance goods trade balance; Dallas Fed manufacturing index"
+   "what": "Transline Technologies, Oswal Cables and Shriram Food Industry IPOs open; Anjali Labtech listing on NSE and BSE; India November industrial production; US advance goods trade balance; Dallas Fed manufacturing index"
   },
   {
    "when": "2026-12-29",
@@ -79,10 +75,10 @@
   },
   {
    "when": "2026-12-31",
-   "what": "China official NBS manufacturing and non-manufacturing PMIs; US Chicago PMI; US weekly jobless claims"
+   "what": "China official NBS manufacturing and non-manufacturing PMIs; US Chicago PMI; US weekly jobless claims; India fiscal deficit for April to November"
   },
   {
-   "when": "2026-12-25/2027-01-01",
+   "when": "2026-12-26/2027-01-01",
    "what": "President Trump's deadline to act on the export controls package containing the MATCH Act; he said on 24 December he will sign it, affecting NVIDIA, AMD, Arm, TSMC and ASML"
   },
   {
@@ -94,17 +90,17 @@
   {
    "name": "Transline Technologies",
    "market": "India (NSE/BSE)",
-   "sector": "",
+   "sector": "Security and surveillance technology",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price_band": "₹252 to ₹265",
    "lot": "56 shares",
    "size": "₹429.07 cr (entirely OFS)",
    "subscription": "",
-   "gmp": "₹18 (6.8%)",
-   "gmp_url": "https://ipomaster.net/ipo/transline-technologies-ipo/gmp",
-   "source": "Zerodha",
-   "source_url": "https://zerodha.com/ipo/440628/transline-technologies/",
+   "gmp": "₹16 (6.0%)",
+   "gmp_url": "https://ipomaster.net/ipo-gmp",
+   "source": "Groww",
+   "source_url": "https://groww.in/blog/transline-technologies-ipo-to-open-on-december-28-2026-check-price-band-issue-size-and-key-details",
    "drhp_url": ""
   },
   {
@@ -117,8 +113,8 @@
    "lot": "141 shares",
    "size": "₹435 cr (₹300 cr fresh, ₹135 cr OFS)",
    "subscription": "",
-   "gmp": "",
-   "gmp_url": "",
+   "gmp": "₹5.47 (5.2%)",
+   "gmp_url": "https://ipomaster.net/ipo-gmp",
    "source": "Chittorgarh",
    "source_url": "https://www.chittorgarh.com/news-detail/ipo/confirmed-ipo/oswal-cables-ipo/33090/",
    "drhp_url": ""
@@ -126,23 +122,23 @@
   {
    "name": "Shriram Food Industry",
    "market": "India (NSE/BSE)",
-   "sector": "Food",
+   "sector": "Food (rice exports)",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price_band": "₹52 to ₹57",
    "lot": "260 shares",
-   "size": "",
+   "size": "₹150.43 cr (₹120.79 cr fresh, ₹29.64 cr OFS)",
    "subscription": "",
-   "gmp": "",
-   "gmp_url": "",
-   "source": "Zerodha",
-   "source_url": "https://zerodha.com/ipo/",
+   "gmp": "₹0 (0.0%)",
+   "gmp_url": "https://ipomaster.net/ipo-gmp",
+   "source": "Groww",
+   "source_url": "https://groww.in/blog/shriram-food-industry-ipo-to-open-on-december-28-2026",
    "drhp_url": ""
   }
  ],
  "weekly": {
-  "week_ending": "2026-12-18",
-  "narrative": "Chipmakers powered a three-day rebound on Wall Street after Lutnick's Senate testimony eased China chip-smuggling fears, leaving the S&P 500 up 3.3% and the Nasdaq up 3.1% over the past week despite Micron's export-control warning and Nike's China slump on Friday. In India, IT stocks slid for six sessions on US rate-hike fears while FIIs bought for five straight days, and the Nifty ended Friday at 25,728.55 as PSU banks rallied. The ECB hiked to 2.75% and the Bank of Japan to 1.5% while the dollar kept climbing, leaving gold down 2.4% over the past week and silver down 1.3%, while WTI fell 0.7% despite Iran attacking Gulf tankers. Bitcoin is up 7.5% over the past week but sits 49.3% below its 52-week high after a weekend short squeeze led by ether briefly lifted it above 47,000 dollars. Next week is holiday-shortened, with US November PCE inflation, Q3 GDP and durable goods all on 23 December, a busy Indian IPO slate and US markets shut on 25 December."
+  "week_ending": "2026-12-26",
+  "narrative": "In a holiday-shortened week Wall Street rallied on the US-China trade truce extension, leaving the S&P 500 up 3.3% and the Nasdaq up 3.1% over the past week, even as a 3.8% PCE print lifted bets on a January Fed hike and kept the 10-year yield near 5%. Those rate fears pushed Indian stocks to their weakest week since late October, with the Nifty down 1.5% and the Nifty IT index down 2.1% over the past week as the rupee slid to about 93 per dollar. Gold fell 2.3% and silver 2.1% over the past week while platinum gained 4.5%, and bitcoin is up 6.0% over the past week but still 48.6% below its 52-week high after the Christmas Day options expiry. Next week brings the FOMC minutes on 30 December, Trump's 1 January deadline on the chip export bill, three Indian mainboard IPOs from 28 to 30 December and a New Year's Day market holiday."
  },
  "assets": {
   "gspc": {
@@ -343,7 +339,7 @@
   },
   "mstr": {
    "why": "Strategy jumped as bitcoin recovered toward 50,000 dollars.",
-   "outlook_1y": "Sell-side consensus target 204.67 USD from 15 analysts (Yahoo Finance consensus, 25 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 204.67 USD from 15 analysts (Yahoo Finance consensus, 26 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -368,7 +364,7 @@
   },
   "coin": {
    "why": "Coinbase rose as a bitcoin rally lifted crypto-linked shares.",
-   "outlook_1y": "Sell-side consensus target 169.02 USD from 35 analysts (Yahoo Finance consensus, 25 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 169.02 USD from 35 analysts (Yahoo Finance consensus, 26 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -386,26 +382,26 @@
    ]
   },
   "nsei": {
-   "why": "The Nifty rose on Wednesday as realty and autos gained after a two-day fall.",
+   "why": "The Nifty fell 1.0% as US Fed tightening fears and Treasury yields above 5% hit IT and FMCG.",
    "outlook_1y": "Goldman Sachs sees the Nifty at 28,500 by end-2027 (NationPress, 3 Dec 2026). Jefferies has a 2027 base case of 29,000, with bull and bear cases of 31,000 and 22,000 (Zee Business, 29 Nov 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "BT Closing Bell: Sensex, Nifty settle with mild gains after two day fall",
-     "source": "Business Today",
-     "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-settle-with-mild-gains-after-two-day-fall-what-lies-ahead-for-d-street-575354-2026-12-23",
-     "date": "2026-12-23"
+     "title": "Bears play Grinch on Christmas Eve: Sensex falls 786 points as Fed tightening fears hit IT and FMCG",
+     "source": "The Hans India",
+     "url": "https://www.thehansindia.com/business/bears-play-grinch-on-christmas-eve-1155473",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Sensex falls 786 points, Nifty below 25,300; worst week in two months",
+     "source": "BT India",
+     "url": "https://www.btin.co.in/sensex-nifty-market-close-december-24-2026-christmas-125003",
+     "date": "2026-12-24"
     },
     {
      "title": "Closing Bell, 24 December 2026: Sensex and Nifty 50 tumble ahead of Christmas",
      "source": "Kotak Neo",
-     "url": "https://www.kotakneo.com/news/market-news/closing-bell-24-december-2026-sensex-and-nifty-50-tumble-ahead-of-christmas-close-in-negative-territory/",
-     "date": "2026-12-24"
-    },
-    {
-     "title": "Closing Bell: Sensex, Nifty fall sharply ahead of Christmas break; what triggered selling",
-     "source": "Zee Business",
-     "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-fall-sharply-ahead-of-christmas-break-what-triggered-selling-in-stock-market-407645",
+     "url": "https://kotakneo.com/news/market-news/closing-bell-24-december-2026-sensex-and-nifty-50-tumble-ahead-of-christmas-close-in-negative-territory",
      "date": "2026-12-24"
     }
    ]
@@ -422,16 +418,16 @@
      "date": "2026-12-24"
     },
     {
-     "title": "Christmas Eve sell-off erases Wednesday's gains; Sensex tumbles 786 points",
-     "source": "NewsDrum",
-     "url": "https://www.newsdrum.in/business/stock-market-closing-december-24-2026-christmas-eve-selloff-sensex-nifty-it-stocks-12944614",
+     "title": "Bears play Grinch on Christmas Eve: Sensex falls 786 points as Fed tightening fears hit IT and FMCG",
+     "source": "The Hans India",
+     "url": "https://www.thehansindia.com/business/bears-play-grinch-on-christmas-eve-1155473",
      "date": "2026-12-24"
     }
    ]
   },
   "hdfcbank-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 972.95 INR from 40 analysts (Yahoo Finance consensus, 25 Dec 2026). Macquarie kept Outperform with an 875 INR target (Business Upturn, Dec 2026). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 972.95 INR from 40 analysts (Yahoo Finance consensus, 26 Dec 2026). Macquarie kept Outperform with an 875 INR target (Business Upturn, Dec 2026). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -439,12 +435,18 @@
      "source": "Marketcalls",
      "url": "https://www.marketcalls.in/stock-watch/nifty-it-slides-on-us-pce-as-nifty-bank-holds-green.html",
      "date": "2026-12-24"
+    },
+    {
+     "title": "Bears play Grinch on Christmas Eve: Sensex falls 786 points as Fed tightening fears hit IT and FMCG",
+     "source": "The Hans India",
+     "url": "https://www.thehansindia.com/business/bears-play-grinch-on-christmas-eve-1155473",
+     "date": "2026-12-24"
     }
    ]
   },
   "icicibank-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,796.54 INR from 41 analysts (Yahoo Finance consensus, 25 Dec 2026). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,796.54 INR from 41 analysts (Yahoo Finance consensus, 26 Dec 2026). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -457,26 +459,39 @@
   },
   "sbin-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,236.72 INR from 39 analysts (Yahoo Finance consensus, 25 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,236.72 INR from 39 analysts (Yahoo Finance consensus, 26 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
-   "news": []
+   "news": [
+    {
+     "title": "Bears play Grinch on Christmas Eve: Sensex falls 786 points as Fed tightening fears hit IT and FMCG",
+     "source": "The Hans India",
+     "url": "https://www.thehansindia.com/business/bears-play-grinch-on-christmas-eve-1155473",
+     "date": "2026-12-24"
+    }
+   ]
   },
   "reliance-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,609.79 INR from 28 analysts (Yahoo Finance consensus, 25 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,609.79 INR from 28 analysts (Yahoo Finance consensus, 26 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": []
   },
   "tcs-ns": {
-   "why": "IT shares fell for a second straight session on Wednesday even as smallcaps rallied on a crude retreat.",
-   "outlook_1y": "Sell-side consensus target 2,434.90 INR from 41 analysts (Yahoo Finance consensus, 25 Dec 2026).",
+   "why": "IT stocks sold off as 3.8% US PCE inflation raised bets on a January Fed rate hike.",
+   "outlook_1y": "Sell-side consensus target 2,442.71 INR from 41 analysts (Yahoo Finance consensus, 26 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Sectoral snapshot, 23 December 2026: IT stocks fall 1.3%, smallcaps rally 1.2% as crude retreat lifts sentiment",
-     "source": "HDFC Sky",
-     "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-23-2026-it-stocks-fall-1-3percent-smallcaps-rally-1-2percent-as-crude-retreat-lifts-sentiment",
-     "date": "2026-12-23"
+     "title": "Nifty IT closes 2.4% lower as banks fade",
+     "source": "Marketcalls",
+     "url": "https://www.marketcalls.in/stock-watch/nifty-it-slides-on-us-pce-as-nifty-bank-holds-green.html",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Nifty IT falls over 2% as Coforge, Tech Mahindra and Persistent Systems lead selloff despite global tech rally",
+     "source": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/sectors/why-it-stocks-are-falling-today/",
+     "date": "2026-12-24"
     },
     {
      "title": "Nifty IT falls over 2 per cent: Coforge, Tech Mahindra, Persistent lead selloff despite global tech rally",
@@ -487,21 +502,21 @@
    ]
   },
   "infy-ns": {
-   "why": "IT shares fell for a second straight session on Wednesday even as smallcaps rallied on a crude retreat.",
-   "outlook_1y": "Sell-side consensus target 1,193.85 INR from 41 analysts (Yahoo Finance consensus, 25 Dec 2026).",
+   "why": "IT stocks sold off as 3.8% US PCE inflation raised bets on a January Fed rate hike.",
+   "outlook_1y": "Sell-side consensus target 1,193.85 INR from 41 analysts (Yahoo Finance consensus, 26 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Sectoral snapshot, 23 December 2026: IT stocks fall 1.3%, smallcaps rally 1.2% as crude retreat lifts sentiment",
-     "source": "HDFC Sky",
-     "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-23-2026-it-stocks-fall-1-3percent-smallcaps-rally-1-2percent-as-crude-retreat-lifts-sentiment",
-     "date": "2026-12-23"
+     "title": "Nifty IT closes 2.4% lower as banks fade",
+     "source": "Marketcalls",
+     "url": "https://www.marketcalls.in/stock-watch/nifty-it-slides-on-us-pce-as-nifty-bank-holds-green.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "IT stocks today, December 23: Tech Mahindra falls 2.21%, Wipro drops 0.91%, Infosys down 0.69%",
-     "source": "Business Upturn",
-     "url": "https://businessupturn.com/finance/stock-market/it-stocks-today-december-23-tech-mahindra-falls-2-21-wipro-drops-0-91-infosys-down-0-69-intellect-design-gains-1-86/",
-     "date": "2026-12-23"
+     "title": "Nifty IT falls over 2% as Coforge, Tech Mahindra and Persistent Systems lead selloff despite global tech rally",
+     "source": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/sectors/why-it-stocks-are-falling-today/",
+     "date": "2026-12-24"
     },
     {
      "title": "Nifty IT falls over 2 per cent: Coforge, Tech Mahindra, Persistent lead selloff despite global tech rally",
@@ -512,39 +527,39 @@
    ]
   },
   "techm-ns": {
-   "why": "Tech Mahindra led Wednesday's IT sell-off as the sector fell for a second straight session.",
-   "outlook_1y": "Sell-side consensus target 932.19 INR from 39 analysts (Yahoo Finance consensus, 25 Dec 2026).",
+   "why": "Tech Mahindra fell 3.6% as 3.8% US PCE inflation raised bets on a January Fed rate hike.",
+   "outlook_1y": "Sell-side consensus target 914.95 INR from 39 analysts (Yahoo Finance consensus, 26 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Sectoral snapshot, 23 December 2026: IT stocks fall 1.3%, smallcaps rally 1.2% as crude retreat lifts sentiment",
-     "source": "HDFC Sky",
-     "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-23-2026-it-stocks-fall-1-3percent-smallcaps-rally-1-2percent-as-crude-retreat-lifts-sentiment",
-     "date": "2026-12-23"
+     "title": "Nifty IT closes 2.4% lower as banks fade",
+     "source": "Marketcalls",
+     "url": "https://www.marketcalls.in/stock-watch/nifty-it-slides-on-us-pce-as-nifty-bank-holds-green.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "IT stocks today, December 23: Tech Mahindra falls 2.21%, Wipro drops 0.91%, Infosys down 0.69%",
-     "source": "Business Upturn",
-     "url": "https://businessupturn.com/finance/stock-market/it-stocks-today-december-23-tech-mahindra-falls-2-21-wipro-drops-0-91-infosys-down-0-69-intellect-design-gains-1-86/",
-     "date": "2026-12-23"
+     "title": "Nifty IT falls over 2% as Coforge, Tech Mahindra and Persistent Systems lead selloff despite global tech rally",
+     "source": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/sectors/why-it-stocks-are-falling-today/",
+     "date": "2026-12-24"
     },
     {
-     "title": "Nifty IT falls over 2 per cent: Coforge, Tech Mahindra, Persistent lead selloff despite global tech rally",
-     "source": "Outlook Money",
-     "url": "https://www.outlookmoney.com/invest/nifty-it-falls-over-2-per-cent-coforge-tech-mahindra-persistent-leads-selloff-despite-global-tech-rally",
+     "title": "Bears play Grinch on Christmas Eve: Sensex falls 786 points as Fed tightening fears hit IT and FMCG",
+     "source": "The Hans India",
+     "url": "https://www.thehansindia.com/business/bears-play-grinch-on-christmas-eve-1155473",
      "date": "2026-12-24"
     }
    ]
   },
   "bajfinance-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,188.63 INR from 30 analysts (Yahoo Finance consensus, 25 Dec 2026). Bernstein keeps Underperform (Business Today, 16 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,188.63 INR from 30 analysts (Yahoo Finance consensus, 26 Dec 2026). Bernstein keeps Underperform (Business Today, 16 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": []
   },
   "adanient-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 3,332.67 INR from 6 analysts (Yahoo Finance consensus, 25 Dec 2026). Kotak Institutional Equities started at Add with a 2,850 INR fair value (TradingView/CNBC TV18, 4 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 3,332.67 INR from 6 analysts (Yahoo Finance consensus, 26 Dec 2026). Kotak Institutional Equities started at Add with a 2,850 INR fair value (TradingView/CNBC TV18, 4 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -562,7 +577,7 @@
    ]
   },
   "n225": {
-   "why": "",
+   "why": "The Nikkei rose as tech stocks tracked US peers and lower oil lifted sentiment.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
@@ -577,11 +592,17 @@
      "source": "ad-hoc-news",
      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-higher-at-60-615-39-on-tech-support/70699178",
      "date": "2026-12-24"
+    },
+    {
+     "title": "Nikkei 225 closes 0.61% lower at 60,245.04 on Friday",
+     "source": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-0-61-prozent-lower-at-60-245-04-on-friday/70701163",
+     "date": "2026-12-25"
     }
    ]
   },
   "hsi": {
-   "why": "",
+   "why": "The Hang Seng rose 103 points in a Christmas Eve half-day session.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
@@ -600,16 +621,10 @@
    ]
   },
   "ftse": {
-   "why": "European shares rose for a fifth session on Wednesday as falling oil prices helped.",
+   "why": "The FTSE 100 extended its Santa rally, led by Imperial Brands on a 30.2 billion pound takeover proposal.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
-    {
-     "title": "Europe Market Wrap 23 December: Germany's DAX holds first place, closing 1.41% higher",
-     "source": "The Edge",
-     "url": "https://edgeconsultancykw.com/europe-market-wrap-23-december-2026/",
-     "date": "2026-12-23"
-    },
     {
      "title": "FTSE 100 closes up at 10,946.32, extending Santa rally on takeover activity",
      "source": "BritBrief",
@@ -639,7 +654,7 @@
   },
   "tsm": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 592.09 USD from 20 analysts (Yahoo Finance consensus, 25 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 592.09 USD from 20 analysts (Yahoo Finance consensus, 26 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -657,21 +672,21 @@
    ]
   },
   "twii": {
-   "why": "Taiwan shares slid on Wednesday as the US chip export bill hit chipmakers led by TSMC.",
+   "why": "Taiwan shares rebounded as TSMC rose 2.66% with US chip stocks and the trade truce extension.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "TAIEX plunges 1,396 points to 37,271 as TSMC falls 3.73%",
-     "source": "GSM Global News",
-     "url": "https://gsmglobalnews.com/article/d20261223-cfill-tw1.html",
-     "date": "2026-12-23"
+     "title": "Taiwan shares rebound 2.06% as US-China trade truce lifts semiconductor stocks",
+     "source": "Repute Today",
+     "url": "https://www.reputetoday.com/business/taiwan-shares-rebound-2-06-as-us-china-trade-truce-lifts-semiconductor-stocks/14158/",
+     "date": "2026-12-24"
     },
     {
-     "title": "SK Hynix holds 1.18M won as Taiex falls 3.61%",
-     "source": "FinanceFeeds",
-     "url": "https://financefeeds.com/sk-hynix-stock-holds-near-1-18-million-won-after-a-5-2-drop-while-taiwan-falls-3-6/",
-     "date": "2026-12-23"
+     "title": "TAIEX closes 2.06% higher at 38,040.02 on tech rebound",
+     "source": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/taiex-closes-2-06-prozent-higher-at-38-040-02-on-tech-rebound/70699187",
+     "date": "2026-12-24"
     },
     {
      "title": "Shares advance on US-China trade truce extension and oil prices fall",
@@ -683,7 +698,7 @@
   },
   "005930-ks": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 422,388.88 KRW from 36 analysts (Yahoo Finance consensus, 25 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 422,388.88 KRW from 36 analysts (Yahoo Finance consensus, 26 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -702,7 +717,7 @@
   },
   "baba": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 154.23 USD from 40 analysts (Yahoo Finance consensus, 25 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 154.39 USD from 40 analysts (Yahoo Finance consensus, 26 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -721,7 +736,7 @@
   },
   "lvmuy": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 95.90 USD from 3 analysts (Yahoo Finance consensus, 25 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 95.90 USD from 3 analysts (Yahoo Finance consensus, 26 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -733,7 +748,7 @@
    ]
   },
   "inrx": {
-   "why": "",
+   "why": "The rupee weakened to about 93 per dollar as domestic equities fell and oil stayed high.",
    "outlook_1y": "SBI Research sees the rupee at 90 to 92 per dollar by end-March 2027 (NationPress, Dec 2026). Axis Bank's Annual Outlook 2027 projects about 98.50 per dollar by June 2027 (ThePrint/PTI, 17 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
@@ -980,7 +995,7 @@
   },
   "mp": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 62.94 USD from 16 analysts (Yahoo Finance consensus, 25 Dec 2026). Morgan Stanley cut its target to 58 USD from 66, keeping Overweight (MarketBeat, 11 Dec 2026). DA Davidson cut its target to 65 USD from 82, keeping Buy (MarketBeat, 15 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 62.94 USD from 16 analysts (Yahoo Finance consensus, 26 Dec 2026). Morgan Stanley cut its target to 58 USD from 66, keeping Overweight (MarketBeat, 11 Dec 2026). DA Davidson cut its target to 65 USD from 82, keeping Buy (MarketBeat, 15 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -998,51 +1013,57 @@
    ]
   },
   "btc-usd": {
-   "why": "Bitcoin rebounded alongside ether and XRP despite mixed ETF flows.",
+   "why": "Bitcoin climbed back toward 50,000 dollars after the year-end Deribit options expiry removed a cap on prices.",
    "outlook_1y": "Standard Chartered (Geoffrey Kendrick) halved its bitcoin targets to 60,000 dollars for end-2026 and 100,000 dollars for end-2027 (The Block, 4 Dec 2026).",
    "outlook_lt": "Standard Chartered cut its end-2030 bitcoin target to 250,000 dollars from 500,000 (The Block, 4 Dec 2026).",
    "news": [
     {
-     "title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows",
-     "source": "FXStreet",
-     "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-amid-mixed-etf-flows-202612241028",
-     "date": "2026-12-24"
+     "title": "Bitcoin trades near $50,300 after Christmas options expiry",
+     "source": "TokenPost",
+     "url": "https://tokenpost.com/news/investing/82276",
+     "date": "2026-12-25"
     },
     {
-     "title": "MSTR stock jumps 7% as bitcoin recovers toward $50K",
-     "source": "GuruFocus",
-     "url": "https://www.gurufocus.com/news/9270838/mstr-stock-jumps-7-as-bitcoin-recovers-toward-50k",
-     "date": "2026-12-24"
+     "title": "Bitcoin price tests $50,000 after $9bn Christmas options expiry",
+     "source": "FX Leaders",
+     "url": "https://fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry",
+     "date": "2026-12-25"
     },
     {
-     "title": "Bitcoin rallied, then faded. What it means for IBIT and Strategy holders",
-     "source": "Benzinga",
-     "url": "https://www.benzinga.com/opinion/26/12/64432469/bitcoin-rallied-then-faded-what-it-means-for-ibit-and-strategy-holders-and-where-btc-could-go-from-here",
-     "date": "2026-12-24"
+     "title": "Bitcoin and Ethereum options worth $10.83 billion set to expire today",
+     "source": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/bitcoin-ethereum-options-10-83-billion-expiry/",
+     "date": "2026-12-25"
     }
    ]
   },
   "eth-usd": {
-   "why": "Ether rebounded alongside bitcoin and XRP despite mixed ETF flows.",
+   "why": "Ether gained after its quarterly options expired, with max pain near 1,750 dollars.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
+     "title": "Bitcoin trades near $50,300 after Christmas options expiry",
+     "source": "TokenPost",
+     "url": "https://tokenpost.com/news/investing/82276",
+     "date": "2026-12-25"
+    },
+    {
+     "title": "Bitcoin and Ethereum options worth $10.83 billion set to expire today",
+     "source": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/bitcoin-ethereum-options-10-83-billion-expiry/",
+     "date": "2026-12-25"
+    },
+    {
      "title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows",
      "source": "FXStreet",
      "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-amid-mixed-etf-flows-202612241028",
-     "date": "2026-12-24"
-    },
-    {
-     "title": "Current price of Ethereum for Dec. 24, 2026",
-     "source": "Fortune",
-     "url": "https://fortune.com/article/price-of-ethereum-12-24-2026/",
      "date": "2026-12-24"
     }
    ]
   },
   "xrp-usd": {
-   "why": "XRP rebounded alongside bitcoin and ether despite mixed ETF flows.",
+   "why": "",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
@@ -1088,6 +1109,31 @@
      "title": "Current price of Ethereum for Dec. 24, 2026",
      "source": "Fortune",
      "url": "https://fortune.com/article/price-of-ethereum-12-24-2026/",
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  "coforge-ns": {
+   "why": "Coforge fell 4.7%, leading an IT sell-off driven by 3.8% US PCE inflation and Fed hike bets.",
+   "outlook_1y": "Sell-side consensus target 2,264.14 INR from 37 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Nifty IT closes 2.4% lower as banks fade",
+     "source": "Marketcalls",
+     "url": "https://www.marketcalls.in/stock-watch/nifty-it-slides-on-us-pce-as-nifty-bank-holds-green.html",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Nifty IT falls over 2% as Coforge, Tech Mahindra and Persistent Systems lead selloff despite global tech rally",
+     "source": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/sectors/why-it-stocks-are-falling-today/",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Nifty IT falls over 2 per cent: Coforge, Tech Mahindra, Persistent lead selloff despite global tech rally",
+     "source": "Outlook Money",
+     "url": "https://www.outlookmoney.com/invest/nifty-it-falls-over-2-per-cent-coforge-tech-mahindra-persistent-leads-selloff-despite-global-tech-rally",
      "date": "2026-12-24"
     }
    ]
