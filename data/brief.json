@@ -1,8 +1,8 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26T01:15:00+00:00",
- "headline": "Wall Street gained 3.3% this week while the Nifty fell 1.5% as Fed hike fears hit Indian IT",
- "subhead": "The S&P 500 ended Thursday at 7,430.93; the Nifty IT index fell 2.4% that day with Coforge down 4.7%, and bitcoin is up 1.3% at 49,844.52 after the Christmas Day options expiry.",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T01:10:00+00:00",
+ "headline": "Bitcoin slips 0.9% to 49,391 in weekend trade as markets await Fed minutes and chip bill",
+ "subhead": "US and Indian stocks have been shut since Thursday's close; ether fell 0.4% and Cardano 3.1%, while Indian markets reopen Monday with three mainboard IPOs opening.",
  "summary": {
   "us": [
    {
@@ -11,14 +11,14 @@
     "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
    },
    {
-    "text": "Trump said Thursday he will sign the China chip export bill Congress passed unanimously, despite warning it could spark a trade war.",
-    "source": "Quartz",
-    "url": "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
+    "text": "Reuters Week Ahead: the minutes of the 8 to 9 December Fed meeting are due Wednesday, with markets pricing a hike at the late-January meeting.",
+    "source": "Reuters via Devdiscourse",
+    "url": "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year"
    },
    {
-    "text": "CME FedWatch put the chance of a quarter-point Fed hike in January near 85%, with the 10-year yield at 5.03%.",
-    "source": "FXEmpire",
-    "url": "https://www.fxempire.com/forecasts/article/silver-xag-forecast-silver-rises-for-second-day-despite-fed-hike-outlook-1655129"
+    "text": "Trump said he will sign the unanimously passed AI chip export bill, which bars Blackwell sales to China, despite trade war fears; his deadline is 1 January.",
+    "source": "Washington Times",
+    "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/"
    }
   ],
   "india": [
@@ -28,9 +28,9 @@
     "url": "https://www.btin.co.in/sensex-nifty-market-close-december-24-2026-christmas-125003"
    },
    {
-    "text": "Provisional NSE data show FIIs net sold 1,855.15 crore rupees and DIIs net bought 2,211.20 crore rupees in cash on Thursday.",
-    "source": "Kotak Neo",
-    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    "text": "FIIs net sold 13,805 crore rupees over the week while DIIs bought 13,358 crore rupees; November industrial production is the next domestic trigger.",
+    "source": "NationPress",
+    "url": "https://www.nationpress.com/business/sensex-nifty-post-worst-week-in-two-months"
    },
    {
     "text": "The rupee fell 21 paise to a provisional 93.00 per dollar on Thursday, its sharpest weekly fall since September; Indian markets reopen on Monday 28 December.",
@@ -50,9 +50,9 @@
     "url": "https://britbrief.co.uk/business/markets/ftse-100-extends-santa-rally-on-takeover-activity.html"
    },
    {
-    "text": "Bitcoin traded near 50,300 dollars on Friday after about 10.8 billion dollars of Deribit bitcoin and ether options expired at 08:00 UTC.",
-    "source": "TokenPost",
-    "url": "https://tokenpost.com/news/investing/82276"
+    "text": "Bitcoin traded near 49,267 dollars on Saturday, down 17% in December, after its Christmas Day move above 50,000 dollars faded.",
+    "source": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-26-2026"
    }
   ]
  },
@@ -78,7 +78,7 @@
    "what": "China official NBS manufacturing and non-manufacturing PMIs; US Chicago PMI; US weekly jobless claims; India fiscal deficit for April to November"
   },
   {
-   "when": "2026-12-26/2027-01-01",
+   "when": "2026-12-27/2027-01-01",
    "what": "President Trump's deadline to act on the export controls package containing the MATCH Act; he said on 24 December he will sign it, affecting NVIDIA, AMD, Arm, TSMC and ASML"
   },
   {
@@ -97,7 +97,7 @@
    "lot": "56 shares",
    "size": "₹429.07 cr (entirely OFS)",
    "subscription": "",
-   "gmp": "₹16 (6.0%)",
+   "gmp": "₹18 (6.8%)",
    "gmp_url": "https://ipomaster.net/ipo-gmp",
    "source": "Groww",
    "source_url": "https://groww.in/blog/transline-technologies-ipo-to-open-on-december-28-2026-check-price-band-issue-size-and-key-details",
@@ -113,7 +113,7 @@
    "lot": "141 shares",
    "size": "₹435 cr (₹300 cr fresh, ₹135 cr OFS)",
    "subscription": "",
-   "gmp": "₹5.47 (5.2%)",
+   "gmp": "₹6 (5.7%)",
    "gmp_url": "https://ipomaster.net/ipo-gmp",
    "source": "Chittorgarh",
    "source_url": "https://www.chittorgarh.com/news-detail/ipo/confirmed-ipo/oswal-cables-ipo/33090/",
@@ -138,7 +138,7 @@
  ],
  "weekly": {
   "week_ending": "2026-12-26",
-  "narrative": "In a holiday-shortened week Wall Street rallied on the US-China trade truce extension, leaving the S&P 500 up 3.3% and the Nasdaq up 3.1% over the past week, even as a 3.8% PCE print lifted bets on a January Fed hike and kept the 10-year yield near 5%. Those rate fears pushed Indian stocks to their weakest week since late October, with the Nifty down 1.5% and the Nifty IT index down 2.1% over the past week as the rupee slid to about 93 per dollar. Gold fell 2.3% and silver 2.1% over the past week while platinum gained 4.5%, and bitcoin is up 6.0% over the past week but still 48.6% below its 52-week high after the Christmas Day options expiry. Next week brings the FOMC minutes on 30 December, Trump's 1 January deadline on the chip export bill, three Indian mainboard IPOs from 28 to 30 December and a New Year's Day market holiday."
+  "narrative": "In a holiday-shortened week Wall Street rallied on the US-China trade truce extension, leaving the S&P 500 up 3.3% and the Nasdaq up 3.1% over the past week, even as a 3.8% PCE print lifted bets on a January Fed hike and kept the 10-year yield near 5%. Those rate fears pushed Indian stocks to their weakest week since late October, with the Nifty down 1.5% and the Nifty IT index down 2.1% over the past week as the rupee slid to about 93 per dollar. Gold fell 2.3% and silver 2.1% over the past week while platinum gained 4.5%, and bitcoin is up 6.4% over the past week but still 49.0% below its 52-week high after the Christmas Day options expiry. Next week brings the FOMC minutes on 30 December, Trump's 1 January deadline on the chip export bill, three Indian mainboard IPOs from 28 to 30 December and a New Year's Day market holiday."
  },
  "assets": {
   "gspc": {
@@ -212,7 +212,7 @@
   },
   "aapl": {
    "why": "Apple rose with megacap tech as the US-China trade truce extension lifted sentiment.",
-   "outlook_1y": "Sell-side consensus target 350.33 USD from 38 analysts (Yahoo Finance consensus, 22 Dec 2026). Dan Ives reiterated Outperform with a 400 USD target in a 22 Dec 2026 note (Invezz, 23 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 350.33 USD from 38 analysts (Yahoo Finance consensus, 27 Dec 2026). Dan Ives reiterated Outperform with a 400 USD target in a 22 Dec 2026 note (Invezz, 23 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -231,7 +231,7 @@
   },
   "msft": {
    "why": "Microsoft gained with megacap tech as the US-China trade truce extension lifted sentiment.",
-   "outlook_1y": "Sell-side consensus target 634.14 USD from 54 analysts (Yahoo Finance consensus, 22 Dec 2026). Morgan Stanley named Microsoft its top large-cap software pick for 2027, Overweight with a 650 USD target (MoneyCheck, 17 Dec 2026). JPMorgan added it to its Analyst Focus List with a 625 USD target (Kalkine, 17 Dec 2026). Citi kept Buy and cut its target to 650 USD from 680 (Yahoo Finance, Dec 2026). Citi kept Buy and cut its target to 650 USD from 680 (Yahoo Finance, Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 635.32 USD from 54 analysts (Yahoo Finance consensus, 27 Dec 2026). Morgan Stanley named Microsoft its top large-cap software pick for 2027, Overweight with a 650 USD target (MoneyCheck, 17 Dec 2026). JPMorgan added it to its Analyst Focus List with a 625 USD target (Kalkine, 17 Dec 2026). Citi kept Buy and cut its target to 650 USD from 680 (Yahoo Finance, Dec 2026). Citi kept Buy and cut its target to 650 USD from 680 (Yahoo Finance, Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -244,7 +244,7 @@
   },
   "nvda": {
    "why": "Nvidia edged up as traders weighed the chip export bill, which Trump later said he will sign.",
-   "outlook_1y": "Sell-side consensus target 231.21 USD from 58 analysts (Yahoo Finance consensus, 22 Dec 2026). Per the price-target.com roundup for the week of 7 Dec 2026: UBS cut to 170 USD from 220, Baird to 154 USD from 200, Citi to 190 USD.",
+   "outlook_1y": "Sell-side consensus target 233.39 USD from 59 analysts (Yahoo Finance consensus, 27 Dec 2026). Per the price-target.com roundup for the week of 7 Dec 2026: UBS cut to 170 USD from 220, Baird to 154 USD from 200, Citi to 190 USD.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -269,7 +269,7 @@
   },
   "amzn": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 327.20 USD from 61 analysts (Yahoo Finance consensus, 22 Dec 2026). Stifel started coverage at Buy with a 325 USD target (ad-hoc-news, 11 Dec 2026). Wells Fargo raised its target to 360 USD from 326, keeping Overweight (Coinpedia, 14 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 327.20 USD from 61 analysts (Yahoo Finance consensus, 27 Dec 2026). Stifel started coverage at Buy with a 325 USD target (ad-hoc-news, 11 Dec 2026). Wells Fargo raised its target to 360 USD from 326, keeping Overweight (Coinpedia, 14 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -282,7 +282,7 @@
   },
   "googl": {
    "why": "Alphabet rose as megacap tech led and investors weighed its Gemini Helium launch.",
-   "outlook_1y": "Sell-side consensus target 391.76 USD from 56 analysts (Yahoo Finance consensus, 22 Dec 2026). JPMorgan kept Overweight with a 375 USD target and named Alphabet a top 2027 internet pick (Invezz, 15 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 391.76 USD from 56 analysts (Yahoo Finance consensus, 27 Dec 2026). JPMorgan kept Overweight with a 375 USD target and named Alphabet a top 2027 internet pick (Invezz, 15 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -301,7 +301,7 @@
   },
   "meta": {
    "why": "Meta rose with megacaps as communication services led the Christmas Eve gains.",
-   "outlook_1y": "Sell-side consensus target 841.31 USD from 59 analysts (Yahoo Finance consensus, 22 Dec 2026). Morgan Stanley raised its target to 820 USD (Investing.com, 17 Dec 2026). Stifel initiated at Buy with a 765 USD target (MarketBeat, 11 Dec 2026). KeyCorp kept Overweight with an 880 USD target (Defense World, 23 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 840.88 USD from 59 analysts (Yahoo Finance consensus, 27 Dec 2026). Morgan Stanley raised its target to 820 USD (Investing.com, 17 Dec 2026). Stifel initiated at Buy with a 765 USD target (MarketBeat, 11 Dec 2026). KeyCorp kept Overweight with an 880 USD target (Defense World, 23 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -314,7 +314,7 @@
   },
   "tsla": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 406.91 USD from 43 analysts (Yahoo Finance consensus, 22 Dec 2026). Baird downgraded to Neutral with a 375 USD target (price-target.com roundup, week of 7 Dec 2026). Wells Fargo initiated at Equal Weight with a 345 USD target (24/7 Wall St., 11 Dec 2026). Deutsche Bank reiterated Buy with a 420 USD target (StockAnalysis, 21 Dec 2026). Deutsche Bank reiterated Buy with a 420 USD target (StockAnalysis, 21 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 407.37 USD from 43 analysts (Yahoo Finance consensus, 27 Dec 2026). Baird downgraded to Neutral with a 375 USD target (price-target.com roundup, week of 7 Dec 2026). Wells Fargo initiated at Equal Weight with a 345 USD target (24/7 Wall St., 11 Dec 2026). Deutsche Bank reiterated Buy with a 420 USD target (StockAnalysis, 21 Dec 2026). Deutsche Bank reiterated Buy with a 420 USD target (StockAnalysis, 21 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -333,13 +333,13 @@
   },
   "jpm": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 371.83 USD from 24 analysts (Yahoo Finance consensus, 22 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 369.96 USD from 24 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": []
   },
   "mstr": {
    "why": "Strategy jumped as bitcoin recovered toward 50,000 dollars.",
-   "outlook_1y": "Sell-side consensus target 204.67 USD from 15 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 204.67 USD from 15 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -355,16 +355,16 @@
      "date": "2026-12-24"
     },
     {
-     "title": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html",
+     "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+     "source": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
      "date": "2026-12-24"
     }
    ]
   },
   "coin": {
    "why": "Coinbase rose as a bitcoin rally lifted crypto-linked shares.",
-   "outlook_1y": "Sell-side consensus target 169.02 USD from 35 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 169.02 USD from 35 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -427,7 +427,7 @@
   },
   "hdfcbank-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 972.95 INR from 40 analysts (Yahoo Finance consensus, 26 Dec 2026). Macquarie kept Outperform with an 875 INR target (Business Upturn, Dec 2026). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 972.95 INR from 40 analysts (Yahoo Finance consensus, 27 Dec 2026). Macquarie kept Outperform with an 875 INR target (Business Upturn, Dec 2026). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -446,7 +446,7 @@
   },
   "icicibank-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,796.54 INR from 41 analysts (Yahoo Finance consensus, 26 Dec 2026). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,796.54 INR from 41 analysts (Yahoo Finance consensus, 27 Dec 2026). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -459,7 +459,7 @@
   },
   "sbin-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,236.72 INR from 39 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,236.72 INR from 39 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -472,13 +472,13 @@
   },
   "reliance-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,609.79 INR from 28 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,609.79 INR from 28 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": []
   },
   "tcs-ns": {
    "why": "IT stocks sold off as 3.8% US PCE inflation raised bets on a January Fed rate hike.",
-   "outlook_1y": "Sell-side consensus target 2,442.71 INR from 41 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 2,442.71 INR from 41 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -503,7 +503,7 @@
   },
   "infy-ns": {
    "why": "IT stocks sold off as 3.8% US PCE inflation raised bets on a January Fed rate hike.",
-   "outlook_1y": "Sell-side consensus target 1,193.85 INR from 41 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,193.00 INR from 41 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -528,7 +528,7 @@
   },
   "techm-ns": {
    "why": "Tech Mahindra fell 3.6% as 3.8% US PCE inflation raised bets on a January Fed rate hike.",
-   "outlook_1y": "Sell-side consensus target 914.95 INR from 39 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 914.95 INR from 39 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -553,13 +553,13 @@
   },
   "bajfinance-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,188.63 INR from 30 analysts (Yahoo Finance consensus, 26 Dec 2026). Bernstein keeps Underperform (Business Today, 16 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,188.63 INR from 30 analysts (Yahoo Finance consensus, 27 Dec 2026). Bernstein keeps Underperform (Business Today, 16 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": []
   },
   "adanient-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 3,332.67 INR from 6 analysts (Yahoo Finance consensus, 26 Dec 2026). Kotak Institutional Equities started at Add with a 2,850 INR fair value (TradingView/CNBC TV18, 4 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 3,332.67 INR from 6 analysts (Yahoo Finance consensus, 27 Dec 2026). Kotak Institutional Equities started at Add with a 2,850 INR fair value (TradingView/CNBC TV18, 4 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -654,7 +654,7 @@
   },
   "tsm": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 592.09 USD from 20 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 592.09 USD from 20 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -698,7 +698,7 @@
   },
   "005930-ks": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 422,388.88 KRW from 36 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 422,388.88 KRW from 36 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -717,7 +717,7 @@
   },
   "baba": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 154.39 USD from 40 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 154.39 USD from 40 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -736,7 +736,7 @@
   },
   "lvmuy": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 95.90 USD from 3 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 95.90 USD from 3 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -995,7 +995,7 @@
   },
   "mp": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 62.94 USD from 16 analysts (Yahoo Finance consensus, 26 Dec 2026). Morgan Stanley cut its target to 58 USD from 66, keeping Overweight (MarketBeat, 11 Dec 2026). DA Davidson cut its target to 65 USD from 82, keeping Buy (MarketBeat, 15 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 62.94 USD from 16 analysts (Yahoo Finance consensus, 27 Dec 2026). Morgan Stanley cut its target to 58 USD from 66, keeping Overweight (MarketBeat, 11 Dec 2026). DA Davidson cut its target to 65 USD from 82, keeping Buy (MarketBeat, 15 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -1013,52 +1013,52 @@
    ]
   },
   "btc-usd": {
-   "why": "Bitcoin climbed back toward 50,000 dollars after the year-end Deribit options expiry removed a cap on prices.",
+   "why": "Bitcoin slipped as its Christmas Day rise above 50,000 dollars faded in thin weekend trade.",
    "outlook_1y": "Standard Chartered (Geoffrey Kendrick) halved its bitcoin targets to 60,000 dollars for end-2026 and 100,000 dollars for end-2027 (The Block, 4 Dec 2026).",
    "outlook_lt": "Standard Chartered cut its end-2030 bitcoin target to 250,000 dollars from 500,000 (The Block, 4 Dec 2026).",
    "news": [
     {
+     "title": "Bitcoin at $49,267, down 17% so far in December: crypto prices today, December 26, 2026",
+     "source": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-26-2026",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Crypto Market Today, Dec. 26: Crypto markets show signs of life as bitcoin holds near $50,000 heading into 2027",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/",
+     "date": "2026-12-26"
+    },
+    {
      "title": "Bitcoin trades near $50,300 after Christmas options expiry",
      "source": "TokenPost",
      "url": "https://tokenpost.com/news/investing/82276",
-     "date": "2026-12-25"
-    },
-    {
-     "title": "Bitcoin price tests $50,000 after $9bn Christmas options expiry",
-     "source": "FX Leaders",
-     "url": "https://fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry",
-     "date": "2026-12-25"
-    },
-    {
-     "title": "Bitcoin and Ethereum options worth $10.83 billion set to expire today",
-     "source": "Crypto Briefing",
-     "url": "https://cryptobriefing.com/bitcoin-ethereum-options-10-83-billion-expiry/",
      "date": "2026-12-25"
     }
    ]
   },
   "eth-usd": {
-   "why": "Ether gained after its quarterly options expired, with max pain near 1,750 dollars.",
+   "why": "",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
+    {
+     "title": "Crypto Market Today, Dec. 26: Crypto markets show signs of life as bitcoin holds near $50,000 heading into 2027",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Bitcoin at $49,267, down 17% so far in December: crypto prices today, December 26, 2026",
+     "source": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-26-2026",
+     "date": "2026-12-26"
+    },
     {
      "title": "Bitcoin trades near $50,300 after Christmas options expiry",
      "source": "TokenPost",
      "url": "https://tokenpost.com/news/investing/82276",
      "date": "2026-12-25"
-    },
-    {
-     "title": "Bitcoin and Ethereum options worth $10.83 billion set to expire today",
-     "source": "Crypto Briefing",
-     "url": "https://cryptobriefing.com/bitcoin-ethereum-options-10-83-billion-expiry/",
-     "date": "2026-12-25"
-    },
-    {
-     "title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows",
-     "source": "FXStreet",
-     "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-amid-mixed-etf-flows-202612241028",
-     "date": "2026-12-24"
     }
    ]
   },
@@ -1068,10 +1068,16 @@
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows",
-     "source": "FXStreet",
-     "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-amid-mixed-etf-flows-202612241028",
-     "date": "2026-12-24"
+     "title": "Crypto Market Today, Dec. 26: Crypto markets show signs of life as bitcoin holds near $50,000 heading into 2027",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Bitcoin at $49,267, down 17% so far in December: crypto prices today, December 26, 2026",
+     "source": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-26-2026",
+     "date": "2026-12-26"
     }
    ]
   },
@@ -1087,9 +1093,15 @@
      "date": "2026-12-24"
     },
     {
-     "title": "Crypto Today: Bitcoin, Ethereum, XRP rebound amid mixed ETF flows",
-     "source": "FXStreet",
-     "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-amid-mixed-etf-flows-202612241028",
+     "title": "Crypto Market Today, Dec. 26: Crypto markets show signs of life as bitcoin holds near $50,000 heading into 2027",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+     "source": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
      "date": "2026-12-24"
     }
    ]
@@ -1106,16 +1118,16 @@
      "date": "2026-12-24"
     },
     {
-     "title": "Current price of Ethereum for Dec. 24, 2026",
-     "source": "Fortune",
-     "url": "https://fortune.com/article/price-of-ethereum-12-24-2026/",
-     "date": "2026-12-24"
+     "title": "Crypto Market Today, Dec. 26: Crypto markets show signs of life as bitcoin holds near $50,000 heading into 2027",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/",
+     "date": "2026-12-26"
     }
    ]
   },
   "coforge-ns": {
    "why": "Coforge fell 4.7%, leading an IT sell-off driven by 3.8% US PCE inflation and Fed hike bets.",
-   "outlook_1y": "Sell-side consensus target 2,264.14 INR from 37 analysts (Yahoo Finance consensus, 26 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 2,264.14 INR from 37 analysts (Yahoo Finance consensus, 27 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -1135,6 +1147,19 @@
      "source": "Outlook Money",
      "url": "https://www.outlookmoney.com/invest/nifty-it-falls-over-2-per-cent-coforge-tech-mahindra-persistent-leads-selloff-despite-global-tech-rally",
      "date": "2026-12-24"
+    }
+   ]
+  },
+  "ada-usd": {
+   "why": "",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Bitcoin at $49,267, down 17% so far in December: crypto prices today, December 26, 2026",
+     "source": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-26-2026",
+     "date": "2026-12-26"
     }
    ]
   }
