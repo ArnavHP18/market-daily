@@ -1,73 +1,65 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T01:30:00+00:00",
- "headline": "Hawkish Fed minutes sink US stocks for a third day as the dollar index hits a 52-week high",
- "subhead": "The S&P 500 fell 0.8% and the Nasdaq 0.8% as minutes showed almost all officials favour further hikes; gold is 0.4% above its 52-week low while bitcoin rose 5.5%.",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T00:40:29+00:00",
+ "headline": "Trump's 15% refined copper tariff sends copper up 10.9% as Wall Street ends 2026 lower",
+ "subhead": "Freeport-McMoRan jumped 12.5% and WTI 5.6% on Iran strike reports, while the S&P 500 fell 0.9% for a fourth straight loss and the dollar index hit a 52-week high.",
  "summary": {
   "us": [
    {
-    "text": "The S&P 500 fell 0.8% and the Nasdaq 0.8% for a third straight loss after Fed minutes bolstered odds of multiple 2027 hikes.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    "text": "The S&P 500 fell 0.9% and the Nasdaq 1.0% on 31 December, a fourth straight loss that cut the S&P's 2026 gain to about 6%.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
    },
    {
-    "text": "Minutes showed almost all officials judged further increases likely; futures price about 84% odds of a quarter-point hike in January.",
-    "source": "FXStreet",
-    "url": "https://www.fxstreet.com/news/euro-tests-10600-as-fed-minutes-signal-more-hikes-ahead-202612301913"
+    "text": "Oil jumped on a report that Trump is weighing new Iran strikes, lifting the 10-year yield more than 14 basis points to about 5.2%.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
    },
    {
-    "text": "Meta fell 2.3% after its AI chief apologised for leaked remarks, while Nvidia lost 2.5% on AI chip competition fears.",
-    "source": "BigGo Finance",
-    "url": "https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291"
+    "text": "A 15% tariff on refined copper imports from 1 January sent copper futures up 10.9% and Freeport-McMoRan up 12.5%.",
+    "source": "Motley Fool",
+    "url": "https://www.fool.com/investing/2026/12/31/why-freeport-mcmoran-stock-crushed-it-on-thursday/"
    }
   ],
   "india": [
    {
-    "text": "The Nifty fell 196 points to 25,078.65 and the Sensex 636 points to 81,546.42 on 30 December as cyber worries hit HDFC Bank and ICICI Bank.",
-    "source": "Business Recorder",
-    "url": "https://www.brecorder.com/news/40456022/financials-drag-indian-shares-down-as-cybersecurity-concerns-outweigh-easing-oil"
-   },
-   {
-    "text": "Provisional data show FIIs net sold about 369 crore rupees in cash on 30 December while DIIs net bought about 2,479 crore rupees.",
+    "text": "The Nifty rose 231 points to 25,309.90 and the Sensex 703 points to 82,249.19 on 31 December, but both ended 2026 with annual losses.",
     "source": "Kotak Neo",
-    "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    "url": "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
    },
    {
-    "text": "The rupee weakened 5 paise to about 93.68 per dollar in provisional trade on a firmer dollar and West Asia tensions.",
+    "text": "Provisional data show FIIs net bought about 1,493 crore rupees in cash on 31 December and DIIs about 1,283 crore rupees.",
+    "source": "Quantsapp",
+    "url": "https://www.quantsapp.com/fii-dii"
+   },
+   {
+    "text": "The rupee gained 26 paise to 93.45 per dollar on 31 December (provisional) but posted a ninth straight annual decline.",
     "source": "Metro Vaartha",
-    "url": "https://english.metrovaartha.com/economy/market/rupee-falls-5-paise-to-close-at-9368-against-us-dollar"
+    "url": "https://english.metrovaartha.com/economy/market/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop"
    }
   ],
   "global": [
    {
-    "text": "The Hang Seng rose 228 points to 22,723.81 while the Kospi fell to 5,177.80 in its final 2026 session as Samsung and SK Hynix slid.",
-    "source": "Edge Consultancy",
-    "url": "https://edgeconsultancykw.com/asia-market-wrap-30-december-2026/"
+    "text": "The Hang Seng closed at 22,773.48 in a half-day session on 31 December, ending 2026 with an annual loss of about 11%.",
+    "source": "RTHK",
+    "url": "https://news.rthk.hk/rthk/en/component/k2/1883513-20261231.htm?spTabChangeable=0"
    },
    {
-    "text": "The DAX closed its shortened final session of 2026 at 26,585.06 and the FTSE 100 edged up to 10,948.63.",
-    "source": "Edge Consultancy",
-    "url": "https://edgeconsultancykw.com/europe-market-wrap-30-december-2026/"
+    "text": "The FTSE 100 ended at 10,954.15 for a 10.3% annual gain while the CAC 40 slipped to 8,377.92; Frankfurt was closed.",
+    "source": "Gulf News",
+    "url": "https://gulfnews.com/business/markets/stocks-end-tumultuous-year-on-a-low-note-oil-surges-on-iran-war-fears-1.500801166"
    },
    {
-    "text": "Brent fell 4.6% and WTI 2.1% after EIA data showed a 5 million barrel US crude build against an expected draw.",
-    "source": "investingLive",
-    "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels/"
+    "text": "Brent rose 3.7% and WTI 5.6% after US media reported Trump is considering new military strikes on Iran.",
+    "source": "EnergyNow",
+    "url": "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/"
    }
   ]
  },
  "calendar": [
   {
-   "when": "2026-12-30/2026-12-31",
-   "what": "RBI Financial Stability Report (date tentative)"
-  },
-  {
-   "when": "2026-12-31",
-   "what": "China official NBS manufacturing and non-manufacturing PMIs; US weekly jobless claims; India fiscal deficit for April to November; expected allotment for Transline Technologies, Oswal Cables and Shriram Food Industry IPOs; Hong Kong half-day session; Japan and South Korea markets closed"
-  },
-  {
    "when": "2027-01-01",
-   "what": "Export Controls Modernization Act becomes law without Trump's signature, affecting NVIDIA, AMD, Arm, TSMC and ASML; Pentagon ban on Chinese-sourced magnets starts; India December GST collections; US markets closed for New Year's Day, Indian markets open"
+   "what": "US 15% tariff on refined copper imports takes effect; Export Controls Modernization Act becomes law without Trump's signature, affecting NVIDIA, AMD, Arm, TSMC and ASML; Pentagon ban on Chinese-sourced magnets starts; India December GST collections; US markets closed for New Year's Day, Indian markets open"
   },
   {
    "when": "2027-01-01/2027-01-04",
@@ -79,11 +71,11 @@
   },
   {
    "when": "2027-01-04",
-   "what": "Tentative listing of Transline Technologies, Oswal Cables and Shriram Food Industry on NSE and BSE; Tokyo and Seoul stock markets reopen"
+   "what": "Tentative listing of Transline Technologies, Oswal Cables and Shriram Food Industry on NSE and BSE; Tokyo and Seoul stock markets reopen; euro area final manufacturing PMI; US construction spending for November"
   },
   {
    "when": "2027-01-05",
-   "what": "US ISM manufacturing PMI for December; US IPO lock-up expirations"
+   "what": "US ISM manufacturing PMI for December; US JOLTS job openings for November; Germany flash inflation for December; AMD press conference at CES; US IPO lock-up expirations"
   },
   {
    "when": "2027-01-05/2027-01-06",
@@ -91,92 +83,96 @@
   },
   {
    "when": "2027-01-06",
-   "what": "US ADP employment report; JPMorgan Chase goes ex-dividend"
+   "what": "US ADP employment report; euro area flash inflation for December; JPMorgan Chase goes ex-dividend; Constellation Brands third-quarter earnings after the US close"
   },
   {
    "when": "2027-01-07",
-   "what": "US ISM services PMI for December"
+   "what": "US ISM services PMI for December; US weekly jobless claims; US trade balance for November"
+  },
+  {
+   "when": "2027-01-08",
+   "what": "US December jobs report; University of Michigan consumer sentiment for January; euro area retail sales for November"
   }
  ],
  "ipos": [],
  "weekly": {
   "week_ending": "2026-12-26",
-  "narrative": "In a holiday-shortened week Wall Street rallied on the US-China trade truce extension, leaving the S&P 500 up 3.3% and the Nasdaq up 3.1% over the week, even as a 3.8% PCE print lifted bets on a January Fed hike and kept the 10-year yield near 5%. Those rate fears pushed Indian stocks to their weakest week since late October, with the Nifty down 1.5% and the Nifty IT index down 2.1% over the week as the rupee slid to about 93 per dollar. Gold fell 1.1% over the week and silver was flat while platinum gained 4.1%, and bitcoin rose 9.2% over the week and is now 47.7% below its 52-week high after the Christmas Day options expiry. Next week brings the FOMC minutes on 30 December, the chip export bill becoming law on 1 January without Trump's signature, three Indian mainboard IPOs from 28 to 30 December and a New Year's Day holiday for US markets."
+  "narrative": "In a holiday-shortened week Wall Street rallied on the US-China trade truce extension, leaving the S&P 500 up 1.8% and the Nasdaq up 1.2% over the week, even as a 3.8% PCE print lifted bets on a January Fed hike and kept the 10-year yield near 5%. Those rate fears pushed Indian stocks to their weakest week since late October, with the Nifty down 1.7% and the Nifty IT index down 3.4% over the week as the rupee slid to about 93 per dollar. Gold and silver each fell 0.8% over the week while platinum gained 4.4%, and bitcoin rose 4.8% over the week and is now 49.1% below its 52-week high after the Christmas Day options expiry. Next week brings the FOMC minutes on 30 December, the chip export bill becoming law on 1 January without Trump's signature, three Indian mainboard IPOs from 28 to 30 December and a New Year's Day holiday for US markets."
  },
  "assets": {
   "gspc": {
-   "why": "Stocks fell for a third day after Fed minutes showed almost all officials expect further rate hikes.",
+   "why": "Stocks fell a fourth day as oil jumped on Iran strike reports and the 10-year yield rose to about 5.2%.",
    "outlook_1y": "JPMorgan 2027 year-end S&P 500 target 8,200 (JPMorgan 2027 outlook, reported by Futu News, Nov 2026). Jefferies 2027 year-end S&P 500 target 8,200 after a cut (PrimeXBT, Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-     "date": "2026-12-30"
+     "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+     "date": "2026-12-31"
     },
     {
-     "title": "Wall Street falls for a third day after hawkish Fed minutes",
-     "source": "Eurasia Business News",
-     "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/",
-     "date": "2026-12-30"
+     "title": "US stocks fall on final session of 2026 as all three major indices close lower",
+     "source": "Business Upturn",
+     "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-fall-on-final-session-of-2026-as-all-three-major-indices-close-lower/",
+     "date": "2026-12-31"
     },
     {
-     "title": "Wall Street ends lower after FOMC minutes land",
-     "source": "Seeking Alpha",
-     "url": "https://seekingalpha.com/news/4687710-wall-street-ends-lower-after-fomc-minutes-land?feed_item_type=news",
-     "date": "2026-12-30"
+     "title": "Stock market today, Dec. 31: Dow, S&P 500 and Nasdaq tumble as oil surges and copper tariffs shake Wall Street",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+     "date": "2026-12-31"
     }
    ]
   },
   "ixic": {
-   "why": "Tech led losses as Fed minutes backed more hikes and Nvidia and Meta slid.",
+   "why": "AI-linked shares fell as investors shed risk while oil and Treasury yields jumped on Iran strike reports.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Wall Street extends 2026 slide as tech sells off and Fed minutes signal rate hikes",
-     "source": "TLDR Daily News",
-     "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni",
-     "date": "2026-12-30"
+     "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+     "date": "2026-12-31"
     },
     {
-     "title": "Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-     "source": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-     "date": "2026-12-30"
+     "title": "Stock market today, Dec. 31: Dow, S&P 500 and Nasdaq tumble as oil surges and copper tariffs shake Wall Street",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/",
+     "date": "2026-12-31"
     }
    ]
   },
   "tnx": {
-   "why": "Yields slipped slightly after the Fed minutes, holding near 5.06% after a nine-session climb.",
+   "why": "The 10-year yield jumped more than 14 basis points to about 5.2% as oil rallied on an Iran strike report.",
    "outlook_1y": "Goldman Sachs Research sees the 10-year Treasury yield range-bound near term, easing to 4.6% by end-2027 (investingLive, Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Treasury yields slip as Fed minutes signal tightening",
-     "source": "Briefs",
-     "url": "https://www.briefs.co/news/treasury-yields-inch-lower-as-fed-minutes-point-to-more-tigh/",
-     "date": "2026-12-30"
+     "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+     "date": "2026-12-31"
     },
     {
-     "title": "Market briefing Dec 30, 2026: futures, yields and Fed minutes",
-     "source": "Alertsify",
-     "url": "https://alertsify.com/blog/daily-briefing-2026-12-30",
-     "date": "2026-12-30"
+     "title": "US initial jobless claims 188K vs 190K estimate",
+     "source": "investingLive",
+     "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
+     "date": "2026-12-31"
     }
    ]
   },
   "aapl": {
-   "why": "Apple pulled back 1.0% with other megacaps as hawkish Fed minutes hit tech, per CNBC.",
-   "outlook_1y": "Sell-side consensus target 350.33 USD from 38 analysts (Yahoo Finance consensus, 28 Dec 2026). Dan Ives reiterated Outperform with a 400 USD target in a 22 Dec 2026 note (Invezz, 23 Dec 2026).",
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 350.33 USD from 38 analysts (Yahoo Finance consensus, 1 Jan 2027). Dan Ives reiterated Outperform with a 400 USD target in a 22 Dec 2026 note (Invezz, 23 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Stock market news for Dec. 30, 2026",
+     "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
      "source": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-     "date": "2026-12-30"
+     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+     "date": "2026-12-31"
     },
     {
      "title": "Apple (AAPL) stock slips near 50-day average at $340",
@@ -194,110 +190,122 @@
   },
   "msft": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 635.32 USD from 54 analysts (Yahoo Finance consensus, 30 Dec 2026). Morgan Stanley named Microsoft its top large-cap software pick for 2027, Overweight with a 650 USD target (MoneyCheck, 17 Dec 2026). JPMorgan added it to its Analyst Focus List with a 625 USD target (Kalkine, 17 Dec 2026). Citi kept Buy and cut its target to 650 USD from 680 (Yahoo Finance, Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 635.32 USD from 54 analysts (Yahoo Finance consensus, 1 Jan 2027). Morgan Stanley named Microsoft its top large-cap software pick for 2027, Overweight with a 650 USD target (MoneyCheck, 17 Dec 2026). JPMorgan added it to its Analyst Focus List with a 625 USD target (Kalkine, 17 Dec 2026). Citi kept Buy and cut its target to 650 USD from 680 (Yahoo Finance, Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
+    {
+     "title": "Amazon, Alphabet, or Microsoft: which is the best pick for 2027?",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/31/amazon-alphabet-or-microsoft-which-is-the-best-pick-for-2027/",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Big Tech's $1.2 trillion spending bill for 2027 beats the rest of the S&P 500 put together",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/",
+     "date": "2026-12-31"
+    },
     {
      "title": "Microsoft stock lagged in 2026. Is 2027 the year it catches up?",
      "source": "Motley Fool",
      "url": "https://www.fool.com/investing/2026/12/30/microsoft-stock-lagged-in-2026-is-2027-the-year-it-catches-up/",
      "date": "2026-12-30"
-    },
-    {
-     "title": "Cloud tax, Copilot skepticism and the $465 crucible: Microsoft tests Street conviction heading into 2027",
-     "source": "FX Leaders",
-     "url": "https://www.fxleaders.com/news/2026/12/30/cloud-tax-copilot-skepticism-and-the-465-crucible-microsoft-tests-street-conviction-heading-into-2027/",
-     "date": "2026-12-30"
     }
    ]
   },
   "nvda": {
-   "why": "Nvidia fell 2.5% as AI chip competition fears spread during a third day of market losses.",
-   "outlook_1y": "Sell-side consensus target 233.39 USD from 59 analysts (Yahoo Finance consensus, 30 Dec 2026). Per the price-target.com roundup for the week of 7 Dec 2026: UBS cut to 170 USD from 220, Baird to 154 USD from 200, Citi to 190 USD.",
+   "why": "AI-linked shares fell as investors moved away from riskier areas while yields and oil jumped, per CNBC.",
+   "outlook_1y": "Sell-side consensus target 231.90 USD from 59 analysts (Yahoo Finance consensus, 1 Jan 2027). Per the price-target.com roundup for the week of 7 Dec 2026: UBS cut to 170 USD from 220, Baird to 154 USD from 200, Citi to 190 USD.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
+    {
+     "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+     "date": "2026-12-31"
+    },
     {
      "title": "New York stocks fall for third straight day; Nvidia drops 2.5% as AI chip competition fears spread",
      "source": "BigGo Finance",
      "url": "https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291",
-     "date": "2026-12-30"
-    },
-    {
-     "title": "Wall Street extends 2026 slide as tech sells off and Fed minutes signal rate hikes",
-     "source": "TLDR Daily News",
-     "url": "https://tldrdailynews.com/news/business/business/wall-street-extends-2026-slide-as-tech-sells-off-and-fed-minutes-signal-rate-hikes-dwpaxp7jni",
      "date": "2026-12-30"
     }
    ]
   },
   "amzn": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 327.20 USD from 61 analysts (Yahoo Finance consensus, 30 Dec 2026). Stifel started coverage at Buy with a 325 USD target (ad-hoc-news, 11 Dec 2026). Wells Fargo raised its target to 360 USD from 326, keeping Overweight (Coinpedia, 14 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 327.20 USD from 61 analysts (Yahoo Finance consensus, 1 Jan 2027). Stifel started coverage at Buy with a 325 USD target (ad-hoc-news, 11 Dec 2026). Wells Fargo raised its target to 360 USD from 326, keeping Overweight (Coinpedia, 14 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Amazon stock stalls after 5.9% run as AWS boom meets a 220 billion dollar bill",
-     "source": "Journal Arta",
-     "url": "https://journalarta.com/en/2026/12/30/amazon-amzn-stock-stalls-after-5-9-run-as-aws-boom-meets-a-220-billion-bill",
-     "date": "2026-12-30"
+     "title": "Amazon, Alphabet, or Microsoft: which is the best pick for 2027?",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/31/amazon-alphabet-or-microsoft-which-is-the-best-pick-for-2027/",
+     "date": "2026-12-31"
     },
     {
-     "title": "Alphabet vs Amazon stock: which one the figures favor",
-     "source": "TECHi",
-     "url": "https://www.techi.com/alphabet-vs-amazon-stock-ai-spending-operating-profit/",
-     "date": "2026-12-30"
+     "title": "Big Tech's $1.2 trillion spending bill for 2027 beats the rest of the S&P 500 put together",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/",
+     "date": "2026-12-31"
     }
    ]
   },
   "googl": {
-   "why": "Alphabet pulled back 1.2% in the tech sell-off and disclosed an intrusion in a Google cloud testing environment.",
-   "outlook_1y": "Sell-side consensus target 393.44 USD from 56 analysts (Yahoo Finance consensus, 30 Dec 2026). JPMorgan kept Overweight with a 375 USD target and named Alphabet a top 2027 internet pick (Invezz, 15 Dec 2026).",
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 393.44 USD from 56 analysts (Yahoo Finance consensus, 1 Jan 2027). JPMorgan kept Overweight with a 375 USD target and named Alphabet a top 2027 internet pick (Invezz, 15 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Stock market news for Dec. 30, 2026",
-     "source": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-     "date": "2026-12-30"
+     "title": "28 funds dumped Alphabet while 14 piled into Meta",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/31/28-funds-dumped-alphabet-while-14-piled-into-meta-quit-buying-the-losers-dip/",
+     "date": "2026-12-31"
     },
     {
-     "title": "Alphabet vs Amazon stock: which one the figures favor",
-     "source": "TECHi",
-     "url": "https://www.techi.com/alphabet-vs-amazon-stock-ai-spending-operating-profit/",
-     "date": "2026-12-30"
+     "title": "Amazon, Alphabet, or Microsoft: which is the best pick for 2027?",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/31/amazon-alphabet-or-microsoft-which-is-the-best-pick-for-2027/",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Should investors be worried about Alphabet?",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/31/should-investors-be-worried-about-alphabet/",
+     "date": "2026-12-31"
     }
    ]
   },
   "meta": {
-   "why": "Meta fell 2.3% after AI chief Alexandr Wang apologised for leaked remarks at a private event.",
-   "outlook_1y": "Sell-side consensus target 840.88 USD from 59 analysts (Yahoo Finance consensus, 30 Dec 2026). Morgan Stanley raised its target to 820 USD (Investing.com, 17 Dec 2026). Stifel initiated at Buy with a 765 USD target (MarketBeat, 11 Dec 2026). KeyCorp kept Overweight with an 880 USD target (Defense World, 23 Dec 2026).",
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 840.88 USD from 59 analysts (Yahoo Finance consensus, 1 Jan 2027). Morgan Stanley raised its target to 820 USD (Investing.com, 17 Dec 2026). Stifel initiated at Buy with a 765 USD target (MarketBeat, 11 Dec 2026). KeyCorp kept Overweight with an 880 USD target (Defense World, 23 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Meta stock slips for 3rd straight day: what's going on?",
-     "source": "Benzinga",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64513204/meta-stock-slips-for-3rd-straight-day-whats-going-on",
-     "date": "2026-12-30"
+     "title": "28 funds dumped Alphabet while 14 piled into Meta",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/31/28-funds-dumped-alphabet-while-14-piled-into-meta-quit-buying-the-losers-dip/",
+     "date": "2026-12-31"
     },
     {
-     "title": "Meta Platforms stock tests $700 support as AI chief's remarks and spending plan raise new questions",
-     "source": "FX Leaders",
-     "url": "https://www.fxleaders.com/news/2026/12/30/meta-platforms-stock-tests-700-support-as-ai-chiefs-remarks-and-spending-plan-raise-new-questions/",
-     "date": "2026-12-30"
-    },
-    {
-     "title": "Meta faces AI backlash after Alexandr Wang apologizes for leaked comments",
-     "source": "Blockonomi",
-     "url": "https://blockonomi.com/meta-meta-stockfaces-ai-backlash-after-alexandr-wang-apologizes-for-leaked-comments/",
-     "date": "2026-12-30"
+     "title": "Big Tech's $1.2 trillion spending bill for 2027 beats the rest of the S&P 500 put together",
+     "source": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/",
+     "date": "2026-12-31"
     }
    ]
   },
   "tsla": {
-   "why": "Tesla edged up as investors positioned for a 2 January delivery report expected to show annual growth.",
-   "outlook_1y": "Sell-side consensus target 407.37 USD from 43 analysts (Yahoo Finance consensus, 30 Dec 2026). Baird downgraded to Neutral with a 375 USD target (price-target.com roundup, week of 7 Dec 2026). Wells Fargo initiated at Equal Weight with a 345 USD target (24/7 Wall St., 11 Dec 2026). Deutsche Bank reiterated Buy with a 420 USD target (StockAnalysis, 21 Dec 2026).",
+   "why": "Tesla edged up ahead of its fourth-quarter delivery report, where analysts expect deliveries up 15% on the year.",
+   "outlook_1y": "Sell-side consensus target 407.37 USD from 43 analysts (Yahoo Finance consensus, 1 Jan 2027). Baird downgraded to Neutral with a 375 USD target (price-target.com roundup, week of 7 Dec 2026). Wells Fargo initiated at Equal Weight with a 345 USD target (24/7 Wall St., 11 Dec 2026). Deutsche Bank reiterated Buy with a 420 USD target (StockAnalysis, 21 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
+    {
+     "title": "Tesla (TSLA) nears record deliveries despite weak stock",
+     "source": "GuruFocus",
+     "url": "https://www.gurufocus.com/news/9276242/tesla-tsla-nears-record-deliveries-despite-weak-stock",
+     "date": "2026-12-30"
+    },
     {
      "title": "Why Tesla shares are up on Wednesday?",
      "source": "Invezz",
@@ -314,83 +322,108 @@
   },
   "jpm": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 369.96 USD from 24 analysts (Yahoo Finance consensus, 30 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 369.96 USD from 24 analysts (Yahoo Finance consensus, 1 Jan 2027).",
    "outlook_lt": "No cited forecast found this run.",
-   "news": []
+   "news": [
+    {
+     "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+     "date": "2026-12-31"
+    }
+   ]
   },
   "vix": {
-   "why": "The VIX jumped 8.2% to 16.82 as stocks weakened and Fed minutes flagged persistent inflation risk.",
+   "why": "The VIX rose 5.2% to 17.69 amid risk aversion as oil and yields jumped on the last day of 2026.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "VIX closes Wednesday 8.17% higher at 16.82 as stocks weaken",
+     "title": "VIX closes Thursday 5.17% higher at 17.69 amid risk aversion",
      "source": "Ad Hoc News",
-     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-wednesday-8-17-prozent-higher-at-16-82-as-stocks-weaken/70712943",
-     "date": "2026-12-30"
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-thursday-5-17-prozent-higher-at-17-69-amid-risk-aversion/70715227",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+     "date": "2026-12-31"
     }
    ]
   },
-  "crwd": {
-   "why": "CrowdStrike rose 3.4% as a cyberattack in Wyoming lifted demand for cybersecurity names.",
-   "outlook_1y": "Sell-side consensus target 257.89 USD from 50 analysts (Yahoo Finance consensus, 31 Dec 2026).",
+  "slv": {
+   "why": "Silver rebounded sharply on bargain buying and safe-haven demand as Iran strike reports lifted crude.",
+   "outlook_1y": "JPMorgan sees silver recovering to the mid-50s dollars by end-2027 (JPMorgan 2027 outlook via BigGo Finance, Nov 2026). World Bank projects a 2027 average of 62 dollars (Oct 2026 outlook, via Mining.com).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Why CrowdStrike stock was climbing today",
-     "source": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/30/why-crowdstrike-stock-was-climbing-today/",
-     "date": "2026-12-30"
+     "title": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets",
+     "source": "Kitco",
+     "url": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and",
+     "date": "2026-12-31"
     },
     {
-     "title": "CrowdStrike stock rises in cybersecurity rally as Wyoming reassesses security",
-     "source": "The Crypto Basic",
-     "url": "https://thecryptobasic.com/2026/12/30/crowdstrike-stock-rises-in-cybersecurity-rally-as-wyoming-reassesses-security/",
-     "date": "2026-12-30"
+     "title": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs",
+     "source": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-us-jobless-claims-rise-copper-surges-new-import",
+     "date": "2026-12-31"
     }
    ]
   },
-  "coin": {
-   "why": "Coinbase fell 3.2% as a court froze stock-perpetual approvals and BTIG cut its target.",
-   "outlook_1y": "Sell-side consensus target 167.02 USD from 35 analysts (Yahoo Finance consensus, 31 Dec 2026). BTIG cut its target to 170 USD from 240 (Benzinga, 29 Dec 2026).",
+  "ge": {
+   "why": "",
+   "outlook_1y": "Sell-side consensus target 379.27 USD from 22 analysts (Yahoo Finance consensus, 1 Jan 2027). DZ Bank downgraded GE Aerospace to Sell with a 295 USD target on 22 Dec 2026 (Investing.com, Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Coinbase stock falls as 86 million dollar hack estimate, price target cut and court ruling raise concerns",
-     "source": "Stocks Down Under",
-     "url": "https://stocksdownunder.com/coinbase-stock-falls-86-million-hack/",
-     "date": "2026-12-30"
+     "title": "GE Aerospace drops over two percent despite defense order",
+     "source": "JKN",
+     "url": "https://news.jkn.co.kr/editions/english/post/1217433",
+     "date": "2026-12-31"
     },
     {
-     "title": "Coinbase stock below $100: BTIG cuts price target as hack questions linger",
+     "title": "Why is GE Aerospace stock sliding today?",
+     "source": "Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-ge-aerospace-stock-sliding-today-93CH-5108836",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "9 of 11 sectors fall in Thursday trading as energy and materials advance",
      "source": "Benzinga",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64477627/coinbase-stock-below-dollar100-btig-cuts-price-target-as-hack-questions-linger",
-     "date": "2026-12-29"
+     "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64532194/9-of-11-sectors-fall-in-thursday-trading-as-energy-and-materials-advance",
+     "date": "2026-12-31"
     }
    ]
   },
   "nsei": {
-   "why": "The Nifty slipped 0.5% on monthly expiry day on 29 December, with pharma the only gaining sector.",
+   "why": "Financials dragged the index lower on 30 December as cybersecurity worries at banks outweighed easing oil.",
    "outlook_1y": "Goldman Sachs sees the Nifty at 28,500 by end-2027 (NationPress, 3 Dec 2026). Jefferies has a 2027 base case of 29,000, with bull and bear cases of 31,000 and 22,000 (Zee Business, 29 Nov 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
-    {
-     "title": "Post-market 29 December 2026: Tata Consumer cuts outlook",
-     "source": "Marketcalls",
-     "url": "https://www.marketcalls.in/futures-and-options/post-market-report-29-december-2026.html",
-     "date": "2026-12-29"
-    },
-    {
-     "title": "Post-market 30 December 2026: 14 of 16 sectors fall",
-     "source": "Marketcalls",
-     "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html",
-     "date": "2026-12-30"
-    },
     {
      "title": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil",
      "source": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456022/financials-drag-indian-shares-down-as-cybersecurity-concerns-outweigh-easing-oil",
      "date": "2026-12-30"
+    },
+    {
+     "title": "Closing Bell, 31 December 2026: Sensex jumps 703 points and Nifty 50 crosses 25,300",
+     "source": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Sensex, Nifty end 2026 on a positive note; can earnings growth drive markets in 2027?",
+     "source": "Business Today",
+     "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31",
+     "date": "2026-12-31"
     }
    ]
   },
@@ -406,28 +439,28 @@
      "date": "2026-12-30"
     },
     {
-     "title": "Cyberattacks hit 8 Indian banks in 14 days: what happened at Axis, Saraswat, BOI and others?",
-     "source": "Business Today",
-     "url": "https://www.businesstoday.in/technology/news/story/cyberattacks-hit-8-indian-banks-in-14-days-what-happened-at-axis-saraswat-boi-and-others-575956-2026-12-28",
-     "date": "2026-12-28"
-    },
-    {
      "title": "Dalal Street extends losing session: how bank stocks are pulling down Nifty, Sensex",
      "source": "The Week",
      "url": "https://www.theweek.in/news/biz-tech/2026/12/30/dalal-street-extends-losing-session-how-bank-stocks-are-pulling-down-nifty-sensex.html",
      "date": "2026-12-30"
+    },
+    {
+     "title": "Closing Bell: Sensex jumps 703 points, Nifty reclaims 25,300 on 2026's last trading day",
+     "source": "Zee Business",
+     "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-703-points-nifty-reclaims-25300-on-2026s-last-trading-day-407955",
+     "date": "2026-12-31"
     }
    ]
   },
   "reliance-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,609.79 INR from 28 analysts (Yahoo Finance consensus, 31 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,609.79 INR from 28 analysts (Yahoo Finance consensus, 1 Jan 2027).",
    "outlook_lt": "No cited forecast found this run.",
    "news": []
   },
   "tcs-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 2,442.71 INR from 41 analysts (Yahoo Finance consensus, 31 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 2,455.51 INR from 41 analysts (Yahoo Finance consensus, 1 Jan 2027).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -440,7 +473,7 @@
   },
   "infy-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,193.00 INR from 41 analysts (Yahoo Finance consensus, 31 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,190.93 INR from 41 analysts (Yahoo Finance consensus, 1 Jan 2027).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -452,27 +485,27 @@
    ]
   },
   "hdfcbank-ns": {
-   "why": "Private lenders slipped on cyber worries; HDFC Bank said a merchant disruption came from a vendor, not an attack.",
-   "outlook_1y": "Sell-side consensus target 974.95 INR from 40 analysts (Yahoo Finance consensus, 31 Dec 2026). Macquarie kept Outperform with an 875 INR target (Business Upturn, Dec 2026). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
+   "why": "HDFC Bank fell as cybersecurity worries at Indian lenders weighed on financials on 30 December.",
+   "outlook_1y": "Sell-side consensus target 974.95 INR from 40 analysts (Yahoo Finance consensus, 1 Jan 2027). Macquarie kept Outperform with an 875 INR target (Business Upturn, Dec 2026). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
-    {
-     "title": "HDFC Bank says no cyber attack after merchant services face disruption from third party provider",
-     "source": "Business Today",
-     "url": "https://www.businesstoday.in/industry/banks/story/hdfc-bank-says-no-cyber-attack-after-merchant-services-face-disruption-from-third-party-provider-575925-2026-12-28",
-     "date": "2026-12-28"
-    },
     {
      "title": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil",
      "source": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456022/financials-drag-indian-shares-down-as-cybersecurity-concerns-outweigh-easing-oil",
      "date": "2026-12-30"
+    },
+    {
+     "title": "HDFC Bank shares rise 1.51% on 2026's last trading day",
+     "source": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/business/hdfc-bank-shares-rise-151-on-2026s-last-trading-day/tldr",
+     "date": "2026-12-31"
     }
    ]
   },
   "icicibank-ns": {
-   "why": "",
-   "outlook_1y": "Sell-side consensus target 1,796.54 INR from 41 analysts (Yahoo Finance consensus, 31 Dec 2026). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
+   "why": "ICICI Bank fell as cybersecurity worries at Indian lenders weighed on financials on 30 December.",
+   "outlook_1y": "Sell-side consensus target 1,796.54 INR from 41 analysts (Yahoo Finance consensus, 1 Jan 2027). Bernstein keeps Outperform in its 2027 bank outlook (Business Today, 16 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -485,79 +518,28 @@
   },
   "sbin-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,236.72 INR from 39 analysts (Yahoo Finance consensus, 31 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,236.72 INR from 39 analysts (Yahoo Finance consensus, 1 Jan 2027).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Cyberattacks hit 8 Indian banks in 14 days: what happened at Axis, Saraswat, BOI and others?",
-     "source": "Business Today",
-     "url": "https://www.businesstoday.in/technology/news/story/cyberattacks-hit-8-indian-banks-in-14-days-what-happened-at-axis-saraswat-boi-and-others-575956-2026-12-28",
-     "date": "2026-12-28"
+     "title": "Dalal Street extends losing session: how bank stocks are pulling down Nifty, Sensex",
+     "source": "The Week",
+     "url": "https://www.theweek.in/news/biz-tech/2026/12/30/dalal-street-extends-losing-session-how-bank-stocks-are-pulling-down-nifty-sensex.html",
+     "date": "2026-12-30"
     }
    ]
   },
   "bajfinance-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 1,188.97 INR from 30 analysts (Yahoo Finance consensus, 31 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 1,188.97 INR from 30 analysts (Yahoo Finance consensus, 1 Jan 2027).",
    "outlook_lt": "No cited forecast found this run.",
    "news": []
   },
   "adanient-ns": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 3,332.67 INR from 6 analysts (Yahoo Finance consensus, 31 Dec 2026). Kotak Institutional Equities started at Add with a 2,850 INR fair value (TradingView/CNBC TV18, 4 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 3,332.67 INR from 6 analysts (Yahoo Finance consensus, 1 Jan 2027). Kotak Institutional Equities started at Add with a 2,850 INR fair value (TradingView/CNBC TV18, 4 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": []
-  },
-  "hal-ns": {
-   "why": "Defence stocks fell for a fourth session, with HAL among the top losers on 29 December.",
-   "outlook_1y": "Sell-side consensus target 5,835.77 INR from 26 analysts (Yahoo Finance consensus, 31 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "HAL, BEL, BDL shares decline up to 6%: defence stocks fall for 4th day",
-     "source": "Upstox",
-     "url": "https://upstox.com/news/market-news/stocks/hal-bel-bdl-shares-decline-up-to-6-defence-stocks-fall-for-4th-day-how-india-s-stealth-fighter-impacts-the-sector/article-205763/",
-     "date": "2026-12-29"
-    }
-   ]
-  },
-  "bel-ns": {
-   "why": "BEL slid with other defence names as the sector fell for a fourth straight session.",
-   "outlook_1y": "Sell-side consensus target 494.52 INR from 29 analysts (Yahoo Finance consensus, 31 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "HAL, BEL, BDL shares decline up to 6%: defence stocks fall for 4th day",
-     "source": "Upstox",
-     "url": "https://upstox.com/news/market-news/stocks/hal-bel-bdl-shares-decline-up-to-6-defence-stocks-fall-for-4th-day-how-india-s-stealth-fighter-impacts-the-sector/article-205763/",
-     "date": "2026-12-29"
-    },
-    {
-     "title": "BEL shares slip 3% as defence stocks face selling",
-     "source": "Equitypandit",
-     "url": "https://www.equitypandit.com/bel-shares-slip-3-as-defence-stocks-face-selling/",
-     "date": "2026-12-29"
-    }
-   ]
-  },
-  "tataconsum-ns": {
-   "why": "Tata Consumer fell 2.6% after signalling flat third-quarter margins, dropping its earlier expansion guidance.",
-   "outlook_1y": "Sell-side consensus target 1,235.11 INR from 27 analysts (Yahoo Finance consensus, 31 Dec 2026).",
-   "outlook_lt": "No cited forecast found this run.",
-   "news": [
-    {
-     "title": "Post-market 29 December 2026: Tata Consumer cuts outlook",
-     "source": "Marketcalls",
-     "url": "https://www.marketcalls.in/futures-and-options/post-market-report-29-december-2026.html",
-     "date": "2026-12-29"
-    },
-    {
-     "title": "Tata Consumer shares fall 5%: why is TATACONSUM down?",
-     "source": "Univest",
-     "url": "https://univest.in/blogs/tata-consumer-shares-fall-over-5-percent-29-december-2026-no-company-news-year-end-selling-valuation-levels",
-     "date": "2026-12-29"
-    }
-   ]
   },
   "n225": {
    "why": "",
@@ -579,7 +561,7 @@
    ]
   },
   "hsi": {
-   "why": "",
+   "why": "The Hang Seng rose 227 points to 22,723 on 30 December, futures settlement day.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
@@ -590,10 +572,16 @@
      "date": "2026-12-30"
     },
     {
-     "title": "Asia market wrap 30 December: Hang Seng ends 1.01% higher and Kospi 1.16% lower",
-     "source": "Edge Consultancy",
-     "url": "https://edgeconsultancykw.com/asia-market-wrap-30-december-2026/",
-     "date": "2026-12-30"
+     "title": "Hang Seng Index closes out year on positive note",
+     "source": "RTHK",
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1883513-20261231.htm?spTabChangeable=0",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/business/markets/stocks-end-tumultuous-year-on-a-low-note-oil-surges-on-iran-war-fears-1.500801166",
+     "date": "2026-12-31"
     }
    ]
   },
@@ -609,10 +597,10 @@
      "date": "2026-12-30"
     },
     {
-     "title": "Europe market wrap 30 December: DAX rises 0.35% in its final session of 2026",
-     "source": "Edge Consultancy",
-     "url": "https://edgeconsultancykw.com/europe-market-wrap-30-december-2026/",
-     "date": "2026-12-30"
+     "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/business/markets/stocks-end-tumultuous-year-on-a-low-note-oil-surges-on-iran-war-fears-1.500801166",
+     "date": "2026-12-31"
     }
    ]
   },
@@ -628,18 +616,24 @@
      "date": "2026-12-30"
     },
     {
-     "title": "European stocks edge up in DAX's short final session; Kering falls 2.8%",
-     "source": "MLQ",
-     "url": "https://mlq.ai/news/european-stocks-edge-up-in-daxs-short-final-session-kering-falls-28/",
-     "date": "2026-12-30"
+     "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/business/markets/stocks-end-tumultuous-year-on-a-low-note-oil-surges-on-iran-war-fears-1.500801166",
+     "date": "2026-12-31"
     }
    ]
   },
   "tsm": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 592.09 USD from 20 analysts (Yahoo Finance consensus, 31 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 592.09 USD from 20 analysts (Yahoo Finance consensus, 1 Jan 2027).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
+    {
+     "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+     "source": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+     "date": "2026-12-31"
+    },
     {
      "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
      "source": "AP via ClickOrlando",
@@ -650,9 +644,15 @@
   },
   "baba": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 154.80 USD from 40 analysts (Yahoo Finance consensus, 31 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 154.44 USD from 40 analysts (Yahoo Finance consensus, 1 Jan 2027).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
+    {
+     "title": "Hang Seng Index closes out year on positive note",
+     "source": "RTHK",
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1883513-20261231.htm?spTabChangeable=0",
+     "date": "2026-12-31"
+    },
     {
      "title": "Hang Seng Index rises 227 points to close at 22,723 on futures settlement day",
      "source": "Longbridge",
@@ -663,7 +663,7 @@
   },
   "005930-ks": {
    "why": "Samsung fell 2.8% as US chip export curbs and rising AI borrowing costs weighed on chipmakers.",
-   "outlook_1y": "Sell-side consensus target 418,777.78 KRW from 36 analysts (Yahoo Finance consensus, 31 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 416,833.34 KRW from 36 analysts (Yahoo Finance consensus, 1 Jan 2027).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
@@ -680,206 +680,324 @@
     }
    ]
   },
-  "ks11": {
-   "why": "",
-   "outlook_1y": "No cited forecast found this run.",
+  "bhp": {
+   "why": "BHP's US shares rose after Trump set a 15% tariff on refined copper imports, lifting copper prices.",
+   "outlook_1y": "Sell-side consensus target 78.07 USD from 7 analysts (Yahoo Finance consensus, 1 Jan 2027).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Samsung, SK Hynix slide as Kospi falls 1.16% ahead of Fed minutes",
-     "source": "Chip Dispatch",
-     "url": "https://chipdispatch.com/articles/samsung-and-sk-hynix-slide-as-kospi-loses-1-16-before-fed-minutes",
-     "date": "2026-12-30"
+     "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+     "source": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
+     "date": "2026-12-31"
     },
     {
-     "title": "Kospi ends 2026 up 22.9% after final-day drop; Nikkei gains 21%",
-     "source": "MLQ",
-     "url": "https://mlq.ai/news/kospi-ends-2026-up-229-after-final-day-drop-nikkei-gains-21/",
-     "date": "2026-12-30"
+     "title": "BHP, Rio Tinto shares jump as Trump's 15 per cent copper tariffs send prices soaring",
+     "source": "The Nightly",
+     "url": "https://thenightly.com.au/business/bhp-rio-tinto-shares-jump-as-trumps-15-per-cent-copper-tariffs-send-prices-soaring-c-23357342",
+     "date": "2026-12-31"
     }
    ]
   },
-  "twii": {
-   "why": "",
-   "outlook_1y": "No cited forecast found this run.",
+  "rio": {
+   "why": "Rio Tinto rose as the new US refined copper tariff lifted prices; it runs one of two US primary smelters.",
+   "outlook_1y": "Sell-side consensus target 99.50 USD from 7 analysts (Yahoo Finance consensus, 1 Jan 2027).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower",
-     "source": "AP via ClickOrlando",
-     "url": "https://www.clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/",
-     "date": "2026-12-30"
+     "title": "Why is Rio Tinto stock trading higher on Thursday?",
+     "source": "Benzinga",
+     "url": "https://www.benzinga.com/markets/large-cap/26/12/64525650/why-is-rio-tinto-stock-trading-higher-on-thursday",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+     "source": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
+     "date": "2026-12-31"
     }
    ]
   },
   "inrx": {
-   "why": "The rupee eased on a firmer dollar and tensions involving the US, Cuba and West Asia.",
+   "why": "",
    "outlook_1y": "SBI Research sees the rupee at 90 to 92 per dollar by end-March 2027 (NationPress, Dec 2026). Axis Bank's Annual Outlook 2027 projects about 98.50 per dollar by June 2027 (ThePrint/PTI, 17 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Rupee falls 5 paise to close at 93.68 against US dollar",
+     "title": "Rupee ends 2026 at 93.45/US dollar; registers ninth annual drop",
      "source": "Metro Vaartha",
-     "url": "https://english.metrovaartha.com/economy/market/rupee-falls-5-paise-to-close-at-9368-against-us-dollar",
-     "date": "2026-12-30"
+     "url": "https://english.metrovaartha.com/economy/market/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Indian rupee falls for ninth year as oil, outflows test RBI defences",
+     "source": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456178/indian-rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences",
+     "date": "2026-12-31"
     }
    ]
   },
   "dx-y-nyb": {
-   "why": "The dollar rose to a near 22-month high as Fed minutes signalled more rate hikes ahead.",
+   "why": "The dollar index hit a 52-week high as oil-driven Treasury yield gains added to Fed hike bets.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Euro tests 1.0600 as Fed minutes signal more hikes ahead",
-     "source": "FXStreet",
-     "url": "https://www.fxstreet.com/news/euro-tests-10600-as-fed-minutes-signal-more-hikes-ahead-202612301913",
-     "date": "2026-12-30"
+     "title": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets",
+     "source": "Kitco",
+     "url": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and",
+     "date": "2026-12-31"
     },
     {
-     "title": "Europe roundup: sterling slips as dollar firms ahead of Fed minutes",
-     "source": "EconoTimes",
-     "url": "https://econotimes.com/Europe-Roundup-Sterling-slips-as-dollar-firms-ahead-of-Fed-minutes-European-shares-gain-Gold-hits-over-one-month-low-Dec-30th-2026-1790805",
-     "date": "2026-12-30"
+     "title": "Dollar index closes in on 107 for its best year since 2015 as the euro heads for a 9.9% loss",
+     "source": "The Private Banker",
+     "url": "https://leprivatebanker.com/2026/12/31/dollar-index-closes-in-on-107-for-its-best-year-since-2015-up-9-as-the-euro-heads-for-a-9-9-loss/",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "2026's biggest FX winners and losers: what drove the moves",
+     "source": "Babypips",
+     "url": "https://www.babypips.com/analysis/headline-2026-biggest-winners-losers-what-drove-market-12-31",
+     "date": "2026-12-31"
     }
    ]
   },
   "eurusdx": {
-   "why": "The euro slid to a 21-month low near 1.0600 as Fed minutes signalled more US rate hikes.",
+   "why": "The euro hit a 52-week low against the dollar, heading for its worst year since 2015.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Euro tests 1.0600 as Fed minutes signal more hikes ahead",
-     "source": "FXStreet",
-     "url": "https://www.fxstreet.com/news/euro-tests-10600-as-fed-minutes-signal-more-hikes-ahead-202612301913",
-     "date": "2026-12-30"
+     "title": "Dollar index closes in on 107 for its best year since 2015 as the euro heads for a 9.9% loss",
+     "source": "The Private Banker",
+     "url": "https://leprivatebanker.com/2026/12/31/dollar-index-closes-in-on-107-for-its-best-year-since-2015-up-9-as-the-euro-heads-for-a-9-9-loss/",
+     "date": "2026-12-31"
     },
     {
-     "title": "EUR/USD slips to 1.0600 as Fed minutes signal further rate hikes",
-     "source": "FinScans",
-     "url": "https://finscans.com/news/2026/12/30/eurusd-slips-to-10600-as-fed-minutes-signal-further-rate",
-     "date": "2026-12-30"
+     "title": "Euro heads for worst year since 2015; yen near intervention level",
+     "source": "PiQ",
+     "url": "https://piqmarkets.com/story/euro-heads-for-worst-year-since-2015-yen-near-intervention-level",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  "gbpusdx": {
+   "why": "",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "2026's biggest FX winners and losers: what drove the moves",
+     "source": "Babypips",
+     "url": "https://www.babypips.com/analysis/headline-2026-biggest-winners-losers-what-drove-market-12-31",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Dollar index closes in on 107 for its best year since 2015 as the euro heads for a 9.9% loss",
+     "source": "The Private Banker",
+     "url": "https://leprivatebanker.com/2026/12/31/dollar-index-closes-in-on-107-for-its-best-year-since-2015-up-9-as-the-euro-heads-for-a-9-9-loss/",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  "jpyinrx": {
+   "why": "",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Euro heads for worst year since 2015; yen near intervention level",
+     "source": "PiQ",
+     "url": "https://piqmarkets.com/story/euro-heads-for-worst-year-since-2015-yen-near-intervention-level",
+     "date": "2026-12-31"
     }
    ]
   },
   "gcf": {
-   "why": "Gold slid toward a five-week low as hawkish Fed minutes reinforced expectations of more 2027 rate hikes.",
+   "why": "Gold rebounded on bargain buying and safe-haven demand as reports of possible US strikes on Iran lifted crude.",
    "outlook_1y": "Goldman Sachs end-2027 target 4,650 dollars; UBS 5,000 dollars for December 2027; JPMorgan 4,500 dollars by end-2027; Morgan Stanley 5,250 dollars; Bank of America 2027 average 4,813 dollars; World Bank 2027 average 4,250 dollars (Admiral Markets bank-forecast roundup, Dec 2026). Citi sees 5,000 dollars in 6 to 12 months, conditional on the Strait of Hormuz reopening (same roundup).",
    "outlook_lt": "Goldman Sachs pushed its call for a fresh record out to end-2028 at 5,600 dollars (TheStreet, Nov 2026).",
    "news": [
     {
-     "title": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles",
+     "title": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets",
      "source": "Kitco",
-     "url": "http://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude",
-     "date": "2026-12-30"
+     "url": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and",
+     "date": "2026-12-31"
     },
     {
-     "title": "Gold falls to five-week low, silver approaches $40 as investors await Fed minutes",
+     "title": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs",
      "source": "Kitco",
-     "url": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes",
-     "date": "2026-12-30"
+     "url": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-us-jobless-claims-rise-copper-surges-new-import",
+     "date": "2026-12-31"
     }
    ]
   },
   "sif": {
-   "why": "Silver dropped toward 40 dollars as Fed minutes pointed to further rate increases in 2027.",
+   "why": "Silver rebounded on bargain buying and safe-haven demand as Iran strike reports lifted crude.",
    "outlook_1y": "JPMorgan sees silver recovering to the mid-50s dollars by end-2027 (JPMorgan 2027 outlook via BigGo Finance, Nov 2026). World Bank projects a 2027 average of 62 dollars (Oct 2026 outlook, via Mining.com).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles",
+     "title": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets",
      "source": "Kitco",
-     "url": "http://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude",
-     "date": "2026-12-30"
+     "url": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and",
+     "date": "2026-12-31"
     },
     {
-     "title": "Gold falls to five-week low, silver approaches $40 as investors await Fed minutes",
+     "title": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs",
      "source": "Kitco",
-     "url": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes",
-     "date": "2026-12-30"
+     "url": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-us-jobless-claims-rise-copper-surges-new-import",
+     "date": "2026-12-31"
     }
    ]
   },
   "hgf": {
-   "why": "Copper extended its rebound after a spill at Chile's Los Bronces mine trimmed supply.",
-   "outlook_1y": "JPMorgan expects copper to fall toward 11,000 dollars a ton, stabilising in the second half of 2027 (JPMorgan 2027 outlook via Futu News, Nov 2026). World Bank lifted its 2027 copper estimate 18% to 13,000 dollars a ton (Mining.com, Oct 2026). Citi cut its three-month copper forecast to 13,300 dollars a ton from 14,500 (Kedia Advisory via Investing.com, Dec 2026). Citi expects copper to climb to 13,000 dollars a ton in 2027 (Shanghai Metals Market, Dec 2026).",
+   "why": "Copper jumped after Trump set a 15% tariff on refined copper imports from 1 January, rising to 30% in 2028.",
+   "outlook_1y": "JPMorgan expects copper to fall toward 11,000 dollars a ton, stabilising in the second half of 2027 (JPMorgan 2027 outlook via Futu News, Nov 2026). World Bank lifted its 2027 copper estimate 18% to 13,000 dollars a ton (Mining.com, Oct 2026). Citi cut its three-month copper forecast to 13,300 dollars a ton from 14,500 (Kedia Advisory via Investing.com, Dec 2026). Citi expects copper to climb to 13,000 dollars a ton in 2027 (Shanghai Metals Market, Dec 2026). Goldman Sachs sees copper averaging 15,400 dollars a ton in 2027 (Admiral Markets bank-forecast roundup, Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Copper price likely to rise as a fresh outage trims supply",
-     "source": "Forbes",
-     "url": "https://www.forbes.com/sites/timtreadgold/2026/12/28/copper-price-likely-to-rise-as-a-fresh-outage-trims-supply/",
-     "date": "2026-12-28"
+     "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+     "source": "Reuters via Investing.com",
+     "url": "https://ca.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5032879",
+     "date": "2026-12-31"
     },
     {
-     "title": "Why is copper rising to about 5.50 USD a pound, and what does it mean for Freeport-McMoRan?",
-     "source": "Kalkine",
-     "url": "https://kalkine.com/news/commodities/why-is-copper-rising-to-about-550-usd-a-pound-and-what-does-it-mean-for-freeport-mcmoran-nysefcx",
-     "date": "2026-12-30"
+     "title": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs",
+     "source": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-us-jobless-claims-rise-copper-surges-new-import",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+     "source": "BusinessDay",
+     "url": "https://www.businessday.co.za/markets/2026-12-31-trump-imposes-15-tariff-on-refined-copper-imports-from-january-1/",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  "fcx": {
+   "why": "Freeport, which produces about 70% of US refined copper, jumped on the new 15% refined copper import tariff.",
+   "outlook_1y": "Sell-side consensus target 73.68 USD from 22 analysts (Yahoo Finance consensus, 1 Jan 2027). Wells Fargo downgraded the stock after the tariff news (StockAnalysis, 31 Dec 2026).",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Freeport, other copper stocks jump overnight as Trump sets 15% tariff",
+     "source": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Why Freeport-McMoRan stock crushed it on Thursday",
+     "source": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/31/why-freeport-mcmoran-stock-crushed-it-on-thursday/",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Freeport-McMoRan stock (FCX) soars on Trump's 15% tariff on refined copper imports",
+     "source": "TipRanks",
+     "url": "https://www.tipranks.com/news/freeport-mcmoran-stock-fcx-soars-on-trumps-15-tariff-on-refined-copper-imports",
+     "date": "2026-12-31"
     }
    ]
   },
   "clf": {
-   "why": "WTI fell after EIA data showed a 5 million barrel US crude build against an expected draw.",
+   "why": "WTI jumped after US media reported President Trump is considering new military strikes on Iran.",
    "outlook_1y": "Goldman Sachs sees Brent averaging 88 dollars in 2027 and easing to 78 by December 2027, with WTI at 70 by end-2027 (investingLive, Nov 2026). Morgan Stanley raised its 2027 Brent forecast to 86.30 dollars (ROIC.ai, 16 Nov 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Oil falls 3%, with Brent near $87, as US crude stocks jump by 5 million barrels",
-     "source": "investingLive",
-     "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels/",
-     "date": "2026-12-30"
+     "title": "Oil prices surge more than 6% as potential U.S. strikes on Iran fuel supply fears on final trading day of 2026",
+     "source": "EnergyNow",
+     "url": "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/",
+     "date": "2026-12-31"
     },
     {
-     "title": "Oil slides as US crude stockpiles surge",
-     "source": "Rigzone",
-     "url": "https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/",
-     "date": "2026-12-30"
+     "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/business/markets/stocks-end-tumultuous-year-on-a-low-note-oil-surges-on-iran-war-fears-1.500801166",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Brent settles at $90.33 and WTI at $80.87 as Iran strike fears lift oil",
+     "source": "The Circuitry",
+     "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo",
+     "date": "2026-12-31"
     }
    ]
   },
   "bzf": {
-   "why": "Brent fell as a surprise US crude stock build outweighed Middle East supply risks.",
+   "why": "Brent rose after reports that the US is weighing a new round of strikes on Iran.",
    "outlook_1y": "Goldman Sachs sees Brent averaging 88 dollars in 2027 and easing to 78 by December 2027 (investingLive, Nov 2026). Morgan Stanley raised its 2027 Brent forecast to 86.30 dollars (ROIC.ai, 16 Nov 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Oil slides as US crude stockpiles surge",
-     "source": "Rigzone",
-     "url": "https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/",
-     "date": "2026-12-30"
-    },
-    {
-     "title": "Oil falls 3%, with Brent near $87, as US crude stocks jump by 5 million barrels",
-     "source": "investingLive",
-     "url": "https://investinglive.com/commodities/oil-falls-3-with-brent-near-87-as-us-crude-stocks-jump-by-5-million-barrels/",
-     "date": "2026-12-30"
-    },
-    {
-     "title": "Oil prices fall more than 2% as surging US crude inventories outweigh Middle Eastern supply risks",
+     "title": "Oil prices surge more than 6% as potential U.S. strikes on Iran fuel supply fears on final trading day of 2026",
      "source": "EnergyNow",
-     "url": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-surging-u-s-crude-inventories-outweigh-middle-eastern-supply-risks/",
-     "date": "2026-12-30"
+     "url": "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Brent settles at $90.33 and WTI at $80.87 as Iran strike fears lift oil",
+     "source": "The Circuitry",
+     "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
+     "source": "Gulf News",
+     "url": "https://gulfnews.com/business/markets/stocks-end-tumultuous-year-on-a-low-note-oil-surges-on-iran-war-fears-1.500801166",
+     "date": "2026-12-31"
     }
    ]
   },
-  "ngf": {
-   "why": "Natural gas slid for a third session as warm January forecasts cut expected heating demand.",
+  "paf": {
+   "why": "Palladium rallied with other metals as the copper tariff and Iran strike reports lifted commodity prices.",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Natural gas futures limp into year-end as warm forecasts persist",
-     "source": "NGI",
-     "url": "https://naturalgasintel.com/news/natural-gas-futures-limp-into-year-end-as-warm-forecasts-persist/",
-     "date": "2026-12-30"
+     "title": "Evening digest: gold faces worst annual loss since 2013, bitcoin pares early gains",
+     "source": "Invezz",
+     "url": "https://invezz.com/news/2026/12/31/evening-digest-gold-faces-worst-annual-loss-since-2013-bitcoin-pares-early-gains",
+     "date": "2026-12-31"
     },
     {
-     "title": "Natural gas futures in freefall as January settlement looms",
-     "source": "NGI",
-     "url": "https://naturalgasintel.com/news/natural-gas-futures-in-freefall-as-january-settlement-looms/",
-     "date": "2026-12-29"
+     "title": "Silver, platinum and palladium face historic annual losses as precious metals sell off in 2026",
+     "source": "Business Upturn",
+     "url": "https://businessupturn.com/usa/money/us-markets/silver-platinum-and-palladium-face-historic-annual-losses-as-precious-metals-sell-off-in-2026",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "US copper cathode tariffs boost metal sentiment; platinum and palladium surge in early trading",
+     "source": "SMM",
+     "url": "https://news.metal.com/newscontent/HX5QRNTP5YVXFGMV5ZCK7MQAZPJ3IREIWY4EVRQ-us-copper-cathode-tariffs-boost-metal-sentiment-platinum-and-palladium-surge-in-early-trading-smm-daily-review",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  "plf": {
+   "why": "Platinum surged with other metals as the US copper tariff boosted sentiment across the metals complex.",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "US copper cathode tariffs boost metal sentiment; platinum and palladium surge in early trading",
+     "source": "SMM",
+     "url": "https://news.metal.com/newscontent/HX5QRNTP5YVXFGMV5ZCK7MQAZPJ3IREIWY4EVRQ-us-copper-cathode-tariffs-boost-metal-sentiment-platinum-and-palladium-surge-in-early-trading-smm-daily-review",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Evening digest: gold faces worst annual loss since 2013, bitcoin pares early gains",
+     "source": "Invezz",
+     "url": "https://invezz.com/news/2026/12/31/evening-digest-gold-faces-worst-annual-loss-since-2013-bitcoin-pares-early-gains",
+     "date": "2026-12-31"
+    },
+    {
+     "title": "Silver, platinum and palladium face historic annual losses as precious metals sell off in 2026",
+     "source": "Business Upturn",
+     "url": "https://businessupturn.com/usa/money/us-markets/silver-platinum-and-palladium-face-historic-annual-losses-as-precious-metals-sell-off-in-2026",
+     "date": "2026-12-31"
     }
    ]
   },
@@ -891,57 +1009,90 @@
   },
   "mp": {
    "why": "",
-   "outlook_1y": "Sell-side consensus target 62.94 USD from 16 analysts (Yahoo Finance consensus, 31 Dec 2026). Morgan Stanley cut its target to 58 USD from 66, keeping Overweight (MarketBeat, 11 Dec 2026). DA Davidson cut its target to 65 USD from 82, keeping Buy (MarketBeat, 15 Dec 2026).",
+   "outlook_1y": "Sell-side consensus target 62.94 USD from 16 analysts (Yahoo Finance consensus, 1 Jan 2027). Morgan Stanley cut its target to 58 USD from 66, keeping Overweight (MarketBeat, 11 Dec 2026). DA Davidson cut its target to 65 USD from 82, keeping Buy (MarketBeat, 15 Dec 2026).",
    "outlook_lt": "No cited forecast found this run.",
    "news": []
   },
   "btc-usd": {
-   "why": "Bitcoin reclaimed 50,000 dollars after developers agreed a key step in its post-quantum upgrade plans.",
+   "why": "Bitcoin slipped back below 50,000 dollars as its year-end rally fizzled.",
    "outlook_1y": "Standard Chartered (Geoffrey Kendrick) halved its bitcoin targets to 60,000 dollars for end-2026 and 100,000 dollars for end-2027 (The Block, 4 Dec 2026).",
    "outlook_lt": "Standard Chartered cut its end-2030 bitcoin target to 250,000 dollars from 500,000 (The Block, 4 Dec 2026).",
    "news": [
     {
-     "title": "Bitcoin jumps toward $50,000 on post-quantum agreement",
-     "source": "Global Eye 24",
-     "url": "https://globaleye24.com/news/bitcoin-jumps-toward-50-000-on-post-quantum-agreement-7708",
-     "date": "2026-12-30"
+     "title": "Crypto market today, Dec. 31: Bitcoin's rally fizzles as prices slip below $50,000",
+     "source": "Nasdaq",
+     "url": "https://nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto",
+     "date": "2026-12-31"
     },
     {
-     "title": "Bitcoin reclaims $50,000 in long-awaited Santa rally: is $56,000 next?",
-     "source": "BeInCrypto via Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-long-075917672.html",
-     "date": "2026-12-30"
+     "title": "Bitcoin price near $48,600, heads for worst year since 2022",
+     "source": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
+     "date": "2026-12-31"
     },
     {
-     "title": "Bitcoin rises above $50,000 on OKX, gaining 2.29% on the day",
-     "source": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/84392",
-     "date": "2026-12-30"
+     "title": "Bitcoin ends a fatal year. What is the price at the end of 2026?",
+     "source": "FXMAG",
+     "url": "https://fxmag.com/cryptocurrencies/bitcoin-ends-a-fatal-year-what-is-the-price-at-the-end-of-2026",
+     "date": "2026-12-31"
     }
    ]
   },
   "eth-usd": {
-   "why": "Ether joined a crypto relief rebound after four straight losing days for bitcoin.",
+   "why": "",
    "outlook_1y": "No cited forecast found this run.",
    "outlook_lt": "No cited forecast found this run.",
    "news": [
     {
-     "title": "Crypto today: can Bitcoin, Ethereum and Ripple sustain their relief rebound?",
-     "source": "FXStreet",
-     "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-ripple-relief-rebound-fuels-bullish-hope-202612301035",
-     "date": "2026-12-30"
+     "title": "Crypto market today, Dec. 31: Bitcoin's rally fizzles as prices slip below $50,000",
+     "source": "Nasdaq",
+     "url": "https://nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  "xrp-usd": {
+   "why": "",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "XRP price falls below $0.75 despite whale accumulation and Ripple's Dubai regulatory boost",
+     "source": "crypto.news",
+     "url": "https://crypto.news/xrp-price-falls-whale-accumulation-ripple-rlusd-dubai/",
+     "date": "2026-12-31"
     },
     {
-     "title": "Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets",
-     "source": "The Block",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
-     "date": "2026-12-30"
-    },
+     "title": "Crypto market today, Dec. 31: Bitcoin's rally fizzles as prices slip below $50,000",
+     "source": "Nasdaq",
+     "url": "https://nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  "link-usd": {
+   "why": "",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
     {
-     "title": "Ether rises above $1,600 with a 3.87% gain over 24 hours",
-     "source": "TokenPost",
-     "url": "https://www.tokenpost.com/news/investing/84395",
-     "date": "2026-12-30"
+     "title": "Crypto market today, Dec. 31: Bitcoin's rally fizzles as prices slip below $50,000",
+     "source": "Nasdaq",
+     "url": "https://nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  "dot-usd": {
+   "why": "",
+   "outlook_1y": "No cited forecast found this run.",
+   "outlook_lt": "No cited forecast found this run.",
+   "news": [
+    {
+     "title": "Crypto market today, Dec. 31: Bitcoin's rally fizzles as prices slip below $50,000",
+     "source": "Nasdaq",
+     "url": "https://nasdaq.com/articles/crypto-market-today-dec-31-bitcoins-rally-fizzles-prices-slip-below-50000-can-crypto",
+     "date": "2026-12-31"
     }
    ]
   }
